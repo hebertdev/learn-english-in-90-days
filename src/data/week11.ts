@@ -600,7 +600,7 @@ export const week11Lessons: DayLesson[] = [
         id: 'q4',
         question: 'What permanent safeguard is now applied to all signing keys?',
         questionEs: '¿Qué medida de seguridad permanente se aplica ahora a todas las claves de firma?',
-        hintEs: 'Lee la penúltima oración sobre el pipeline de despliegue.',
+        hintEs: 'Lee la novena oración sobre el pipeline de despliegue.',
         sampleAnswer: 'All signing keys are verified automatically by the deployment pipeline before any build reaches production.',
         sampleAnswerEs: 'Todas las claves de firma son verificadas automáticamente por el pipeline de despliegue antes de que cualquier compilación llegue a producción.',
       },

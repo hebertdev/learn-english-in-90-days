@@ -107,7 +107,7 @@ export const extraWeek4Alignments: Record<string, SentenceAlignment> = {
   "elhyf7_10241b": [["I feel", "Me siento"], ["proud", "orgulloso"], ["of", "de"], ["speaking", "hablar"], ["live", "en vivo"], ["in English", "en inglés"]],
   "1w5i2i2_1r24xxq": [["Who", "Quiénes"], ["attends", "asisten a"], ["this", "este"], ["online", "en línea"], ["tech", "tecnológico"], ["meetup", "encuentro"]],
   "1980df2_1aakon6": [["Junior developers", "Desarrolladores junior"], ["from", "de"], ["five", "cinco"], ["different countries", "países diferentes"], ["attend", "asisten"], ["the event", "al evento"]],
-  "14hoags_1vjb41s": [["What topic", "qué tema"], ["would the speaker", "al hablante"], ["like", "le gustaría"], ["to learn more", "aprender más"], ["about", "Sobre"]],
+  "1i0t8il_17f22ap": [["What topic", "qué tema"], ["would the student", "al estudiante"], ["like", "le gustaría"], ["to learn more", "aprender más"], ["about", "Sobre"]],
   "19hqhw1_2oekkt": [["They would like", "Le gustaría"], ["to learn more", "aprender más"], ["about", "sobre"], ["web accessibility", "accesibilidad web"]],
   "1n8nh9n_kttlcn": [["What does", "Qué"], ["the speaker", "el ponente"], ["demonstrate", "demuestra"], ["during", "durante"], ["the talk", "la charla"]],
   "1rrt4ah_1f8bqcd": [["The speaker", "El ponente"], ["gives", "da"], ["a demo", "una demostración"], ["about", "sobre"], ["keyboard navigation", "navegación por teclado"], ["and", "y"], ["clean HTML tags", "etiquetas HTML limpias"]],

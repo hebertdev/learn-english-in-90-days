@@ -833,7 +833,7 @@ export const week12Lessons: DayLesson[] = [
         id: 'q4',
         question: 'How did Marco respond to the constructive feedback?',
         questionEs: '¿Cómo respondió Marco al feedback constructivo?',
-        hintEs: 'Lee la penúltima oración sobre su reacción y lo que encontró.',
+        hintEs: 'Lee la novena oración sobre su reacción y lo que encontró.',
         sampleAnswer: 'Marco thanked the speaker, pushed the optimization, and even caught a subtle rounding bug in the speaker’s own code.',
         sampleAnswerEs: 'Marco le dio las gracias al hablante, subió la optimización e incluso encontró un sutil error de redondeo en el propio código del hablante.',
       },

@@ -268,12 +268,12 @@ Contexto del texto/cuento del día ("${params.lesson.title}"):
 "${readingText}"
 
 Pregunta de comprensión: "${params.question.question}"
-Respuesta de referencia del curso: "${params.question.sampleAnswer}"
-Respuesta del estudiante: "${cleanAnswer || '(vacía)'}"
+Ejemplo de respuesta de referencia (solo guía, NO es lo que escribió el estudiante): "${params.question.sampleAnswer}"
+Respuesta real del estudiante a evaluar: "${cleanAnswer || '(vacía)'}"
 
 ${gradingRules}
 Además:
-1. Da 1 "improvedEn" (versión pulida de la respuesta del estudiante, natural y correcta) con su "improvedEs" (traducción fiel al español) y "improvedPairs" (alineación exacta palabra/frase [enChunk, esChunk] cubriendo casi toda la frase, substrings exactos sin puntuación externa).
+1. Da 1 "improvedEn" (versión pulida, fiel a la lectura y correcta en inglés que corrige los errores reales de significado, gramática y puntuación de la respuesta del estudiante, conservando su persona gramatical cuando sea válida) con su "improvedEs" (traducción fiel al español) y "improvedPairs" (alineación exacta palabra/frase [enChunk, esChunk] cubriendo casi toda la frase, substrings exactos sin puntuación externa).
 2. Da 2 "extraIdeas": otras formas naturales o ideas adicionales breves basadas en el cuento que el estudiante podría usar para responder esta misma pregunta, cada una con "en", "es" y "pairs" ([enChunk, esChunk] exactos).
 
 Responde ÚNICAMENTE con un JSON válido con esta estructura exacta:
@@ -337,8 +337,9 @@ ${persList.length > 0 ? `Frases personalizadas del estudiante:\n${JSON.stringify
 
 Reglas importantes:
 ${gradingRules}
+- En comprensión, "referenceAnswer" es solo un ejemplo de referencia del curso: evalúa únicamente "studentAnswer" contrastándolo con la lectura.
 - En cada "feedbackEs", sé MUY breve y directo (1-2 frases cortas: qué estuvo bien y qué faltó o qué ajustar; si está vacía, indícalo brevemente).
-- En "improvedEn" da la versión pulida y natural en inglés; en "improvedEs" su traducción fiel al español; en "improvedPairs" la alineación exacta palabra/frase [[enChunk, esChunk], ...] (substrings exactos de improvedEn e improvedEs, sin puntuación externa, cubriendo casi todas las palabras).
+- En "improvedEn" da la versión pulida, fiel a la lectura (en comprensión) y natural en inglés corrigiendo los errores reales del estudiante; en "improvedEs" su traducción fiel al español; en "improvedPairs" la alineación exacta palabra/frase [[enChunk, esChunk], ...] (substrings exactos de improvedEn e improvedEs, sin puntuación externa, cubriendo casi todas las palabras).
 - En "extraIdeas" incluye 1-2 ideas o formas alternativas breves en inglés que el estudiante podría usar para responder, cada una con "en", "es" y "pairs" (alineación exacta [[enChunk, esChunk], ...]).
 - Usa exactamente los id recibidos, sin renumerarlos. Si una lista de entrada está vacía, devuelve [] para esa lista.
 

@@ -1453,7 +1453,7 @@ export const week10Lessons: DayLesson[] = [
       {
         en: 'If a database connection pool fills up, incoming requests can time out.',
         es: 'Si un conjunto de conexiones a la base de datos se llena, las solicitudes entrantes pueden superar el tiempo de espera.',
-        pronunciationTip: 'Enlaza "fills up" (filz-ap) y marca las cinco sílabas suaves de "immediately" (i-MÍ-di-et-li).',
+        pronunciationTip: 'Enlaza "fills up" (filz-ap) y marca claramente el acento en "re-QUESTS" y en "time OUT".',
       },
       {
         en: 'If a service runs without rate limits, a sudden spike in traffic crashes the server.',

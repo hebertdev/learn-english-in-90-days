@@ -322,7 +322,7 @@ export const week8Lessons: DayLesson[] = [
       {
         en: 'On Friday, we are going to focus on keeping the core features stable and fixing bugs, as we planned last week.',
         es: 'El viernes nos vamos a centrar en la estabilidad de las funciones principales y la corrección de errores, como planeamos la semana pasada.',
-        pronunciationTip: 'En "focused" la terminación "-ed" suena como "t": FÓU-kast.',
+        pronunciationTip: 'Pronuncia "focus" con "ou" larga en la primera sílaba (FÓU-kas) y "planned" en una sola sílaba terminada en /d/ (pland).',
       },
       {
         en: 'Right now, I will write a polite reply to explain the timeline clearly and protect our quality.',
@@ -552,7 +552,7 @@ export const week8Lessons: DayLesson[] = [
       {
         en: 'That short break was enough to help me refocus for my evening practice.',
         es: 'Esa pausa breve bastó para ayudarme a recuperar la concentración y practicar por la noche.',
-        pronunciationTip: 'Acentúa la segunda sílaba en "re-SET" cuando funciona como verbo.',
+        pronunciationTip: 'En "refocus" acentúa la segunda sílaba (ri-FÓU-kas) y pronuncia "enough" terminando en sonido /f/ (i-NÁF).',
       },
     ],
     comprehension: [

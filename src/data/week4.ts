@@ -743,7 +743,7 @@ export const week4Lessons: DayLesson[] = [
       {
         en: 'I put my phone away so I can go to bed on time.',
         es: 'Guardo mi teléfono para poder acostarme a tiempo.',
-        pronunciationTip: 'Une "phone away" (/foʊn əˈweɪ/) y "sleep on" (/sliːp ɒn/) sin cortar el aire.',
+        pronunciationTip: 'Une "phone away" (/foʊn əˈweɪ/) y "bed on" (/bed ɒn/) sin cortar el aire.',
       },
     ],
     comprehension: [
@@ -969,8 +969,8 @@ export const week4Lessons: DayLesson[] = [
       },
       {
         id: 'q2',
-        question: 'What topic would the speaker like to learn more about?',
-        questionEs: '¿Sobre qué tema le gustaría aprender más al hablante?',
+        question: 'What topic would the student like to learn more about?',
+        questionEs: '¿Sobre qué tema le gustaría aprender más al estudiante?',
         hintEs: 'Revisa el mensaje de presentación en la cuarta oración.',
         sampleAnswer: 'They would like to learn more about web accessibility.',
         sampleAnswerEs: 'Le gustaría aprender más sobre accesibilidad web.',
@@ -1156,7 +1156,7 @@ export const week4Lessons: DayLesson[] = [
       {
         en: 'How much coffee do I drink now?',
         es: '¿Cuánto café tomo ahora?',
-        pronunciationTip: 'En "caffeine" el acento cae al final: caf-FEINE (/kæˈfiːn/).',
+        pronunciationTip: 'Acentúa la primera sílaba en "COF-fee" (/ˈkɒfi/) y deja bajar suavemente la entonación al final por ser pregunta con "How much".',
       },
       {
         en: 'Getting eight hours of rest makes my memory sharper.',

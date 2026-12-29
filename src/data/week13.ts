@@ -152,7 +152,7 @@ export const week13Lessons: DayLesson[] = [
         id: 'q4',
         question: 'According to the last sentence, what effect do clear, respectful boundaries have on relationships?',
         questionEs: 'Según la última oración, ¿qué efecto tienen los límites claros y respetuosos en las relaciones?',
-        hintEs: 'Lee la décima oración.',
+        hintEs: 'Lee la última oración del texto.',
         sampleAnswer: 'They do not push people away; instead, they make relationships lighter and more honest.',
         sampleAnswerEs: 'No alejan a las personas; al contrario, hacen que las relaciones sean más ligeras y honestas.',
       },
