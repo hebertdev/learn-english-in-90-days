@@ -1,0 +1,1458 @@
+import type { DayLesson } from '../types/curriculum'
+
+export const week2Lessons: DayLesson[] = [
+  {
+    dayId: 8,
+    date: '2027-01-08',
+    month: 1,
+    week: 2,
+    level: 'A1',
+    category: 'everyday',
+    title: 'My Commute to University',
+    topicEs: 'El trayecto diario a la universidad',
+    reading: {
+      sentences: [
+        {
+          en: 'My commute to university takes about thirty-five minutes each way.',
+          es: 'Mi trayecto a la universidad dura unos treinta y cinco minutos en cada sentido.',
+        },
+        {
+          en: 'On Mondays and Wednesdays, I leave home at seven fifteen in the morning.',
+          es: 'Los lunes y miércoles salgo de casa a las siete y cuarto de la mañana.',
+        },
+        {
+          en: 'I walk five minutes to the bus stop and wait with other students.',
+          es: 'Camino cinco minutos hasta la parada de autobús y espero con otros estudiantes.',
+        },
+        {
+          en: 'The bus is usually full at rush hour, so I stand near the window.',
+          es: 'El autobús normalmente está lleno en hora pico, así que voy de pie cerca de la ventana.',
+        },
+        {
+          en: 'During the ride, I put on my headphones and listen to short English podcasts.',
+          es: 'Durante el viaje me pongo los audífonos y escucho pódcasts cortos en inglés.',
+        },
+        {
+          en: 'In January, the weather is cold, so I always wear a warm jacket.',
+          es: 'En enero el clima es frío, así que siempre uso una chaqueta abrigada.',
+        },
+        {
+          en: 'I arrive on campus at seven fifty, just in time for my first lecture.',
+          es: 'Llego al campus a las siete y cincuenta, justo a tiempo para mi primera clase.',
+        },
+      ],
+      glossary: [
+        {
+          term: 'commute',
+          translation: 'trayecto diario (casa-estudio/trabajo)',
+          pronunciation: '/kəˈmjuːt/',
+          usage: 'My morning commute is short and easy. (Mi trayecto matutino es corto y fácil.)',
+        },
+        {
+          term: 'bus stop',
+          translation: 'parada de autobús',
+          pronunciation: '/ˈbʌs stɒp/',
+          usage: 'Meet me at the bus stop at eight. (Encuéntrame en la parada de autobús a las ocho.)',
+        },
+        {
+          term: 'rush hour',
+          translation: 'hora pico / hora punta',
+          pronunciation: '/ˈrʌʃ aʊər/',
+          usage: 'Traffic is slow during rush hour. (El tráfico es lento durante la hora pico.)',
+        },
+        {
+          term: 'headphones',
+          translation: 'audífonos / auriculares',
+          pronunciation: '/ˈhedfəʊnz/',
+          usage: 'I use headphones to listen to English audio. (Uso audífonos para escuchar audio en inglés.)',
+        },
+        {
+          term: 'arrive',
+          translation: 'llegar',
+          pronunciation: '/əˈraɪv/',
+          usage: 'We arrive at the lab before nine. (Llegamos al laboratorio antes de las nueve.)',
+        },
+        {
+          term: 'lecture',
+          translation: 'clase magistral / conferencia',
+          pronunciation: '/ˈlektʃər/',
+          usage: 'The database lecture starts at ten. (La clase de bases de datos empieza a las diez.)',
+        },
+      ],
+    },
+    shadowing: [
+      {
+        en: 'My commute to university takes about thirty-five minutes.',
+        es: 'Mi trayecto a la universidad toma unos treinta y cinco minutos.',
+        pronunciationTip: 'Acentúa la segunda sílaba de "com-MUTE" (/kəˈmjuːt/) y marca la "-s" de "takes".',
+      },
+      {
+        en: 'On Mondays and Wednesdays, I leave home at seven fifteen.',
+        es: 'Los lunes y miércoles salgo de casa a las siete y cuarto.',
+        pronunciationTip: 'En "Wednesdays", la primera "d" es muda: WENZ-deiz (/ˈwenzdeɪz/).',
+      },
+      {
+        en: 'I put on my headphones and listen to short English podcasts.',
+        es: 'Me pongo los audífonos y escucho pódcasts cortos en inglés.',
+        pronunciationTip: 'En "listen", la "t" es completamente muda: LI-sen (/ˈlɪsən/).',
+      },
+      {
+        en: 'I arrive on campus at seven fifty, just in time.',
+        es: 'Llego al campus a las siete y cincuenta, justo a tiempo.',
+        pronunciationTip: 'Acentúa la segunda sílaba de "a-RRIVE" (/əˈraɪv/) y enlaza "just in time".',
+      },
+    ],
+    comprehension: [
+      {
+        id: 'q1',
+        question: 'How long does the commute to university take?',
+        questionEs: '¿Cuánto tiempo toma el trayecto a la universidad?',
+        hintEs: 'Busca los minutos en la primera oración.',
+        sampleAnswer: 'The commute takes about thirty-five minutes each way.',
+        sampleAnswerEs: 'El trayecto dura unos treinta y cinco minutos en cada sentido.',
+      },
+      {
+        id: 'q2',
+        question: 'What time does the speaker leave home on Mondays and Wednesdays?',
+        questionEs: '¿A qué hora sale de casa el hablante los lunes y miércoles?',
+        hintEs: 'Mira la hora mencionada en la segunda oración.',
+        sampleAnswer: 'The speaker leaves home at seven fifteen in the morning.',
+        sampleAnswerEs: 'El hablante sale de casa a las siete y cuarto de la mañana.',
+      },
+      {
+        id: 'q3',
+        question: 'What does the speaker do during the bus ride?',
+        questionEs: '¿Qué hace el hablante durante el viaje en autobús?',
+        hintEs: 'Revisa la quinta oración sobre los audífonos.',
+        sampleAnswer: 'During the ride, the speaker listens to short English podcasts.',
+        sampleAnswerEs: 'Durante el viaje, el hablante escucha pódcasts cortos en inglés.',
+      },
+      {
+        id: 'q4',
+        question: 'Why does the speaker wear a warm jacket in January?',
+        questionEs: '¿Por qué usa una chaqueta abrigada el hablante en enero?',
+        hintEs: 'Fíjate en la sexta oración.',
+        sampleAnswer: 'Because the weather is cold in January.',
+        sampleAnswerEs: 'Porque el clima es frío en enero.',
+      },
+    ],
+    personalization: [
+      {
+        id: 'p1',
+        template: 'On ___, I leave home at ___ in the morning.',
+        instructionEs: 'Usa "on" para días de la semana y "at" para la hora exacta.',
+        example: 'On Tuesdays, I leave home at eight thirty in the morning.',
+        exampleEs: 'Los martes salgo de casa a las ocho y media de la mañana.',
+      },
+      {
+        id: 'p2',
+        template: 'During my commute, I listen to ___ on my headphones.',
+        instructionEs: 'Cuenta qué escuchas mientras te trasladas a estudiar o trabajar.',
+        example: 'During my commute, I listen to tech podcasts on my headphones.',
+        exampleEs: 'Durante mi trayecto escucho pódcasts de tecnología con mis audífonos.',
+      },
+      {
+        id: 'p3',
+        template: 'In ___, the weather in my city is ___.',
+        instructionEs: 'Usa "in" con un mes o estación del año y describe el clima.',
+        example: 'In January, the weather in my city is cool and sunny.',
+        exampleEs: 'En enero el clima en mi ciudad es fresco y soleado.',
+      },
+    ],
+    speaking: {
+      title: 'My Daily Commute (50s)',
+      promptEs:
+        "Describe tu trayecto habitual o cómo te desplazas cada día durante 50 segundos usando \"at\", \"on\" e \"in\" para indicar el tiempo.",
+      promptEn:
+        'Describe your commute or daily travel routine for 50 seconds using "at", "on", and "in" for time.',
+      durationSeconds: 50,
+      guidingPoints: [
+        'Say how long your commute takes and how you travel',
+        'Mention what time you leave using "at"',
+        'Mention specific days using "on"',
+        'Say what you do during the trip or what you wear in January',
+      ],
+      guidingPointsEs: [
+        'Di cuánto tarda tu trayecto y cómo te trasladas',
+        'Menciona a qué hora sales usando "at"',
+        'Menciona días específicos usando "on"',
+        'Di qué haces durante el viaje o qué ropa usas en enero',
+      ],
+    },
+    grammar: {
+      title: 'Preposiciones de tiempo (at, on, in)',
+      explanationEs:
+        'Usa "at" para horas exactas y momentos puntuales (at 7:15, at noon). Usa "on" para días de la semana y fechas (on Mondays, on January 8). Usa "in" para meses, años y partes del día (in January, in the morning).',
+      examples: [
+        {
+          en: 'I leave home at seven fifteen.',
+          es: 'Salgo de casa a las siete y cuarto.',
+        },
+        {
+          en: 'On Mondays and Wednesdays, I take the early bus.',
+          es: 'Los lunes y miércoles tomo el autobús temprano.',
+        },
+        {
+          en: 'In January, the weather is cold in the morning.',
+          es: 'En enero el clima es frío por la mañana.',
+        },
+      ],
+      exercise: {
+        type: 'choice',
+        prompt: 'Completa la oración: "My English study session starts ___ 7:00 AM."',
+        promptEs: 'Completa la oración: "Mi sesión de estudio de inglés empieza ___ las 7:00 AM."',
+        options: ['in', 'on', 'at', 'to'],
+        answer: 'at',
+        feedbackEs:
+          '¡Excelente! Para horas exactas siempre usamos la preposición "at": "at 7:00 AM".',
+      },
+    },
+  },
+  {
+    dayId: 9,
+    date: '2027-01-09',
+    month: 1,
+    week: 2,
+    level: 'A1',
+    category: 'software',
+    title: 'Reading Documentation Without Fear',
+    topicEs: 'Leer documentación técnica básica en inglés',
+    reading: {
+      sentences: [
+        {
+          en: 'Many beginner developers feel nervous when they open official documentation.',
+          es: 'Muchos desarrolladores principiantes se sienten nerviosos cuando abren la documentación oficial.',
+        },
+        {
+          en: 'I do not translate every single word anymore because that takes too long.',
+          es: 'Ya no traduzco cada palabra porque eso toma demasiado tiempo.',
+        },
+        {
+          en: 'Instead, I scan the headings first and look for clear code examples.',
+          es: 'En cambio, primero leo por encima los encabezados y busco ejemplos de código claros.',
+        },
+        {
+          en: 'Good documentation does not hide the main idea; it shows steps in order.',
+          es: 'La buena documentación no oculta la idea principal; muestra los pasos en orden.',
+        },
+        {
+          en: 'When I see a new technical word, I check the context before opening a dictionary.',
+          es: 'Cuando veo una palabra técnica nueva, reviso el contexto antes de abrir un diccionario.',
+        },
+        {
+          en: 'My friend Luis does not fear English docs now because he reads one page every day.',
+          es: 'Mi amigo Luis ya no le teme a la documentación en inglés porque lee una página cada día.',
+        },
+        {
+          en: 'With patience, reading technical guides becomes easier every single week.',
+          es: 'Con paciencia, leer guías técnicas se vuelve más fácil cada semana.',
+        },
+      ],
+      glossary: [
+        {
+          term: 'beginner',
+          translation: 'principiante',
+          pronunciation: '/bɪˈɡɪnər/',
+          usage: 'This Python guide is great for a beginner. (Esta guía de Python es genial para un principiante.)',
+        },
+        {
+          term: 'documentation',
+          translation: 'documentación técnica',
+          pronunciation: '/ˌdɒkjumenˈteɪʃən/',
+          usage: 'Read the documentation before asking for help. (Lee la documentación antes de pedir ayuda.)',
+        },
+        {
+          term: 'scan',
+          translation: 'escanear / explorar rápidamente',
+          pronunciation: '/skæn/',
+          usage: 'I scan the page to find the right function. (Exploro rápidamente la página para hallar la función correcta.)',
+        },
+        {
+          term: 'headings',
+          translation: 'encabezados / títulos de sección',
+          pronunciation: '/ˈhedɪŋz/',
+          usage: 'Clear headings make long articles easy to read. (Los encabezados claros facilitan leer artículos largos.)',
+        },
+        {
+          term: 'context',
+          translation: 'contexto',
+          pronunciation: '/ˈkɒntekst/',
+          usage: 'You can guess new words from the context. (Puedes deducir palabras nuevas por el contexto.)',
+        },
+        {
+          term: 'guides',
+          translation: 'guías',
+          pronunciation: '/ɡaɪdz/',
+          usage: 'Official guides include useful code snippets. (Las guías oficiales incluyen fragmentos de código útiles.)',
+        },
+      ],
+    },
+    shadowing: [
+      {
+        en: 'I do not translate every single word anymore.',
+        es: 'Ya no traduzco cada palabra.',
+        pronunciationTip: 'Acentúa la segunda sílaba de "trans-LATE" (/trænzˈleɪt/) y pronuncia claro "anymore".',
+      },
+      {
+        en: 'I scan the headings first and look for clear code examples.',
+        es: 'Exploro los encabezados primero y busco ejemplos de código claros.',
+        pronunciationTip: 'Empieza "scan" en /s/ sin "e" y enlaza "look for".',
+      },
+      {
+        en: 'Good documentation does not hide the main idea.',
+        es: 'La buena documentación no oculta la idea principal.',
+        pronunciationTip: 'En "does" pronuncia /dʌz/ (no "does" literal en español) y alarga el diptongo de "hide" (/haɪd/).',
+      },
+      {
+        en: 'Reading technical guides becomes easier every single week.',
+        es: 'Leer guías técnicas se vuelve más fácil cada semana.',
+        pronunciationTip: 'En "guides", la "u" es muda (/ɡaɪdz/); suena como "gaidz".',
+      },
+    ],
+    comprehension: [
+      {
+        id: 'q1',
+        question: 'Why does the speaker not translate every single word anymore?',
+        questionEs: '¿Por qué el hablante ya no traduce cada palabra?',
+        hintEs: 'Mira la segunda oración después de "because".',
+        sampleAnswer: 'Because translating every single word takes too long.',
+        sampleAnswerEs: 'Porque traducir cada palabra toma demasiado tiempo.',
+      },
+      {
+        id: 'q2',
+        question: 'What does the speaker look at first in documentation?',
+        questionEs: '¿Qué mira primero el hablante en la documentación?',
+        hintEs: 'Revisa la tercera oración.',
+        sampleAnswer: 'The speaker scans the headings first and looks for clear code examples.',
+        sampleAnswerEs: 'El hablante primero lee por encima los encabezados y busca ejemplos de código claros.',
+      },
+      {
+        id: 'q3',
+        question: 'What does the speaker check before opening a dictionary?',
+        questionEs: '¿Qué revisa el hablante antes de abrir un diccionario?',
+        hintEs: 'Busca la quinta oración sobre palabras técnicas nuevas.',
+        sampleAnswer: 'The speaker checks the context before opening a dictionary.',
+        sampleAnswerEs: 'El hablante revisa el contexto antes de abrir un diccionario.',
+      },
+      {
+        id: 'q4',
+        question: 'Why does Luis not fear English documentation now?',
+        questionEs: '¿Por qué Luis ya no le teme a la documentación en inglés?',
+        hintEs: 'Lee la sexta oración.',
+        sampleAnswer: 'Because he reads one page of English docs every day.',
+        sampleAnswerEs: 'Porque lee una página de documentación en inglés cada día.',
+      },
+    ],
+    personalization: [
+      {
+        id: 'p1',
+        template: 'When I read documentation, I do not ___; I ___ instead.',
+        instructionEs: 'Usa "do not" o "don’t" para contar un hábito que evitas y qué haces en su lugar.',
+        example: 'When I read documentation, I do not panic; I look at the examples instead.',
+        exampleEs: 'Cuando leo documentación, no entro en pánico; en cambio, miro los ejemplos.',
+      },
+      {
+        id: 'p2',
+        template: 'Good documentation does not ___, it shows ___.',
+        instructionEs: 'Usa "does not" para describir qué hace una buena guía técnica.',
+        example: 'Good documentation does not skip steps; it shows clear commands.',
+        exampleEs: 'La buena documentación no se salta pasos; muestra comandos claros.',
+      },
+      {
+        id: 'p3',
+        template: 'My favorite technical docs are for ___ because ___.',
+        instructionEs: 'Nombra un lenguaje o librería cuya documentación te guste leer.',
+        example: 'My favorite technical docs are for MDN Web Docs because the examples are simple.',
+        exampleEs: 'Mi documentación técnica favorita es MDN Web Docs porque los ejemplos son sencillos.',
+      },
+    ],
+    speaking: {
+      title: 'How I Read Technical Docs (50s)',
+      promptEs:
+        "Explica tu estrategia para leer documentación técnica en inglés durante 50 segundos usando oraciones negativas en presente simple.",
+      promptEn:
+        'Explain your strategy for reading English technical documentation for 50 seconds using negative Present Simple sentences.',
+      durationSeconds: 50,
+      guidingPoints: [
+        'Say what documentation you read for coding',
+        'Mention one thing you don’t do anymore (like translating every word)',
+        'Explain what you scan first (headings, code examples)',
+        'Say what good documentation doesn’t do',
+      ],
+      guidingPointsEs: [
+        'Di qué documentación lees para programar',
+        'Menciona algo que ya no haces (como traducir cada palabra)',
+        'Explica qué exploras primero (encabezados, ejemplos de código)',
+        'Di qué no hace una buena documentación',
+      ],
+    },
+    grammar: {
+      title: "Present Simple negativo (don't / doesn't)",
+      explanationEs:
+        'Para negar verbos de acción en Present Simple, usa "do not / don’t" con I, you, we, they, y "does not / doesn’t" con he, she, it. Importante: después de "doesn’t", el verbo vuelve a su forma base sin "-s" (he doesn’t fear, NO "he doesn’t fears").',
+      examples: [
+        {
+          en: 'I do not translate every single word anymore.',
+          es: 'Ya no traduzco cada palabra.',
+        },
+        {
+          en: 'Good documentation does not hide the main idea.',
+          es: 'La buena documentación no oculta la idea principal.',
+        },
+        {
+          en: 'Luis doesn’t fear English docs now.',
+          es: 'Luis ya no le teme a la documentación en inglés.',
+        },
+      ],
+      exercise: {
+        type: 'fill',
+        prompt: "Completa con el auxiliar negativo en presente simple: \"My classmate ___ fear technical English anymore.\"",
+        promptEs: "Completa con el auxiliar negativo en presente simple: \"Mi compañero ya no le teme al inglés técnico.\"",
+        answer: "doesn't",
+        acceptedAnswers: ["doesn't", 'does not'],
+        feedbackEs:
+          '¡Correcto! Con "my classmate" (he/she) usamos "doesn’t" (o "does not") y el verbo principal se queda en su forma base.',
+      },
+    },
+  },
+  {
+    dayId: 10,
+    date: '2027-01-10',
+    month: 1,
+    week: 2,
+    level: 'A1',
+    category: 'everyday',
+    title: 'A Quiet Sunday Afternoon',
+    topicEs: 'Un domingo tranquilo de descanso',
+    reading: {
+      sentences: [
+        {
+          en: 'Sunday afternoon is my favorite time to rest and recharge my batteries.',
+          es: 'La tarde del domingo es mi momento favorito para descansar y recargar energía.',
+        },
+        {
+          en: 'I never set an alarm on Sunday, so I usually sleep until eight thirty.',
+          es: 'Nunca pongo una alarma el domingo, así que normalmente duermo hasta las ocho y media.',
+        },
+        {
+          en: 'After lunch, I always tidy my room and prepare my clothes for Monday.',
+          es: 'Después del almuerzo, siempre ordeno mi cuarto y preparo mi ropa para el lunes.',
+        },
+        {
+          en: 'Then I often walk to a nearby park and sit under a big tree.',
+          es: 'Luego a menudo camino a un parque cercano y me siento bajo un gran árbol.',
+        },
+        {
+          en: 'Sometimes I bring a paperback book, and sometimes I just listen to music.',
+          es: 'A veces llevo un libro de tapa blanda y a veces solo escucho música.',
+        },
+        {
+          en: 'I rarely open my work laptop on Sunday afternoons because my brain needs a break.',
+          es: 'Rara vez abro mi laptop de trabajo los domingos por la tarde porque mi cerebro necesita un descanso.',
+        },
+        {
+          en: 'When evening comes, I feel calm and ready for a productive week.',
+          es: 'Cuando llega la noche, me siento tranquilo y listo para una semana productiva.',
+        },
+      ],
+      glossary: [
+        {
+          term: 'recharge',
+          translation: 'recargar (energía / batería)',
+          pronunciation: '/ˌriːˈtʃɑːrdʒ/',
+          usage: 'A quiet walk helps me recharge after exams. (Una caminata tranquila me ayuda a recargar energía después de los exámenes.)',
+        },
+        {
+          term: 'tidy',
+          translation: 'ordenar / arreglar',
+          pronunciation: '/ˈtaɪdi/',
+          usage: 'I tidy my desk before going to bed. (Ordeno mi escritorio antes de acostarme.)',
+        },
+        {
+          term: 'nearby',
+          translation: 'cercano / cerca de aquí',
+          pronunciation: '/ˌnɪərˈbaɪ/',
+          usage: 'There is a great coffee shop nearby. (Hay una excelente cafetería cerca.)',
+        },
+        {
+          term: 'rarely',
+          translation: 'rara vez / casi nunca',
+          pronunciation: '/ˈreərli/',
+          usage: 'I rarely drink coffee late at night. (Rara vez tomo café tarde en la noche.)',
+        },
+        {
+          term: 'break',
+          translation: 'descanso / pausa',
+          pronunciation: '/breɪk/',
+          usage: 'Take a five-minute break every hour. (Toma un descanso de cinco minutos cada hora.)',
+        },
+        {
+          term: 'productive',
+          translation: 'productivo',
+          pronunciation: '/prəˈdʌktɪv/',
+          usage: 'Sleep makes your week more productive. (Dormir hace que tu semana sea más productiva.)',
+        },
+      ],
+    },
+    shadowing: [
+      {
+        en: 'Sunday afternoon is my favorite time to rest and recharge.',
+        es: 'La tarde del domingo es mi momento favorito para descansar y recargar energía.',
+        pronunciationTip: 'En "afternoon" acentúa el final: af-ter-NOON. En "recharge" marca la "ch": ri-CHARDZH.',
+      },
+      {
+        en: 'I never set an alarm on Sunday.',
+        es: 'Nunca pongo una alarma el domingo.',
+        pronunciationTip: 'Enlaza "set an alarm" como "se-ta-na-larm" con fluidez.',
+      },
+      {
+        en: 'After lunch, I always tidy my room.',
+        es: 'Después del almuerzo, siempre ordeno mi cuarto.',
+        pronunciationTip: 'Pronuncia "always" como OL-weiz (/ˈɔːlweɪz/) y "tidy" como TAI-di.',
+      },
+      {
+        en: 'I rarely open my laptop because my brain needs a break.',
+        es: 'Rara vez abro mi laptop porque mi cerebro necesita un descanso.',
+        pronunciationTip: 'En "break" pronuncia el diptongo /eɪ/ (como "breik"), no como "brik".',
+      },
+    ],
+    comprehension: [
+      {
+        id: 'q1',
+        question: 'Why does the speaker usually sleep until eight thirty on Sunday?',
+        questionEs: '¿Por qué el hablante normalmente duerme hasta las ocho y media el domingo?',
+        hintEs: 'Revisa la primera parte de la segunda oración.',
+        sampleAnswer: 'Because the speaker never sets an alarm on Sunday.',
+        sampleAnswerEs: 'Porque el hablante nunca pone una alarma el domingo.',
+      },
+      {
+        id: 'q2',
+        question: 'What does the speaker always do after lunch on Sunday?',
+        questionEs: '¿Qué hace siempre el hablante después del almuerzo el domingo?',
+        hintEs: 'Mira la tercera oración.',
+        sampleAnswer: 'After lunch, the speaker always tidies their room and prepares clothes for Monday.',
+        sampleAnswerEs: 'Después del almuerzo, el hablante siempre ordena su cuarto y prepara su ropa para el lunes.',
+      },
+      {
+        id: 'q3',
+        question: 'What does the speaker sometimes do at the nearby park?',
+        questionEs: '¿Qué hace a veces el hablante en el parque cercano?',
+        hintEs: 'Fíjate en la quinta oración.',
+        sampleAnswer: 'Sometimes the speaker brings a paperback book, and sometimes just listens to music.',
+        sampleAnswerEs: 'A veces el hablante lleva un libro de tapa blanda y a veces solo escucha música.',
+      },
+      {
+        id: 'q4',
+        question: 'Why does the speaker rarely open their work laptop on Sunday afternoons?',
+        questionEs: '¿Por qué el hablante rara vez abre su laptop de trabajo los domingos por la tarde?',
+        hintEs: 'Lee la sexta oración después de "because".',
+        sampleAnswer: 'Because the speaker’s brain needs a break.',
+        sampleAnswerEs: 'Porque el cerebro del hablante necesita un descanso.',
+      },
+    ],
+    personalization: [
+      {
+        id: 'p1',
+        template: 'On Sundays, I always ___ and I never ___.',
+        instructionEs: 'Usa "always" y "never" antes del verbo principal para describir tu domingo.',
+        example: 'On Sundays, I always call my family and I never wake up at six.',
+        exampleEs: 'Los domingos siempre llamo a mi familia y nunca me despierto a las seis.',
+      },
+      {
+        id: 'p2',
+        template: 'In the afternoon, I usually ___ or sometimes ___.',
+        instructionEs: 'Cuenta tus actividades típicas de descanso usando "usually" y "sometimes".',
+        example: 'In the afternoon, I usually watch a movie or sometimes go for a walk.',
+        exampleEs: 'Por la tarde normalmente veo una película o a veces salgo a caminar.',
+      },
+      {
+        id: 'p3',
+        template: 'I rarely ___ on weekends because my brain needs ___.',
+        instructionEs: 'Describe algo que evitas el fin de semana para descansar mejor.',
+        example: 'I rarely debug hard code on weekends because my brain needs rest.',
+        exampleEs: 'Rara vez depuro código difícil los fines de semana porque mi cerebro necesita descanso.',
+      },
+    ],
+    speaking: {
+      title: 'My Typical Sunday (50s)',
+      promptEs:
+        "Describe cómo sueles pasar la tarde del domingo durante 50 segundos usando adverbios de frecuencia (always, usually, sometimes, never).",
+      promptEn:
+        'Describe your typical Sunday afternoon for 50 seconds using frequency adverbs (always, usually, sometimes, never).',
+      durationSeconds: 50,
+      guidingPoints: [
+        'Say what time you usually wake up on Sunday',
+        'Mention something you always do to prepare for Monday',
+        'Mention something you sometimes do to relax',
+        'Mention something you never or rarely do on Sunday',
+      ],
+      guidingPointsEs: [
+        'Di a qué hora te despiertas normalmente el domingo',
+        'Menciona algo que siempre haces para prepararte para el lunes',
+        'Menciona algo que a veces haces para relajarte',
+        'Menciona algo que nunca o rara vez haces el domingo',
+      ],
+    },
+    grammar: {
+      title: 'Adverbios de frecuencia (always, usually, sometimes, never)',
+      explanationEs:
+        'Los adverbios de frecuencia indican qué tan seguido ocurre una acción (de mayor a menor frecuencia: always, usually, often, sometimes, rarely y never). Normalmente van antes del verbo principal ("I always tidy"), pero DESPUÉS del verbo "to be" ("I am always calm").',
+      examples: [
+        {
+          en: 'I never set an alarm on Sunday.',
+          es: 'Nunca pongo una alarma el domingo.',
+        },
+        {
+          en: 'I always tidy my room after lunch.',
+          es: 'Siempre ordeno mi cuarto después del almuerzo.',
+        },
+        {
+          en: 'Sometimes I listen to music in the park.',
+          es: 'A veces escucho música en el parque.',
+        },
+      ],
+      exercise: {
+        type: 'choice',
+        prompt: 'Elige la oración con el orden correcto de las palabras:',
+        promptEs: 'Elige la oración con el orden correcto de las palabras ("Siempre estudio inglés los domingos"):',
+        options: [
+          'I study always English on Sunday.',
+          'I always study English on Sunday.',
+          'Always I am study English on Sunday.',
+          'I study English on always Sunday.',
+        ],
+        answer: 'I always study English on Sunday.',
+        feedbackEs:
+          '¡Perfecto! El adverbio de frecuencia ("always") va justo antes del verbo de acción ("study").',
+      },
+    },
+  },
+  {
+    dayId: 11,
+    date: '2027-01-11',
+    month: 1,
+    week: 2,
+    level: 'A1',
+    category: 'everyday',
+    title: 'Things I Like and Dislike',
+    topicEs: 'Gustos, pasatiempos y preferencias',
+    reading: {
+      sentences: [
+        {
+          en: 'Everyone has different hobbies, and talking about preferences is a great way to make friends.',
+          es: 'Todos tienen pasatiempos diferentes y hablar sobre preferencias es una gran forma de hacer amigos.',
+        },
+        {
+          en: 'In my free time, I love listening to lo-fi music and cooking simple dinners.',
+          es: 'En mi tiempo libre me encanta escuchar música lo-fi y cocinar cenas simples.',
+        },
+        {
+          en: 'I also like solving logic puzzles and playing chess with my older cousin.',
+          es: 'También me gusta resolver acertijos de lógica y jugar ajedrez con mi primo mayor.',
+        },
+        {
+          en: 'On the other hand, there are a few things I really dislike.',
+          es: 'Por otro lado, hay algunas cosas que realmente me desagradan.',
+        },
+        {
+          en: 'I hate waiting in long lines at the bank or getting stuck in heavy traffic.',
+          es: 'Odio esperar en filas largas en el banco o quedarme atrapado en un atasco.',
+        },
+        {
+          en: 'I also do not enjoy waking up early on rainy winter mornings.',
+          es: 'Tampoco me gusta despertarme temprano en mañanas lluviosas de invierno.',
+        },
+        {
+          en: 'Knowing what I enjoy helps me plan a happier balance between study and fun.',
+          es: 'Saber lo que disfruto me ayuda a planear un equilibrio más feliz entre estudio y diversión.',
+        },
+      ],
+      glossary: [
+        {
+          term: 'hobbies',
+          translation: 'pasatiempos / aficiones',
+          pronunciation: '/ˈhɒbiz/',
+          usage: 'Coding and cycling are my main hobbies. (Programar y andar en bici son mis principales pasatiempos.)',
+        },
+        {
+          term: 'preferences',
+          translation: 'preferencias / gustos',
+          pronunciation: '/ˈprefərənsɪz/',
+          usage: 'You can change your language preferences in settings. (Puedes cambiar tus preferencias de idioma en ajustes.)',
+        },
+        {
+          term: 'solving',
+          translation: 'resolver / resolviendo',
+          pronunciation: '/ˈsɒlvɪŋ/',
+          usage: 'I enjoy solving tricky math problems. (Disfruto resolver problemas difíciles de matemáticas.)',
+        },
+        {
+          term: 'heavy traffic',
+          translation: 'tráfico pesado / mucho tráfico',
+          pronunciation: '/ˈhevi ˈtræfɪk/',
+          usage: 'We arrived late because of heavy traffic. (Llegamos tarde por el tráfico pesado.)',
+        },
+        {
+          term: 'enjoy',
+          translation: 'disfrutar',
+          pronunciation: '/ɪnˈdʒɔɪ/',
+          usage: 'Do you enjoy reading sci-fi books? (¿Disfrutas leer libros de ciencia ficción?)',
+        },
+        {
+          term: 'balance',
+          translation: 'equilibrio / balance',
+          pronunciation: '/ˈbæləns/',
+          usage: 'A healthy balance prevents burnout. (Un equilibrio saludable evita el agotamiento.)',
+        },
+      ],
+    },
+    shadowing: [
+      {
+        en: 'I love listening to lo-fi music and cooking simple dinners.',
+        es: 'Me encanta escuchar música lo-fi y cocinar cenas simples.',
+        pronunciationTip: 'Suaviza la "g" final de "-ing" (/ɪŋ/) para que suene natural, sin una "g" dura al final.',
+      },
+      {
+        en: 'I also like solving logic puzzles and playing chess.',
+        es: 'También me gusta resolver acertijos de lógica y jugar ajedrez.',
+        pronunciationTip: 'En "chess" pronuncia la "ch" fuerte (/tʃes/) y marca "puzzles" como PA-zelz.',
+      },
+      {
+        en: 'I hate waiting in long lines or getting stuck in heavy traffic.',
+        es: 'Odio esperar en filas largas o quedarme atrapado en un atasco.',
+        pronunciationTip: 'En "hate" pronuncia la "h" soplada y el diptongo /eɪ/: /heɪt/.',
+      },
+      {
+        en: 'Knowing what I enjoy helps me plan a happier balance.',
+        es: 'Saber lo que disfruto me ayuda a planear un equilibrio más feliz.',
+        pronunciationTip: 'La "k" de "knowing" es muda: NOU-ing (/ˈnəʊɪŋ/).',
+      },
+    ],
+    comprehension: [
+      {
+        id: 'q1',
+        question: 'What two things does the speaker love doing in their free time?',
+        questionEs: '¿Qué dos cosas le encanta hacer al hablante en su tiempo libre?',
+        hintEs: 'Mira la segunda oración de la lectura.',
+        sampleAnswer: 'The speaker loves listening to lo-fi music and cooking simple dinners.',
+        sampleAnswerEs: 'Al hablante le encanta escuchar música lo-fi y cocinar cenas simples.',
+      },
+      {
+        id: 'q2',
+        question: 'Who does the speaker play chess with?',
+        questionEs: '¿Con quién juega ajedrez el hablante?',
+        hintEs: 'Revisa el final de la tercera oración.',
+        sampleAnswer: 'The speaker plays chess with their older cousin.',
+        sampleAnswerEs: 'El hablante juega ajedrez con su primo mayor.',
+      },
+      {
+        id: 'q3',
+        question: 'What two things does the speaker hate doing?',
+        questionEs: '¿Qué dos cosas odia hacer el hablante?',
+        hintEs: 'Busca la palabra "hate" en la quinta oración.',
+        sampleAnswer: 'The speaker hates waiting in long lines at the bank and getting stuck in heavy traffic.',
+        sampleAnswerEs: 'El hablante odia esperar en filas largas en el banco y quedarse atrapado en un atasco.',
+      },
+      {
+        id: 'q4',
+        question: 'What does the speaker not enjoy on rainy winter mornings?',
+        questionEs: '¿Qué no disfruta el hablante en las mañanas lluviosas de invierno?',
+        hintEs: 'Lee la sexta oración.',
+        sampleAnswer: 'The speaker does not enjoy waking up early on rainy winter mornings.',
+        sampleAnswerEs: 'Al hablante no le gusta despertarse temprano en las mañanas lluviosas de invierno.',
+      },
+    ],
+    personalization: [
+      {
+        id: 'p1',
+        template: 'In my free time, I love ___ and ___.',
+        instructionEs: 'Completa con dos verbos terminados en "-ing" (por ejemplo: playing games, coding).',
+        example: 'In my free time, I love building small apps and watching tech videos.',
+        exampleEs: 'En mi tiempo libre me encanta construir aplicaciones pequeñas y ver videos de tecnología.',
+      },
+      {
+        id: 'p2',
+        template: 'I really like ___ with my friends.',
+        instructionEs: 'Menciona una actividad con "-ing" que disfrutas hacer con amigos.',
+        example: 'I really like playing soccer and drinking coffee with my friends.',
+        exampleEs: 'Realmente me gusta jugar fútbol y tomar café con mis amigos.',
+      },
+      {
+        id: 'p3',
+        template: 'I hate ___ because it is ___.',
+        instructionEs: 'Usa un verbo con "-ing" para describir algo que no te gusta.',
+        example: 'I hate fixing broken printers because it is super frustrating.',
+        exampleEs: 'Odio arreglar impresoras dañadas porque es súper frustrante.',
+      },
+    ],
+    speaking: {
+      title: 'My Likes and Dislikes (50s)',
+      promptEs:
+        "Habla durante 50 segundos sobre actividades que te encanta hacer, que te gusta hacer y que odias hacer usando la estructura verbo + forma en -ing.",
+      promptEn:
+        'Talk for 50 seconds about activities you love, like, and hate doing using verb + -ing.',
+      durationSeconds: 50,
+      guidingPoints: [
+        'Share two hobbies you love doing in your free time',
+        'Mention one coding or study activity you like doing',
+        'Mention one everyday thing you hate doing',
+        'Say how you keep a good balance between study and fun',
+      ],
+      guidingPointsEs: [
+        'Comparte dos pasatiempos que te encanta hacer en tu tiempo libre',
+        'Menciona una actividad de programación o estudio que te gusta hacer',
+        'Menciona una cosa cotidiana que odias hacer',
+        'Di cómo mantienes un buen equilibrio entre el estudio y la diversión',
+      ],
+    },
+    grammar: {
+      title: 'Like / love / hate + verbo con -ing',
+      explanationEs:
+        'Cuando hablamos de gustos y pasatiempos en general, podemos usar la forma en "-ing" después de "like", "love" y "hate". Con "enjoy", si lo que sigue es un verbo, usamos la forma en "-ing": "I love listening", "I hate waiting".',
+      examples: [
+        {
+          en: 'I love listening to lo-fi music.',
+          es: 'Me encanta escuchar música lo-fi.',
+        },
+        {
+          en: 'I like solving logic puzzles.',
+          es: 'Me gusta resolver acertijos de lógica.',
+        },
+        {
+          en: 'I hate waiting in long lines.',
+          es: 'Odio esperar en filas largas.',
+        },
+      ],
+      exercise: {
+        type: 'fill',
+        prompt: 'Completa con la forma correcta de "solve": "Most developers enjoy ___ difficult problems."',
+        promptEs: 'Completa con la forma correcta de "solve" (resolver): "La mayoría de los desarrolladores disfrutan al ___ problemas difíciles."',
+        answer: 'solving',
+        acceptedAnswers: ['solving'],
+        feedbackEs:
+          '¡Excelente! Después de "enjoy" usamos el verbo en "-ing". Como "solve" termina en "-e" muda, la quitamos y añadimos "-ing": "solving".',
+      },
+    },
+  },
+  {
+    dayId: 12,
+    date: '2027-01-12',
+    month: 1,
+    week: 2,
+    level: 'A1',
+    category: 'software',
+    title: 'Asking for Help in a Dev Chat',
+    topicEs: 'Hacer preguntas claras en chats de desarrollo',
+    reading: {
+      sentences: [
+        {
+          en: 'Asking clear questions in a developer chat saves everyone a lot of time.',
+          es: 'Hacer preguntas claras en un chat de desarrollo le ahorra mucho tiempo a todos.',
+        },
+        {
+          en: 'Before I send a message, I explain my goal and paste the exact error message.',
+          es: 'Antes de enviar un mensaje, explico mi objetivo y pego el mensaje de error exacto.',
+        },
+        {
+          en: 'For example, I ask, "Do you know why this API returns an empty list?"',
+          es: 'Por ejemplo, pregunto: "¿Sabes por qué esta API devuelve una lista vacía?"',
+        },
+        {
+          en: 'Senior developers appreciate specific questions instead of a single word like "help".',
+          es: 'Los desarrolladores senior valoran las preguntas específicas en lugar de una sola palabra como "ayuda".',
+        },
+        {
+          en: 'Sometimes a mentor replies, "Does the request include the right header?"',
+          es: 'A veces un mentor responde: "¿La petición incluye el encabezado correcto?"',
+        },
+        {
+          en: 'Then I check my code, test the fix, and share the working solution in the thread.',
+          es: 'Luego reviso mi código, pruebo la corrección y comparto la solución que funcionó en el hilo.',
+        },
+        {
+          en: 'Polite and clear communication builds trust inside every software team.',
+          es: 'La comunicación amable y clara genera confianza en cualquier equipo de software.',
+        },
+      ],
+      glossary: [
+        {
+          term: 'paste',
+          translation: 'pegar (texto o código)',
+          pronunciation: '/peɪst/',
+          usage: 'Copy and paste the error log into the chat. (Copia y pega el registro de error en el chat.)',
+        },
+        {
+          term: 'returns',
+          translation: 'devuelve / retorna',
+          pronunciation: '/rɪˈtɜːrnz/',
+          usage: 'This function returns a boolean value. (Esta función devuelve un valor booleano.)',
+        },
+        {
+          term: 'appreciate',
+          translation: 'valorar / agradecer',
+          pronunciation: '/əˈpriːʃieɪt/',
+          usage: 'I really appreciate your quick feedback. (Realmente agradezco tu retroalimentación rápida.)',
+        },
+        {
+          term: 'request',
+          translation: 'petición / solicitud',
+          pronunciation: '/rɪˈkwest/',
+          usage: 'The server received my HTTP request. (El servidor recibió mi petición HTTP.)',
+        },
+        {
+          term: 'thread',
+          translation: 'hilo de conversación',
+          pronunciation: '/θred/',
+          usage: 'Please reply inside the same Slack thread. (Por favor responde dentro del mismo hilo de Slack.)',
+        },
+        {
+          term: 'trust',
+          translation: 'confianza',
+          pronunciation: '/trʌst/',
+          usage: 'Honest updates build trust with teammates. (Las actualizaciones honestas construyen confianza con los compañeros.)',
+        },
+      ],
+    },
+    shadowing: [
+      {
+        en: 'Asking clear questions saves everyone a lot of time.',
+        es: 'Hacer preguntas claras le ahorra mucho tiempo a todos.',
+        pronunciationTip: 'En "questions" pronuncia KWES-chonz (/ˈkwestʃənz/) y marca la "-s" de "saves".',
+      },
+      {
+        en: 'Do you know why this API returns an empty list?',
+        es: '¿Sabes por qué esta API devuelve una lista vacía?',
+        pronunciationTip: 'Deletrea "API" en inglés: ei-pi-ai (/ˌeɪ piː ˈaɪ/) y sube el tono al final.',
+      },
+      {
+        en: 'Does the request include the right header?',
+        es: '¿La petición incluye el encabezado correcto?',
+        pronunciationTip: 'Acentúa la segunda sílaba en "re-QUEST" y en "in-CLUDE", y sopla suave la "h" de "header".',
+      },
+      {
+        en: 'Polite and clear communication builds trust inside every team.',
+        es: 'La comunicación amable y clara genera confianza en cualquier equipo.',
+        pronunciationTip: 'En "builds" la "u" es muda (/bɪldz/), suena como "bildz".',
+      },
+    ],
+    comprehension: [
+      {
+        id: 'q1',
+        question: 'What two things does the speaker include when asking for help in a dev chat?',
+        questionEs: '¿Qué dos cosas incluye el hablante al pedir ayuda en un chat de desarrollo?',
+        hintEs: 'Mira la segunda oración de la lectura.',
+        sampleAnswer: 'The speaker explains their goal and pastes the exact error message.',
+        sampleAnswerEs: 'El hablante explica su objetivo y pega el mensaje de error exacto.',
+      },
+      {
+        id: 'q2',
+        question: 'What kind of questions do senior developers appreciate?',
+        questionEs: '¿Qué tipo de preguntas valoran los desarrolladores senior?',
+        hintEs: 'Revisa la cuarta oración.',
+        sampleAnswer: 'They appreciate specific questions instead of a single word like "help".',
+        sampleAnswerEs: 'Valoran las preguntas específicas en lugar de una sola palabra como "ayuda".',
+      },
+      {
+        id: 'q3',
+        question: 'What does the speaker do after testing the fix?',
+        questionEs: '¿Qué hace el hablante después de probar la corrección?',
+        hintEs: 'Fíjate en el final de la sexta oración.',
+        sampleAnswer: 'The speaker shares the working solution in the thread.',
+        sampleAnswerEs: 'El hablante comparte la solución que funcionó en el hilo.',
+      },
+      {
+        id: 'q4',
+        question: 'What does polite and clear communication build inside a team?',
+        questionEs: '¿Qué genera la comunicación amable y clara en un equipo?',
+        hintEs: 'Lee la última oración del texto.',
+        sampleAnswer: 'It builds trust inside every software team.',
+        sampleAnswerEs: 'Genera confianza en cualquier equipo de software.',
+      },
+    ],
+    personalization: [
+      {
+        id: 'p1',
+        template: 'Do you know why ___ returns ___?',
+        instructionEs: 'Escribe una pregunta técnica real usando "Do you..."',
+        example: 'Do you know why this function returns undefined?',
+        exampleEs: '¿Sabes por qué esta función devuelve undefined?',
+      },
+      {
+        id: 'p2',
+        template: 'Does ___ work with ___?',
+        instructionEs: 'Formula una pregunta en tercera persona singular usando "Does..."',
+        example: 'Does this library work with TypeScript five?',
+        exampleEs: '¿Esta librería funciona con TypeScript cinco?',
+      },
+      {
+        id: 'p3',
+        template: 'Before I ask in a chat, I check ___ and paste ___.',
+        instructionEs: 'Describe tu propia lista de verificación antes de pedir ayuda técnica.',
+        example: 'Before I ask in a chat, I check the console logs and paste the error line.',
+        exampleEs: 'Antes de preguntar en un chat, reviso los registros de la consola y pego la línea del error.',
+      },
+    ],
+    speaking: {
+      title: 'Asking Clear Tech Questions (50s)',
+      promptEs:
+        "Explica cómo pides ayuda en un chat de desarrolladores durante 50 segundos e incluye una pregunta con \"Do...\" y otra con \"Does...\".",
+      promptEn:
+        'Explain how you ask for help in a developer chat for 50 seconds, and include one "Do..." question and one "Does..." question.',
+      durationSeconds: 50,
+      guidingPoints: [
+        'Say what information you include before asking for help',
+        'Ask one example question starting with "Do you..."',
+        'Ask one example question starting with "Does the..."',
+        'Say what you do after you solve the bug',
+      ],
+      guidingPointsEs: [
+        'Di qué información incluyes antes de pedir ayuda',
+        'Haz una pregunta de ejemplo empezando con "Do you..."',
+        'Haz una pregunta de ejemplo empezando con "Does the..."',
+        'Di qué haces después de resolver el error',
+      ],
+    },
+    grammar: {
+      title: 'Preguntas en Present Simple (Do / Does)',
+      explanationEs:
+        'Para hacer preguntas en Present Simple con verbos de acción, coloca "Do" (con I, you, we, they) o "Does" (con he, she, it) al principio. Cuando usas "Does", el verbo principal va en forma base sin "-s" ("Does the request include...?", NO "includes").',
+      examples: [
+        {
+          en: 'Do you know why this API returns an empty list?',
+          es: '¿Sabes por qué esta API devuelve una lista vacía?',
+        },
+        {
+          en: 'Does the request include the right header?',
+          es: '¿La petición incluye el encabezado correcto?',
+        },
+        {
+          en: 'Do they use Discord for class projects?',
+          es: '¿Usan Discord para los proyectos de clase?',
+        },
+      ],
+      exercise: {
+        type: 'choice',
+        prompt: 'Completa la pregunta técnica: "___ the server run on port 3000?"',
+        promptEs: 'Completa la pregunta técnica: "¿El servidor se ejecuta en el puerto 3000?"',
+        options: ['Do', 'Does', 'Is', 'Are'],
+        answer: 'Does',
+        feedbackEs:
+          '¡Muy bien! "The server" equivale a "it" y el verbo es "run" (acción), por lo que la pregunta empieza con "Does".',
+      },
+    },
+  },
+  {
+    dayId: 13,
+    date: '2027-01-13',
+    month: 1,
+    week: 2,
+    level: 'A1',
+    category: 'everyday',
+    title: 'Shopping for Groceries',
+    topicEs: 'Compras semanales en el supermercado',
+    reading: {
+      sentences: [
+        {
+          en: 'Every Wednesday evening, I go to the supermarket near my apartment.',
+          es: 'Cada miércoles por la tarde voy al supermercado cerca de mi departamento.',
+        },
+        {
+          en: 'Before leaving, I check the fridge so I do not buy extra food.',
+          es: 'Antes de salir reviso el refrigerador para no comprar comida de más.',
+        },
+        {
+          en: 'We have some rice and some olive oil, so I do not need any grains today.',
+          es: 'Tenemos algo de arroz y aceite de oliva, así que hoy no necesito granos.',
+        },
+        {
+          en: 'However, we do not have any milk, bread, or fresh fruit left.',
+          es: 'Sin embargo, no nos queda nada de leche, pan ni fruta fresca.',
+        },
+        {
+          en: 'At the store, I put some bananas, tomatoes, and eggs into my shopping basket.',
+          es: 'En la tienda pongo algunos plátanos, tomates y huevos en mi canasta de compras.',
+        },
+        {
+          en: 'I also pick up some yogurt and a bag of coffee beans for the week.',
+          es: 'También compro algo de yogur y una bolsa de café en grano para la semana.',
+        },
+        {
+          en: 'At checkout, I pay by card and carry everything home in reusable bags.',
+          es: 'En la caja pago con tarjeta y llevo todo a casa en bolsas reutilizables.',
+        },
+      ],
+      glossary: [
+        {
+          term: 'fridge',
+          translation: 'refrigerador / nevera',
+          pronunciation: '/frɪdʒ/',
+          usage: 'There is cold water in the fridge. (Hay agua fría en el refrigerador.)',
+        },
+        {
+          term: 'however',
+          translation: 'sin embargo',
+          pronunciation: '/haʊˈevər/',
+          usage: 'The task is long; however, it is very clear. (La tarea es larga; sin embargo, es muy clara.)',
+        },
+        {
+          term: 'basket',
+          translation: 'canasta / cesta',
+          pronunciation: '/ˈbæskɪt/',
+          usage: 'Grab a small basket if you only need three items. (Toma una canasta pequeña si solo necesitas tres cosas.)',
+        },
+        {
+          term: 'pick up',
+          translation: 'recoger / comprar de paso',
+          pronunciation: '/pɪk ʌp/',
+          usage: 'I need to pick up some bread after class. (Necesito comprar pan después de clase.)',
+        },
+        {
+          term: 'checkout',
+          translation: 'caja (de pago)',
+          pronunciation: '/ˈtʃekaʊt/',
+          usage: 'The line at checkout is moving fast. (La fila en la caja avanza rápido.)',
+        },
+        {
+          term: 'reusable bags',
+          translation: 'bolsas reutilizables',
+          pronunciation: '/riːˈjuːzəbəl bæɡz/',
+          usage: 'We always bring reusable bags to the market. (Siempre llevamos bolsas reutilizables al mercado.)',
+        },
+      ],
+    },
+    shadowing: [
+      {
+        en: 'Before leaving, I check the fridge.',
+        es: 'Antes de salir reviso el refrigerador.',
+        pronunciationTip: 'Alarga la vocal de "leaving" (/ˈliːvɪŋ/) y pronuncia "fridge" con una "d" muda: /frɪdʒ/.',
+      },
+      {
+        en: 'We have some rice and some olive oil.',
+        es: 'Tenemos algo de arroz y aceite de oliva.',
+        pronunciationTip: 'Pronuncia "some" corto (/sʌm/) y enlaza "olive oil" con suavidad.',
+      },
+      {
+        en: 'We do not have any milk, bread, or fresh fruit left.',
+        es: 'No nos queda nada de leche, pan ni fruta fresca.',
+        pronunciationTip: 'En "fruit", la "i" es muda: pronuncia /fruːt/ ("frut").',
+      },
+      {
+        en: 'At checkout, I pay by card and use reusable bags.',
+        es: 'En la caja pago con tarjeta y uso bolsas reutilizables.',
+        pronunciationTip: 'Marca bien la "ch" de "checkout" (/ˈtʃekaʊt/) y pronuncia "re-U-sa-ble".',
+      },
+    ],
+    comprehension: [
+      {
+        id: 'q1',
+        question: 'When does the speaker go to the supermarket?',
+        questionEs: '¿Cuándo va el hablante al supermercado?',
+        hintEs: 'Mira la primera oración de la lectura.',
+        sampleAnswer: 'The speaker goes to the supermarket every Wednesday evening.',
+        sampleAnswerEs: 'El hablante va al supermercado cada miércoles por la tarde.',
+      },
+      {
+        id: 'q2',
+        question: 'Why does the speaker check the fridge before leaving?',
+        questionEs: '¿Por qué revisa el hablante el refrigerador antes de salir?',
+        hintEs: 'Revisa la segunda oración después de "so".',
+        sampleAnswer: 'So the speaker does not buy extra food.',
+        sampleAnswerEs: 'Para que el hablante no compre comida de más.',
+      },
+      {
+        id: 'q3',
+        question: 'Which three items do they NOT have left?',
+        questionEs: '¿Qué tres productos NO les quedan?',
+        hintEs: 'Busca la cuarta oración con la palabra "any".',
+        sampleAnswer: 'They do not have any milk, bread, or fresh fruit left.',
+        sampleAnswerEs: 'No les queda nada de leche, pan ni fruta fresca.',
+      },
+      {
+        id: 'q4',
+        question: 'How does the speaker pay and carry the groceries home?',
+        questionEs: '¿Cómo paga el hablante y cómo lleva las compras a casa?',
+        hintEs: 'Lee la última oración del texto.',
+        sampleAnswer: 'The speaker pays by card and carries everything home in reusable bags.',
+        sampleAnswerEs: 'El hablante paga con tarjeta y lleva todo a casa en bolsas reutilizables.',
+      },
+    ],
+    personalization: [
+      {
+        id: 'p1',
+        template: 'In my kitchen right now, I have some ___ and some ___.',
+        instructionEs: 'Usa "some" con dos alimentos que sí tienes hoy (contables en plural o incontables).',
+        example: 'In my kitchen right now, I have some coffee and some eggs.',
+        exampleEs: 'En mi cocina ahora mismo tengo algo de café y algunos huevos.',
+      },
+      {
+        id: 'p2',
+        template: 'I do not have any ___ or ___ today.',
+        instructionEs: 'Usa "any" en una oración negativa sobre lo que te hace falta comprar.',
+        example: 'I do not have any milk or apples today.',
+        exampleEs: 'Hoy no tengo nada de leche ni manzanas.',
+      },
+      {
+        id: 'p3',
+        template: 'At the supermarket, I usually pick up some ___ for my study week.',
+        instructionEs: 'Cuenta qué compras normalmente para aguantar tu semana de estudio.',
+        example: 'At the supermarket, I usually pick up some oats and nuts for my study week.',
+        exampleEs: 'En el supermercado normalmente compro algo de avena y frutos secos para mi semana de estudio.',
+      },
+    ],
+    speaking: {
+      title: 'My Weekly Grocery List (50s)',
+      promptEs:
+        "Describe tu compra semanal de alimentos durante 50 segundos usando \"some\" en oraciones afirmativas y \"any\" en oraciones negativas.",
+      promptEn:
+        'Describe your weekly grocery shopping for 50 seconds using "some" in affirmative sentences and "any" in negative sentences.',
+      durationSeconds: 50,
+      guidingPoints: [
+        'Say when and where you buy groceries',
+        'Name two things you already have using "some"',
+        'Name two things you don’t have using "any"',
+        'Say what you put in your basket and how you pay',
+      ],
+      guidingPointsEs: [
+        'Di cuándo y dónde haces las compras',
+        'Nombra dos cosas que ya tienes usando "some"',
+        'Nombra dos cosas que no tienes usando "any"',
+        'Di qué pones en tu canasta y cómo pagas',
+      ],
+    },
+    grammar: {
+      title: 'Sustantivos contables e incontables (some / any)',
+      explanationEs:
+        'Los sustantivos contables tienen plural (bananas, eggs) y los incontables no se cuentan por unidad ni llevan "-s" (milk, rice, bread, coffee). Usamos "some" en oraciones afirmativas con ambos tipos ("some rice", "some eggs"), y normalmente usamos "any" en negativas y preguntas ("We don’t have any milk"). En ofrecimientos y peticiones es común usar "some": "Would you like some coffee?".',
+      examples: [
+        {
+          en: 'We have some rice and some olive oil.',
+          es: 'Tenemos algo de arroz y aceite de oliva.',
+        },
+        {
+          en: 'I put some bananas and eggs into my basket.',
+          es: 'Pongo algunos plátanos y huevos en mi canasta.',
+        },
+        {
+          en: 'We do not have any milk or bread left.',
+          es: 'No nos queda nada de leche ni pan.',
+        },
+      ],
+      exercise: {
+        type: 'choice',
+        prompt: 'Elige la palabra correcta: "There isn’t ___ coffee in the kitchen."',
+        promptEs: 'Elige la palabra correcta: "No hay café en la cocina."',
+        options: ['some', 'any', 'a', 'many'],
+        answer: 'any',
+        feedbackEs:
+          '¡Exacto! La oración es negativa ("isn’t") y "coffee" es incontable, así que usamos "any".',
+      },
+    },
+  },
+  {
+    dayId: 14,
+    date: '2027-01-14',
+    month: 1,
+    week: 2,
+    level: 'A1',
+    category: 'software',
+    title: 'My First Git Repository',
+    topicEs: 'Control de versiones básico con Git',
+    reading: {
+      sentences: [
+        {
+          en: 'Today I create my first Git repository for a small web project.',
+          es: 'Hoy creo mi primer repositorio de Git para un pequeño proyecto web.',
+        },
+        {
+          en: 'This folder on my laptop holds all my HTML and CSS files.',
+          es: 'Esta carpeta en mi laptop contiene todos mis archivos HTML y CSS.',
+        },
+        {
+          en: 'First, I run "git init" in the terminal to create the repository.',
+          es: 'Primero ejecuto "git init" en la terminal para crear el repositorio.',
+        },
+        {
+          en: 'These two new files look ready, so I stage them with "git add".',
+          es: 'Estos dos archivos nuevos se ven listos, así que los preparo con "git add".',
+        },
+        {
+          en: 'Then I write a short commit message that explains my changes.',
+          es: 'Luego escribo un breve mensaje de commit que explica mis cambios.',
+        },
+        {
+          en: 'That old folder called "project_final_v2" is gone forever, and I feel relieved.',
+          es: 'Esa carpeta antigua llamada "project_final_v2" desapareció para siempre y me siento aliviado.',
+        },
+        {
+          en: 'Those remote commits on GitHub keep my work organized and easy to share.',
+          es: 'Esos commits remotos en GitHub mantienen mi trabajo organizado y fácil de compartir.',
+        },
+      ],
+      glossary: [
+        {
+          term: 'repository',
+          translation: 'repositorio',
+          pronunciation: '/rɪˈpɒzɪtəri/',
+          usage: 'Clone the repository before writing code. (Clona el repositorio antes de escribir código.)',
+        },
+        {
+          term: 'changes',
+          translation: 'cambios',
+          pronunciation: '/ˈtʃeɪndʒɪz/',
+          usage: 'Review your changes before you commit. (Revisa tus cambios antes de hacer el commit.)',
+        },
+        {
+          term: 'stage',
+          translation: 'preparar (archivos para commit)',
+          pronunciation: '/steɪdʒ/',
+          usage: 'Stage only the files you want to commit. (Prepara solo los archivos que quieres incluir en el commit.)',
+        },
+        {
+          term: 'commit message',
+          translation: 'mensaje de confirmación (commit)',
+          pronunciation: '/kəˈmɪt ˈmesɪdʒ/',
+          usage: 'Write a clear commit message in English. (Escribe un mensaje de commit claro en inglés.)',
+        },
+        {
+          term: 'relieved',
+          translation: 'aliviado',
+          pronunciation: '/rɪˈliːvd/',
+          usage: 'I felt relieved when all tests passed. (Me sentí aliviado cuando todas las pruebas pasaron.)',
+        },
+        {
+          term: 'remote',
+          translation: 'remoto (en la nube / servidor)',
+          pronunciation: '/rɪˈməʊt/',
+          usage: 'Push your branch to the remote server. (Sube tu rama al servidor remoto.)',
+        },
+      ],
+    },
+    shadowing: [
+      {
+        en: 'Today I create my first Git repository.',
+        es: 'Hoy creo mi primer repositorio de Git.',
+        pronunciationTip: 'Acentúa la segunda sílaba en "re-PO-si-to-ry" (/rɪˈpɒzɪtəri/) y pronuncia "Git" con "g" fuerte.',
+      },
+      {
+        en: 'This folder on my laptop holds all my files.',
+        es: 'Esta carpeta en mi laptop contiene todos mis archivos.',
+        pronunciationTip: 'Pronuncia "this" con vocal corta (/ðɪs/) y sopla suavemente la "h" de "holds".',
+      },
+      {
+        en: 'These two new files look ready, so I stage them.',
+        es: 'Estos dos archivos nuevos se ven listos, así que los preparo.',
+        pronunciationTip: 'Alarga la vocal de "these" (/ðiːz/) para diferenciarla claramente de "this" (/ðɪs/).',
+      },
+      {
+        en: 'Those remote commits on GitHub keep my work organized.',
+        es: 'Esos commits remotos en GitHub mantienen mi trabajo organizado.',
+        pronunciationTip: 'En "those" marca el diptongo /əʊ/ y la "z" final vibrada (/ðəʊz/).',
+      },
+    ],
+    comprehension: [
+      {
+        id: 'q1',
+        question: 'Which command does the speaker run to create the repository?',
+        questionEs: '¿Qué comando ejecuta el hablante para crear el repositorio?',
+        hintEs: 'Busca el comando entre comillas en la tercera oración.',
+        sampleAnswer: 'First, the speaker runs "git init" in the terminal.',
+        sampleAnswerEs: 'Primero, el hablante ejecuta "git init" en la terminal.',
+      },
+      {
+        id: 'q2',
+        question: 'How does the speaker stage the two new files?',
+        questionEs: '¿Cómo prepara el hablante los dos archivos nuevos?',
+        hintEs: 'Mira el final de la cuarta oración.',
+        sampleAnswer: 'The speaker stages them with "git add".',
+        sampleAnswerEs: 'El hablante los prepara con "git add".',
+      },
+      {
+        id: 'q3',
+        question: 'What does the short commit message explain?',
+        questionEs: '¿Qué explica el mensaje corto de commit?',
+        hintEs: 'Revisa la quinta oración.',
+        sampleAnswer: 'It explains what the speaker changed.',
+        sampleAnswerEs: 'Explica qué cambió el hablante.',
+      },
+      {
+        id: 'q4',
+        question: 'Why are the remote commits on GitHub helpful?',
+        questionEs: '¿Por qué son útiles los commits remotos en GitHub?',
+        hintEs: 'Lee la última oración del texto.',
+        sampleAnswer: 'They keep the speaker’s work organized and easy to share.',
+        sampleAnswerEs: 'Mantienen el trabajo del hablante organizado y fácil de compartir.',
+      },
+    ],
+    personalization: [
+      {
+        id: 'p1',
+        template: 'This ___ on my computer is my main project right now.',
+        instructionEs: 'Usa "this" para señalar un proyecto o carpeta cercana en singular.',
+        example: 'This folder on my computer is my main project right now.',
+        exampleEs: 'Esta carpeta en mi computadora es mi proyecto principal ahora mismo.',
+      },
+      {
+        id: 'p2',
+        template: 'These ___ are ready for my next commit.',
+        instructionEs: 'Usa "these" para referirte a archivos o cambios en plural que estás trabajando.',
+        example: 'These three TypeScript files are ready for my next commit.',
+        exampleEs: 'Estos tres archivos de TypeScript están listos para mi próximo commit.',
+      },
+      {
+        id: 'p3',
+        template: 'Those ___ on GitHub help me ___.',
+        instructionEs: 'Usa "those" para hablar de repositorios o commits remotos (en plural y más lejanos).',
+        example: 'Those public repositories on GitHub help me show my portfolio.',
+        exampleEs: 'Esos repositorios públicos en GitHub me ayudan a mostrar mi portafolio.',
+      },
+    ],
+    speaking: {
+      title: 'My Basic Git Workflow (50s)',
+      promptEs:
+        "Explica tu flujo de trabajo básico con Git durante 50 segundos usando demostrativos (this, that, these, those) para referirte a carpetas, archivos y commits.",
+      promptEn:
+        'Explain your basic Git workflow for 50 seconds using demonstratives (this, that, these, those) to refer to folders, files, and commits.',
+      durationSeconds: 50,
+      guidingPoints: [
+        'Point to your local project folder using "this"',
+        'Explain the commands "git init" and "git add"',
+        'Refer to your changed files using "these"',
+        'Mention remote commits on GitHub using "those" or "that"',
+      ],
+      guidingPointsEs: [
+        'Señala tu carpeta de proyecto local usando "this"',
+        'Explica los comandos "git init" y "git add"',
+        'Refiérete a tus archivos modificados usando "these"',
+        'Menciona los commits remotos en GitHub usando "those" o "that"',
+      ],
+    },
+    grammar: {
+      title: 'Demostrativos (this, that, these, those)',
+      explanationEs:
+        'Los demostrativos señalan objetos según distancia y cantidad. Para cosas CERCANAS usa "this" (singular: this folder) y "these" (plural: these files). Para cosas LEJANAS o remotas usa "that" (singular: that old folder) y "those" (plural: those remote commits).',
+      examples: [
+        {
+          en: 'This folder holds all my HTML files.',
+          es: 'Esta carpeta contiene todos mis archivos HTML.',
+        },
+        {
+          en: 'These two new files look ready.',
+          es: 'Estos dos archivos nuevos se ven listos.',
+        },
+        {
+          en: 'Those remote commits on GitHub keep my work organized.',
+          es: 'Esos commits remotos en GitHub mantienen mi trabajo organizado.',
+        },
+      ],
+      exercise: {
+        type: 'choice',
+        prompt: 'Completa la oración señalando archivos en plural que tienes abiertos frente a ti: "___ files need a quick commit."',
+        promptEs: 'Completa la oración señalando archivos en plural que tienes abiertos frente a ti: "___ archivos necesitan un commit rápido."',
+        options: ['This', 'That', 'These', 'Those'],
+        answer: 'These',
+        feedbackEs:
+          '¡Correcto! "Files" está en plural y los tienes frente a ti (cerca), así que usamos "These".',
+      },
+    },
+  },
+]
