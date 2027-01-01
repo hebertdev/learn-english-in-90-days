@@ -9,20 +9,20 @@ export const week5Lessons: DayLesson[] = [
     level: 'A1+',
     category: 'everyday',
     title: 'Weekend Plans with Friends',
-    topicEs: 'Planes cercanos de fin de semana',
+    topicEs: 'Planes de fin de semana con amigos',
     reading: {
       sentences: [
         {
           en: 'Friday evening is finally here, and my weekend schedule is full.',
-          es: 'El viernes por la tarde por fin llegó, y mi agenda del fin de semana está llena.',
+          es: 'Por fin es viernes por la tarde y tengo el fin de semana lleno de planes.',
         },
         {
           en: 'Tomorrow morning, I am meeting my university friends at a local bakery for coffee.',
-          es: 'Mañana por la mañana me reúno con mis amigos de la universidad en una panadería local para tomar café.',
+          es: 'Mañana por la mañana me reúno con mis amigos de la universidad en una panadería del barrio para tomar café.',
         },
         {
-          en: 'We are talking about our next semester and sharing funny stories from class.',
-          es: 'Vamos a hablar sobre nuestro próximo semestre y compartir historias graciosas de clase.',
+          en: 'We are catching up and planning our schedule for next semester.',
+          es: 'Vamos a ponernos al día y organizar nuestro horario para el próximo semestre.',
         },
         {
           en: "At two o'clock, I am going to the park with my cousin Mateo.",
@@ -30,23 +30,23 @@ export const week5Lessons: DayLesson[] = [
         },
         {
           en: 'We are playing soccer for an hour if the weather stays sunny.',
-          es: 'Vamos a jugar fútbol durante una hora si el clima sigue soleado.',
+          es: 'Vamos a jugar fútbol durante una hora si sigue haciendo sol.',
         },
         {
           en: 'On Saturday night, my friends are coming to my apartment for a board game night.',
-          es: 'El sábado por la noche, mis amigos vienen a mi apartamento para una noche de juegos de mesa.',
+          es: 'El sábado por la noche, mis amigos vienen a mi apartamento a jugar juegos de mesa.',
         },
         {
           en: 'I am ordering two large pizzas and making fresh lemonade for everyone.',
-          es: 'Voy a pedir dos pizzas grandes y preparar limonada fresca para todos.',
+          es: 'Voy a pedir dos pizzas grandes y preparar limonada recién hecha para todos.',
         },
         {
           en: 'On Sunday afternoon, I am staying home to rest and prepare for Monday.',
           es: 'El domingo por la tarde me quedo en casa para descansar y prepararme para el lunes.',
         },
         {
-          en: 'I am really looking forward to this relaxing weekend.',
-          es: 'Realmente tengo muchas ganas de pasar un fin de semana tranquilo.',
+          en: 'I am really looking forward to this fun weekend.',
+          es: 'Tengo muchas ganas de que llegue este fin de semana: va a estar divertido.',
         },
       ],
       glossary: [
@@ -64,7 +64,7 @@ export const week5Lessons: DayLesson[] = [
         },
         {
           term: 'weather',
-          translation: 'clima / tiempo atmosférico',
+          translation: 'tiempo / clima',
           pronunciation: 'UÉ-der',
           usage: 'Se refiere al sol, la lluvia o el viento del día; no se usa en plural.',
         },
@@ -72,7 +72,7 @@ export const week5Lessons: DayLesson[] = [
           term: 'board game',
           translation: 'juego de mesa',
           pronunciation: 'BORD guéim',
-          usage: 'Juegos sobre una mesa como ajedrez, Monopoly o Catan.',
+          usage: 'Un juego como el ajedrez, Monopoly o Catan.',
         },
         {
           term: 'ordering',
@@ -91,27 +91,27 @@ export const week5Lessons: DayLesson[] = [
     shadowing: [
       {
         en: 'Friday evening is finally here, and my weekend schedule is full.',
-        es: 'El viernes por la tarde por fin llegó, y mi agenda del fin de semana está llena.',
+        es: 'Por fin es viernes por la tarde y tengo el fin de semana lleno de planes.',
         pronunciationTip: 'En "schedule" la "sch" suena como "sk" en inglés americano: SKÉ-yul.',
       },
       {
         en: 'I am meeting my university friends at a local bakery for coffee.',
-        es: 'Me reúno con mis amigos de la universidad en una panadería local para tomar café.',
+        es: 'Me reúno con mis amigos de la universidad en una panadería del barrio para tomar café.',
         pronunciationTip: 'Alarga la "i" en "meeting" (MÍ-ting) y une "at a" con un sonido suave: "a-da".',
       },
       {
         en: 'We are playing soccer for an hour if the weather stays sunny.',
-        es: 'Vamos a jugar fútbol durante una hora si el clima sigue soleado.',
+        es: 'Vamos a jugar fútbol durante una hora si sigue haciendo sol.',
         pronunciationTip: 'La "h" de "hour" es muda (ÁU-er); une "an hour" como "a-NÁU-er".',
       },
       {
         en: 'I am ordering two large pizzas and making fresh lemonade for everyone.',
-        es: 'Voy a pedir dos pizzas grandes y preparar limonada fresca para todos.',
-        pronunciationTip: 'Acentúa la primera sílaba de "ordering" (ÓR-de-ring) y evita agregar una "e" antes de "st" o "sh".',
+        es: 'Voy a pedir dos pizzas grandes y preparar limonada recién hecha para todos.',
+        pronunciationTip: 'Acentúa la primera sílaba de "ordering" (ÓR-de-ring) y pronuncia "fresh" con una "sh" suave al final.',
       },
       {
-        en: 'I am really looking forward to this relaxing weekend.',
-        es: 'Realmente tengo muchas ganas de pasar un fin de semana tranquilo.',
+        en: 'I am really looking forward to this fun weekend.',
+        es: 'Tengo muchas ganas de que llegue este fin de semana: va a estar divertido.',
         pronunciationTip: 'Pronuncia "looking forward to" en un solo bloque fluido, reduciendo "to" a un sonido corto "tə".',
       },
     ],
@@ -122,23 +122,23 @@ export const week5Lessons: DayLesson[] = [
         questionEs: '¿Dónde se reúne el hablante con sus amigos de la universidad mañana por la mañana?',
         hintEs: 'Busca en la segunda oración el lugar donde van a tomar café.',
         sampleAnswer: 'The speaker is meeting their university friends at a local bakery for coffee.',
-        sampleAnswerEs: 'El hablante se reúne con sus amigos de la universidad en una panadería local para tomar café.',
+        sampleAnswerEs: 'El hablante se reúne con sus amigos de la universidad en una panadería del barrio para tomar café.',
       },
       {
         id: 'q2',
         question: 'What is the speaker doing with Mateo at two o’clock?',
         questionEs: '¿Qué va a hacer el hablante con Mateo a las dos en punto?',
-        hintEs: 'Revisa las oraciones sobre el parque y el deporte que planean jugar.',
+        hintEs: 'Revisa las oraciones sobre el parque y el deporte que van a practicar.',
         sampleAnswer: 'They are going to the park and playing soccer for an hour if the weather stays sunny.',
-        sampleAnswerEs: 'Van a ir al parque y jugar fútbol durante una hora si el clima sigue soleado.',
+        sampleAnswerEs: 'Van a ir al parque y jugar fútbol durante una hora si sigue haciendo sol.',
       },
       {
         id: 'q3',
-        question: 'What food and drink is the speaker preparing for Saturday night?',
-        questionEs: '¿Qué comida y bebida está preparando el hablante para el sábado por la noche?',
+        question: 'What food and drink is the speaker planning for Saturday night?',
+        questionEs: '¿Qué comida y bebida va a pedir o preparar el hablante para el sábado por la noche?',
         hintEs: 'Fíjate en la oración donde menciona la noche de juegos de mesa y la cena.',
         sampleAnswer: 'The speaker is ordering two large pizzas and making fresh lemonade for everyone.',
-        sampleAnswerEs: 'El hablante va a pedir dos pizzas grandes y preparar limonada fresca para todos.',
+        sampleAnswerEs: 'El hablante va a pedir dos pizzas grandes y preparar limonada recién hecha para todos.',
       },
       {
         id: 'q4',
@@ -153,16 +153,16 @@ export const week5Lessons: DayLesson[] = [
       {
         id: 'p1',
         template: 'Tomorrow morning, I am ___ with ___.',
-        instructionEs: 'Usa Present Continuous (am + verbo-ing) para contar un plan real confirmado de mañana.',
+        instructionEs: 'Usa Present Continuous (am + verbo-ing) para contar un plan que ya tienes para mañana.',
         example: 'Tomorrow morning, I am studying algorithms with my classmate Sofia.',
         exampleEs: 'Mañana por la mañana voy a estudiar algoritmos con mi compañera Sofía.',
       },
       {
         id: 'p2',
         template: 'On Saturday night, I am ___ at ___.',
-        instructionEs: 'Describe un plan confirmado de sábado por la noche e indica el lugar.',
+        instructionEs: 'Describe un plan que ya tienes para el sábado por la noche e indica el lugar.',
         example: 'On Saturday night, I am eating tacos with my friends at a small restaurant downtown.',
-        exampleEs: 'El sábado por la noche voy a comer tacos con mis amigos en un pequeño restaurante del centro.',
+        exampleEs: 'El sábado por la noche voy a comer tacos con mis amigos en un restaurante pequeño del centro.',
       },
       {
         id: 'p3',
@@ -187,7 +187,7 @@ export const week5Lessons: DayLesson[] = [
       ],
       guidingPointsEs: [
         'Plan del sábado por la mañana (con quién y dónde)',
-        'Actividad del sábado por la tarde o noche',
+        'Actividad del sábado por la tarde o por la noche',
         'Comida o juegos que vas a disfrutar',
         'Rutina del domingo para descansar y prepararte para el lunes',
       ],
@@ -199,7 +199,7 @@ export const week5Lessons: DayLesson[] = [
       examples: [
         {
           en: 'Tomorrow morning, I am meeting my friends at a local bakery.',
-          es: 'Mañana por la mañana me reúno con mis amigos en una panadería local.',
+          es: 'Mañana por la mañana me reúno con mis amigos en una panadería del barrio.',
         },
         {
           en: 'On Saturday night, my friends are coming to my apartment.',
@@ -238,11 +238,11 @@ export const week5Lessons: DayLesson[] = [
         },
         {
           en: 'I open my old project folders on GitHub and check each small repository carefully.',
-          es: 'Abro mis carpetas de proyectos antiguos en GitHub y reviso cada pequeño repositorio con cuidado.',
+          es: 'Abro las carpetas de mis proyectos antiguos en GitHub y reviso cada repositorio pequeño con cuidado.',
         },
         {
           en: 'My early JavaScript files look quite simple now, and some variable names are a bit confusing.',
-          es: 'Mis primeros archivos de JavaScript se ven bastante simples ahora, y algunos nombres de variables son un poco confusos.',
+          es: 'Mis primeros archivos de JavaScript ahora me parecen bastante sencillos, y algunos nombres de variables son un poco confusos.',
         },
         {
           en: 'One function is very long, so I split it into two smaller pieces.',
@@ -254,11 +254,11 @@ export const week5Lessons: DayLesson[] = [
         },
         {
           en: 'I also find a tiny bug in my task list app and fix it quickly.',
-          es: 'También encuentro un pequeño error en mi aplicación de lista de tareas y lo arreglo rápido.',
+          es: 'También encuentro un pequeño error en mi app de tareas y lo arreglo rápido.',
         },
         {
           en: 'Writing short comments helps me remember my logic after several weeks.',
-          es: 'Escribir comentarios cortos me ayuda a recordar mi lógica después de varias semanas.',
+          es: 'Escribir comentarios cortos me ayuda a recordar, incluso varias semanas después, por qué escribí el código así.',
         },
         {
           en: 'My code is still a bit messy in places, yet I feel very proud of my progress.',
@@ -270,7 +270,7 @@ export const week5Lessons: DayLesson[] = [
           term: 'reviewing',
           translation: 'revisando',
           pronunciation: 'ri-VIÚ-ing',
-          usage: 'Muy común en desarrollo de software para inspeccionar código propio o de compañeros (code review).',
+          usage: 'Muy común en desarrollo de software para revisar tu código o el de tus compañeros (code review).',
         },
         {
           term: 'repository',
@@ -300,7 +300,7 @@ export const week5Lessons: DayLesson[] = [
           term: 'messy',
           translation: 'desordenado / desprolijo',
           pronunciation: 'MÉ-si',
-          usage: 'Sirve tanto para una habitación como para código que necesita limpieza o refactorización.',
+          usage: 'Sirve tanto para una habitación como para código que hace falta ordenar o refactorizar.',
         },
       ],
     },
@@ -312,7 +312,7 @@ export const week5Lessons: DayLesson[] = [
       },
       {
         en: 'My early JavaScript files look quite simple now.',
-        es: 'Mis primeros archivos de JavaScript se ven bastante simples ahora.',
+        es: 'Mis primeros archivos de JavaScript ahora me parecen bastante sencillos.',
         pronunciationTip: 'Pronuncia "quite" como KUÁIT (una sola sílaba), distinto de "quiet" (KUÁI-et, silencioso).',
       },
       {
@@ -335,23 +335,23 @@ export const week5Lessons: DayLesson[] = [
       {
         id: 'q1',
         question: 'Where does the developer open their old project folders?',
-        questionEs: '¿Dónde abre el desarrollador sus carpetas de proyectos antiguos?',
+        questionEs: '¿Dónde abre el desarrollador las carpetas de sus proyectos antiguos?',
         hintEs: 'Busca el nombre de la plataforma en la segunda oración.',
         sampleAnswer: 'The developer opens their old project folders on GitHub.',
-        sampleAnswerEs: 'El desarrollador abre sus carpetas de proyectos antiguos en GitHub.',
+        sampleAnswerEs: 'El desarrollador abre las carpetas de sus proyectos antiguos en GitHub.',
       },
       {
         id: 'q2',
         question: 'What problem does the developer notice about one function, and how do they fix it?',
-        questionEs: '¿Qué problema nota el desarrollador sobre una función y cómo lo arregla?',
+        questionEs: '¿Qué problema encuentra el desarrollador en una función y cómo lo arregla?',
         hintEs: 'Mira la cuarta oración donde menciona el tamaño de una función.',
         sampleAnswer: 'One function is very long, so the developer splits it into two smaller pieces.',
         sampleAnswerEs: 'Una función es muy larga, así que el desarrollador la divide en dos partes más pequeñas.',
       },
       {
         id: 'q3',
-        question: 'What works well in the login form?',
-        questionEs: '¿Qué funciona bien en el formulario de inicio de sesión?',
+        question: 'What does the developer say about the login form and its error messages?',
+        questionEs: '¿Qué dice el desarrollador sobre el formulario de inicio de sesión y sus mensajes de error?',
         hintEs: 'Revisa la quinta oración sobre el formulario de inicio de sesión.',
         sampleAnswer: 'The login form works well and the error messages are really clear for users.',
         sampleAnswerEs: 'El formulario de inicio de sesión funciona bien y los mensajes de error son realmente claros para los usuarios.',
@@ -360,16 +360,16 @@ export const week5Lessons: DayLesson[] = [
         id: 'q4',
         question: 'Why does the developer write short comments in the code?',
         questionEs: '¿Por qué escribe comentarios cortos en el código el desarrollador?',
-        hintEs: 'Fíjate en la séptima oración sobre recordar la lógica.',
+        hintEs: 'Fíjate en la séptima oración sobre para qué sirven los comentarios.',
         sampleAnswer: 'Writing short comments helps the developer remember their logic after several weeks.',
-        sampleAnswerEs: 'Escribir comentarios cortos ayuda al desarrollador a recordar su lógica después de varias semanas.',
+        sampleAnswerEs: 'Escribir comentarios cortos ayuda al desarrollador a recordar, incluso varias semanas después, por qué escribió el código así.',
       },
     ],
     personalization: [
       {
         id: 'p1',
         template: 'My old ___ code is a bit ___, so I want to clean it.',
-        instructionEs: 'Usa "a bit" + un adjetivo para suavizar una crítica sobre algún código antiguo tuyo.',
+        instructionEs: 'Usa "a bit" + un adjetivo para suavizar una crítica sobre código que escribiste hace tiempo.',
         example: 'My old CSS code is a bit messy, so I want to clean it.',
         exampleEs: 'Mi código CSS antiguo está un poco desordenado, así que quiero limpiarlo.',
       },
@@ -411,7 +411,7 @@ export const week5Lessons: DayLesson[] = [
     grammar: {
       title: 'Intensificadores (very, really, a bit, quite)',
       explanationEs:
-        'Los intensificadores van justo antes de un adjetivo para medir su fuerza: "very" y "really" aumentan la intensidad ("muy / realmente"), "quite" suele significar "bastante", aunque su intensidad depende del adjetivo y de la variedad de inglés, y "a bit" suaviza una característica negativa ("un poco", por ejemplo "a bit confusing"). Antes de un sustantivo usamos "a bit of", como en "a bit of help".',
+        'Los intensificadores van justo antes de un adjetivo para cambiar su intensidad: "very" y "really" aumentan la intensidad ("muy / realmente"), "quite" suele significar "bastante", aunque su intensidad depende del adjetivo y de la variedad de inglés, y "a bit" suaviza una característica negativa ("un poco", por ejemplo "a bit confusing"). Antes de un sustantivo usamos "a bit of", como en "a bit of help".',
       examples: [
         {
           en: 'One function is very long, so I split it.',
@@ -428,12 +428,12 @@ export const week5Lessons: DayLesson[] = [
       ],
       exercise: {
         type: 'fill',
-        prompt: 'Completa con el intensificador de dos palabras que suaviza el adjetivo negativo ("un poco"): "This old component is ___ messy, so let us clean it up."',
+        prompt: 'Completa con el intensificador de dos palabras que suaviza el adjetivo negativo ("un poco"): "This old component is ___ messy, so let\'s clean it up."',
         promptEs: 'Completa con el intensificador de dos palabras: "Este componente antiguo está ___ desordenado, así que limpiémoslo."',
         answer: 'a bit',
         acceptedAnswers: ['a bit', 'A bit'],
         feedbackEs:
-          'Usamos "a bit" antes de adjetivos negativos como "messy" o "confusing" para sonar naturales y educados al dar feedback de código.',
+          'Usamos "a bit" antes de adjetivos negativos como "messy" o "confusing" para ser más amable al comentar el código de alguien.',
       },
     },
   },
@@ -445,12 +445,12 @@ export const week5Lessons: DayLesson[] = [
     level: 'A1+',
     category: 'everyday',
     title: 'Celebrating Thirty-One Days of English',
-    topicEs: 'Balance del Mes 1 y comparación con el Día 0',
+    topicEs: 'Balance del primer mes y comparación con el Día 0',
     reading: {
       sentences: [
         {
           en: 'Today is Day 31, and I am celebrating one complete month of daily English practice.',
-          es: 'Hoy es el Día 31 y estoy celebrando un mes completo de práctica diaria de inglés.',
+          es: 'Hoy es el Día 31 y estoy celebrando que llevo un mes entero practicando inglés todos los días.',
         },
         {
           en: 'Compared to Day 0, my confidence is much higher and my voice sounds calmer.',
@@ -461,8 +461,8 @@ export const week5Lessons: DayLesson[] = [
           es: 'Cada mañana leo una historia corta, repito frases clave y escribo mis propias respuestas.',
         },
         {
-          en: 'My daily habit is simple, so I never skip my study session for long.',
-          es: 'Mi hábito diario es sencillo, así que nunca me salto mi sesión de estudio por mucho tiempo.',
+          en: 'My daily habit is simple, so I rarely skip a study session.',
+          es: 'Mi hábito diario es sencillo, así que casi nunca me salto una sesión de estudio.',
         },
         {
           en: 'Right now, I am listening to my Day 0 audio recording and smiling at the difference.',
@@ -470,11 +470,11 @@ export const week5Lessons: DayLesson[] = [
         },
         {
           en: 'I understand technical words faster, and I speak with fewer pauses during my one-minute challenge.',
-          es: 'Entiendo palabras técnicas más rápido y hablo con menos pausas durante mi reto de un minuto.',
+          es: 'Entiendo más rápido los términos técnicos y hablo con menos pausas durante mi reto de un minuto.',
         },
         {
           en: 'Tonight, I am having a nice dinner with my family to celebrate this milestone.',
-          es: 'Esta noche voy a tener una linda cena con mi familia para celebrar este logro.',
+          es: 'Esta noche voy a disfrutar de una buena cena con mi familia para celebrar este logro.',
         },
         {
           en: 'Month 1 is finished, and I am ready for Month 2.',
@@ -504,7 +504,7 @@ export const week5Lessons: DayLesson[] = [
           term: 'audio recording',
           translation: 'grabación de audio',
           pronunciation: 'Ó-di-ou ri-KÓR-ding',
-          usage: 'Archivo de voz grabado; ideal para comparar tu pronunciación del Día 0 con la de hoy.',
+          usage: 'Grabación de tu voz, útil para comparar tu pronunciación del Día 0 con la de hoy.',
         },
         {
           term: 'pauses',
@@ -523,7 +523,7 @@ export const week5Lessons: DayLesson[] = [
     shadowing: [
       {
         en: 'Today is Day 31, and I am celebrating one complete month of daily English practice.',
-        es: 'Hoy es el Día 31 y estoy celebrando un mes completo de práctica diaria de inglés.',
+        es: 'Hoy es el Día 31 y estoy celebrando que llevo un mes entero practicando inglés todos los días.',
         pronunciationTip: 'Acentúa la primera sílaba de "celebrating" (SÉ-le-brei-ting) y pronuncia "month" con "th" suave.',
       },
       {
@@ -532,13 +532,13 @@ export const week5Lessons: DayLesson[] = [
         pronunciationTip: 'En "higher" la "gh" es muda (JÁI-er); en "voice" haz vibrar la "v" con labio inferior y dientes.',
       },
       {
-        en: 'My daily habit is simple, so I never skip my study session for long.',
-        es: 'Mi hábito diario es sencillo, así que nunca me salto mi sesión de estudio por mucho tiempo.',
+        en: 'My daily habit is simple, so I rarely skip a study session.',
+        es: 'Mi hábito diario es sencillo, así que casi nunca me salto una sesión de estudio.',
         pronunciationTip: 'No digas "es-kip": empieza "skip" directo con el sonido de "s" (skip).',
       },
       {
         en: 'I understand technical words faster, and I speak with fewer pauses during my one-minute challenge.',
-        es: 'Entiendo palabras técnicas más rápido y hablo con menos pausas durante mi reto de un minuto.',
+        es: 'Entiendo más rápido los términos técnicos y hablo con menos pausas durante mi reto de un minuto.',
         pronunciationTip: 'Pronuncia "fewer" como FIÚ-er y "challenge" como CHÁ-lench.',
       },
       {
@@ -554,13 +554,13 @@ export const week5Lessons: DayLesson[] = [
         questionEs: '¿Cómo suena la voz del hablante en comparación con el Día 0?',
         hintEs: 'Busca el adjetivo comparativo en la segunda oración.',
         sampleAnswer: 'Compared to Day 0, their confidence is much higher and their voice sounds calmer.',
-        sampleAnswerEs: 'En comparación con el Día 0, su confianza es mucho más alta y su voz suena más tranquila.',
+        sampleAnswerEs: 'En comparación con el Día 0, tiene mucha más confianza y su voz suena más tranquila.',
       },
       {
         id: 'q2',
         question: 'What three things does the speaker do every morning?',
         questionEs: '¿Qué tres cosas hace el hablante cada mañana?',
-        hintEs: 'Mira la tercera oración donde describe su rutina matutina.',
+        hintEs: 'Mira la tercera oración donde describe lo que hace cada mañana.',
         sampleAnswer: 'Every morning, the speaker reads a short story, repeats key phrases, and writes their own answers.',
         sampleAnswerEs: 'Cada mañana, el hablante lee una historia corta, repite frases clave y escribe sus propias respuestas.',
       },
@@ -578,7 +578,7 @@ export const week5Lessons: DayLesson[] = [
         questionEs: '¿Cómo va a celebrar el hablante este logro esta noche?',
         hintEs: 'Revisa la séptima oración que empieza con "Tonight".',
         sampleAnswer: 'Tonight, the speaker is having a nice dinner with their family to celebrate this milestone.',
-        sampleAnswerEs: 'Esta noche, el hablante va a tener una linda cena con su familia para celebrar este logro.',
+        sampleAnswerEs: 'Esta noche, el hablante va a disfrutar de una buena cena con su familia para celebrar este logro.',
       },
     ],
     personalization: [
@@ -599,9 +599,9 @@ export const week5Lessons: DayLesson[] = [
       {
         id: 'p3',
         template: 'Tonight, I am ___ to celebrate my Month 1 milestone.',
-        instructionEs: 'Usa Present Continuous para contar tu plan confirmado de celebración de hoy.',
+        instructionEs: 'Usa Present Continuous para contar cómo vas a celebrar hoy.',
         example: 'Tonight, I am watching a movie in English with pizza to celebrate my Month 1 milestone.',
-        exampleEs: 'Esta noche voy a ver una película en inglés con pizza para celebrar mi logro del Mes 1.',
+        exampleEs: 'Esta noche voy a ver una película en inglés mientras como pizza para celebrar mi logro del Mes 1.',
       },
     ],
     speaking: {
@@ -618,7 +618,7 @@ export const week5Lessons: DayLesson[] = [
         'How you are celebrating tonight and preparing for Month 2 (Present Continuous)',
       ],
       guidingPointsEs: [
-        'Cómo está tu confianza hoy en comparación con el Día 0 (Be)',
+        'Cuánta confianza tienes hoy en comparación con el Día 0 (Be)',
         'Tu rutina diaria de inglés (Present Simple)',
         'Una mejora real en lectura, vocabulario de programación o expresión oral',
         'Cómo vas a celebrar esta noche y prepararte para el Mes 2 (Present Continuous)',
@@ -627,7 +627,7 @@ export const week5Lessons: DayLesson[] = [
     grammar: {
       title: 'Repaso Mes 1: Be, Present Simple y Present Continuous',
       explanationEs:
-        'En el Mes 1 dominaste los tres pilares del presente: (1) Verbo Be (am/is/are) para estados, identidades y descripciones ("My confidence is higher"); (2) Present Simple para rutinas, hábitos y hechos generales ("Every morning, I read a short story"); y (3) Present Continuous (am/is/are + -ing) para acciones de ahora mismo o planes futuros confirmados ("Right now, I am listening...", "Tonight, I am having dinner").',
+        'En el primer mes practicaste tres formas de hablar del presente: (1) Verbo Be (am/is/are) para estados, identidades y descripciones ("My confidence is higher"); (2) Present Simple para rutinas, hábitos y hechos generales ("Every morning, I read a short story"); y (3) Present Continuous (am/is/are + -ing) para acciones de ahora mismo o planes futuros confirmados ("Right now, I am listening...", "Tonight, I am having dinner").',
       examples: [
         {
           en: 'Month 1 is finished, and I am ready for Month 2.',

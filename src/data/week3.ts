@@ -14,23 +14,23 @@ export const week3Lessons: DayLesson[] = [
       sentences: [
         {
           en: 'After sitting at my laptop all afternoon, my back often feels stiff.',
-          es: 'Después de estar sentado frente a mi portátil toda la tarde, suelo sentir rigidez en la espalda.',
+          es: 'Después de estar sentado toda la tarde frente a mi laptop, suelo sentir la espalda tensa.',
         },
         {
           en: 'At six o’clock, I close my code editor and put on my running shoes.',
-          es: 'A las seis en punto, cierro mi editor de código y me pongo mis zapatillas para correr.',
+          es: 'A las seis en punto, cierro el editor de código y me pongo los tenis para correr.',
         },
         {
           en: 'I walk to the small park near my house and stretch my legs for five minutes.',
-          es: 'Camino hasta el pequeño parque cerca de mi casa y estiro las piernas durante cinco minutos.',
+          es: 'Camino hasta el parque pequeño que queda cerca de mi casa y estiro las piernas durante cinco minutos.',
         },
         {
           en: 'Now I can run three kilometers without stopping, and my breathing stays calm.',
-          es: 'Ahora puedo correr tres kilómetros sin parar, y mi respiración se mantiene tranquila.',
+          es: 'Ahora puedo correr tres kilómetros sin parar y sigo respirando con calma.',
         },
         {
           en: 'I cannot lift very heavy weights yet, so I do simple push-ups on a mat.',
-          es: 'Todavía no puedo levantar pesas muy pesadas, así que hago flexiones sencillas en una colchoneta.',
+          es: 'Todavía no puedo levantar mucho peso, así que hago flexiones sencillas en una colchoneta.',
         },
         {
           en: 'Short workouts clear my mind faster than another cup of strong coffee.',
@@ -38,11 +38,11 @@ export const week3Lessons: DayLesson[] = [
         },
         {
           en: 'When I return home, I take a warm shower and drink plenty of cold water.',
-          es: 'Cuando regreso a casa, me doy una ducha tibia y bebo abundante agua fría.',
+          es: 'Cuando regreso a casa, me doy una ducha tibia y tomo mucha agua fría.',
         },
         {
           en: 'With fresh energy, I can focus much better on my evening study review.',
-          es: 'Con energía renovada, puedo concentrarme mucho mejor en mi repaso nocturno.',
+          es: 'Con las pilas recargadas, puedo concentrarme mucho mejor cuando repaso por la noche.',
         },
       ],
       glossary: [
@@ -56,7 +56,7 @@ export const week3Lessons: DayLesson[] = [
           term: 'stretch',
           translation: 'estirar',
           pronunciation: '/stretʃ/ (strech)',
-          usage: 'Verbo clave para calentar antes o después de hacer ejercicio.',
+          usage: 'Se usa para hablar de los estiramientos antes o después de hacer ejercicio.',
         },
         {
           term: 'without stopping',
@@ -72,22 +72,22 @@ export const week3Lessons: DayLesson[] = [
         },
         {
           term: 'clear my mind',
-          translation: 'despejar mi mente',
+          translation: 'despejar la mente',
           pronunciation: '/klɪər maɪ maɪnd/ (clíer mai máind)',
-          usage: 'Frase natural para hablar de reducir el estrés mental tras estudiar.',
+          usage: 'Se usa para decir que algo te ayuda a relajarte y dejar de pensar en el estudio o el trabajo.',
         },
         {
           term: 'plenty of',
           translation: 'abundante / mucho',
           pronunciation: '/ˈplenti əv/ (plénti ov)',
-          usage: 'Significa más que suficiente; funciona con sustantivos contables e incontables.',
+          usage: 'Indica una cantidad grande o suficiente. Se usa con sustantivos contables e incontables.',
         },
       ],
     },
     shadowing: [
       {
         en: 'My back often feels stiff.',
-        es: 'Mi espalda a menudo se siente rígida.',
+        es: 'A menudo se me tensa la espalda.',
         pronunciationTip: 'En "often" puedes omitir la "t" (/ˈɒfən/) y alarga un poco la "s" inicial de "stiff" sin añadir una "e" antes.',
       },
       {
@@ -97,7 +97,7 @@ export const week3Lessons: DayLesson[] = [
       },
       {
         en: 'I cannot lift very heavy weights yet.',
-        es: 'Todavía no puedo levantar pesas muy pesadas.',
+        es: 'Todavía no puedo levantar mucho peso.',
         pronunciationTip: 'Marca claramente el acento en "cannot" (/ˈkænɒt/) o en "can’t" (/kænt/) para que se note la negación.',
       },
       {
@@ -107,7 +107,7 @@ export const week3Lessons: DayLesson[] = [
       },
       {
         en: 'I can focus much better on my evening study review.',
-        es: 'Puedo concentrarme mucho mejor en mi repaso nocturno.',
+        es: 'Puedo concentrarme mucho mejor cuando repaso por la noche.',
         pronunciationTip: 'La "o" de "focus" suena como "ou" (/ˈfoʊkəs/), y la "v" de "evening" vibra tocando el labio inferior con los dientes.',
       },
     ],
@@ -115,10 +115,10 @@ export const week3Lessons: DayLesson[] = [
       {
         id: 'q1',
         question: 'Why does the speaker feel stiff at six o’clock?',
-        questionEs: '¿Por qué el hablante se siente rígido a las seis en punto?',
-        hintEs: 'Busca qué hizo durante toda la tarde en la primera frase.',
+        questionEs: '¿Por qué el hablante siente la espalda tensa a las seis en punto?',
+        hintEs: 'En la primera oración, fíjate en qué hace durante toda la tarde.',
         sampleAnswer: 'Because they sit at their laptop all afternoon.',
-        sampleAnswerEs: 'Porque pasa sentado frente a su portátil toda la tarde.',
+        sampleAnswerEs: 'Porque pasa toda la tarde frente a su laptop.',
       },
       {
         id: 'q2',
@@ -131,18 +131,18 @@ export const week3Lessons: DayLesson[] = [
       {
         id: 'q3',
         question: 'Why does the speaker do simple push-ups instead of lifting heavy weights?',
-        questionEs: '¿Por qué hace flexiones sencillas el hablante en lugar de levantar pesas pesadas?',
-        hintEs: 'Revisa qué habilidad todavía no tiene en la quinta frase.',
+        questionEs: '¿Por qué hace flexiones sencillas el hablante en lugar de levantar mucho peso?',
+        hintEs: 'Fíjate en qué es lo que todavía no puede hacer en la quinta oración.',
         sampleAnswer: 'Because they cannot lift very heavy weights yet.',
-        sampleAnswerEs: 'Porque todavía no puede levantar pesas muy pesadas.',
+        sampleAnswerEs: 'Porque todavía no puede levantar mucho peso.',
       },
       {
         id: 'q4',
         question: 'How do short workouts help with evening study?',
-        questionEs: '¿Cómo ayudan los entrenamientos cortos al estudio nocturno?',
+        questionEs: '¿Cómo ayudan los entrenamientos cortos a estudiar por la noche?',
         hintEs: 'Observa el efecto en la mente y la concentración al final de la lectura.',
         sampleAnswer: 'They clear the speaker’s mind and give fresh energy to focus better on the evening study review.',
-        sampleAnswerEs: 'Le despejan la mente al hablante y le dan energía renovada para concentrarse mejor en el repaso nocturno.',
+        sampleAnswerEs: 'Le despejan la mente y le devuelven la energía para concentrarse mejor cuando repasa por la noche.',
       },
     ],
     personalization: [
@@ -151,26 +151,26 @@ export const week3Lessons: DayLesson[] = [
         template: 'After studying ______, I like to ______ to clear my mind.',
         instructionEs: 'Completa con una materia o actividad de estudio y tu forma favorita de desconectar.',
         example: 'After studying algorithms, I like to walk around the block to clear my mind.',
-        exampleEs: 'Después de estudiar algoritmos, me gusta caminar alrededor de la cuadra para despejar mi mente.',
+        exampleEs: 'Después de estudiar algoritmos, me gusta dar una vuelta a la manzana para despejar la mente.',
       },
       {
         id: 'p2',
         template: 'Now I can ______, but I cannot ______ yet.',
         instructionEs: 'Contrasta una habilidad física o técnica que ya tienes con una que estás desarrollando.',
         example: 'Now I can build responsive pages with Flexbox, but I cannot write complex animations yet.',
-        exampleEs: 'Ahora puedo construir páginas responsivas con Flexbox, pero todavía no puedo escribir animaciones complejas.',
+        exampleEs: 'Ahora puedo crear páginas responsivas con Flexbox, pero todavía no puedo escribir animaciones complejas.',
       },
       {
         id: 'p3',
         template: 'When I have fresh energy, I can focus better on ______.',
-        instructionEs: 'Escribe en qué tarea de ingeniería o estudio rindes mejor cuando te sientes activo.',
+        instructionEs: 'Cuenta en qué tarea de programación o de estudio te concentras mejor cuando tienes energía.',
         example: 'When I have fresh energy, I can focus better on solving JavaScript logic exercises.',
-        exampleEs: 'Cuando tengo energía renovada, puedo concentrarme mejor en resolver ejercicios de lógica en JavaScript.',
+        exampleEs: 'Cuando recupero energía, puedo concentrarme mejor en resolver ejercicios de lógica en JavaScript.',
       },
     ],
     speaking: {
       title: 'My After-Class Recharge Routine',
-      promptEs: "Tienes 55 segundos. Describe cómo haces ejercicio o recuperas energías después de largas sesiones de estudio frente a la computadora, incluyendo cosas que ya puedes hacer y otras que aún no puedes hacer.",
+      promptEs: 'Tienes 55 segundos. Describe cómo haces ejercicio o recargas energías después de pasar mucho tiempo estudiando frente a la computadora. Menciona algo que ya puedes hacer y algo que todavía no puedes hacer.',
       promptEn: "You have 55 seconds. Describe how you exercise or recharge after long study sessions at your computer, including things you can and cannot do yet.",
       durationSeconds: 55,
       guidingPoints: [
@@ -180,8 +180,8 @@ export const week3Lessons: DayLesson[] = [
         'One thing you cannot do yet',
       ],
       guidingPointsEs: [
-        'Cómo se siente tu cuerpo después de estudiar',
-        'Qué ejercicio o movimiento haces',
+        'Cómo te sientes físicamente después de estudiar',
+        'Qué ejercicio haces o cómo te activas',
         'Una cosa que puedes hacer bien ahora',
         'Una cosa que todavía no puedes hacer',
       ],
@@ -200,7 +200,7 @@ export const week3Lessons: DayLesson[] = [
         },
         {
           en: 'I can’t lift very heavy weights yet.',
-          es: 'Todavía no puedo levantar pesas muy pesadas.',
+          es: 'Todavía no puedo levantar mucho peso.',
         },
       ],
       exercise: {
@@ -231,7 +231,7 @@ export const week3Lessons: DayLesson[] = [
       sentences: [
         {
           en: 'This Saturday morning, I am building my first developer portfolio website.',
-          es: 'Este sábado por la mañana, estoy creando mi primer portafolio web como desarrollador.',
+          es: 'Este sábado por la mañana estoy creando mi primer portafolio web como desarrollador.',
         },
         {
           en: 'Right now I am writing clean HTML for the header and project cards.',
@@ -239,7 +239,7 @@ export const week3Lessons: DayLesson[] = [
         },
         {
           en: 'My laptop fan is running quietly while two browser tabs stay open.',
-          es: 'El ventilador de mi portátil apenas se oye mientras dos pestañas del navegador permanecen abiertas.',
+          es: 'Con dos pestañas del navegador abiertas, el ventilador de mi laptop apenas se oye.',
         },
         {
           en: 'I am using TypeScript and CSS Grid to keep the layout neat and modern.',
@@ -251,15 +251,15 @@ export const week3Lessons: DayLesson[] = [
         },
         {
           en: 'I am also testing the navigation menu on my phone screen for mobile visitors.',
-          es: 'También estoy probando el menú de navegación en la pantalla de mi teléfono para quienes lo visitan desde el móvil.',
+          es: 'También estoy probando el menú de navegación en la pantalla de mi celular para quienes visitan el sitio desde el teléfono.',
         },
         {
           en: 'My older sister is sitting nearby and giving me honest feedback on the colors.',
-          es: 'Mi hermana mayor está sentada cerca y me está dando comentarios honestos sobre los colores.',
+          es: 'Mi hermana mayor está sentada cerca y me dice con sinceridad qué le parecen los colores.',
         },
         {
           en: 'Step by step, this personal site is starting to look like a real product.',
-          es: 'Paso a paso, este sitio personal está empezando a verse como un producto real.',
+          es: 'Poco a poco, este sitio personal empieza a parecer un producto de verdad.',
         },
       ],
       glossary: [
@@ -267,7 +267,7 @@ export const week3Lessons: DayLesson[] = [
           term: 'portfolio',
           translation: 'portafolio',
           pronunciation: '/pɔːrtˈfoʊlioʊ/ (portfóuliou)',
-          usage: 'Colección online de proyectos para mostrar tus habilidades a reclutadores.',
+          usage: 'Colección de proyectos en línea para mostrar tus habilidades a quienes están contratando.',
         },
         {
           term: 'header',
@@ -310,7 +310,7 @@ export const week3Lessons: DayLesson[] = [
       {
         en: 'Right now I am writing clean HTML.',
         es: 'Ahora mismo estoy escribiendo HTML limpio.',
-        pronunciationTip: 'La "w" en "writing" es muda (/ˈraɪtɪŋ/), y pronuncia cada sigla en inglés: H-T-M-L (/eɪtʃ tiː em el/).',
+        pronunciationTip: 'La "w" de "writing" no se pronuncia (/ˈraɪtɪŋ/). Di cada letra de "HTML" en inglés: /eɪtʃ tiː em el/.',
       },
       {
         en: 'I am using TypeScript to keep the layout neat.',
@@ -319,20 +319,20 @@ export const week3Lessons: DayLesson[] = [
       },
       {
         en: 'She is giving me honest feedback on the colors.',
-        es: 'Ella me está dando comentarios honestos sobre los colores.',
+        es: 'Ella me dice con sinceridad qué le parecen los colores.',
         pronunciationTip: 'La "h" de "honest" es completamente muda (/ˈɒnɪst/).',
       },
       {
         en: 'This personal site is starting to look like a real product.',
-        es: 'Este sitio personal está empezando a verse como un producto real.',
-        pronunciationTip: 'Conecta "look like" haciendo una pausa mínima entre las dos "k/l" para sonar natural.',
+        es: 'Este sitio personal empieza a parecer un producto de verdad.',
+        pronunciationTip: 'Enlaza la /k/ de "look" con la /l/ de "like" sin meter una vocal entre ellas.',
       },
     ],
     comprehension: [
       {
         id: 'q1',
         question: 'What is the speaker building this Saturday morning?',
-        questionEs: '¿Qué está construyendo el hablante este sábado por la mañana?',
+        questionEs: '¿Qué está creando el hablante este sábado por la mañana?',
         hintEs: 'Revisa la primera oración para ver el proyecto principal.',
         sampleAnswer: 'They are building their first developer portfolio website.',
         sampleAnswerEs: 'Está creando su primer portafolio web como desarrollador.',
@@ -351,7 +351,7 @@ export const week3Lessons: DayLesson[] = [
         questionEs: '¿Por qué está probando el hablante el menú de navegación en la pantalla de un teléfono?',
         hintEs: 'Fíjate en qué tipo de usuarios menciona la sexta oración.',
         sampleAnswer: 'To make sure it works well for mobile visitors.',
-        sampleAnswerEs: 'Para asegurarse de que funcione bien para quienes lo visitan desde el móvil.',
+        sampleAnswerEs: 'Para asegurarse de que funcione bien para quienes entran al sitio desde su celular.',
       },
       {
         id: 'q4',
@@ -359,7 +359,7 @@ export const week3Lessons: DayLesson[] = [
         questionEs: '¿Cómo está ayudando la hermana mayor del hablante?',
         hintEs: 'Mira qué está haciendo la hermana en la séptima frase.',
         sampleAnswer: 'She is giving honest feedback on the colors.',
-        sampleAnswerEs: 'Está dando comentarios honestos sobre los colores.',
+        sampleAnswerEs: 'Le dice con sinceridad qué le parecen los colores.',
       },
     ],
     personalization: [
@@ -368,7 +368,7 @@ export const week3Lessons: DayLesson[] = [
         template: 'Right now I am building ______ using ______.',
         instructionEs: 'Cuenta qué proyecto o práctica estás haciendo esta semana y con qué tecnología.',
         example: 'Right now I am building a task tracker app using React and TypeScript.',
-        exampleEs: 'Ahora mismo estoy construyendo una aplicación de seguimiento de tareas usando React y TypeScript.',
+        exampleEs: 'Ahora mismo estoy creando una aplicación para llevar el control de tareas con React y TypeScript.',
       },
       {
         id: 'p2',
@@ -382,7 +382,7 @@ export const week3Lessons: DayLesson[] = [
         template: 'Step by step, I am improving my ______.',
         instructionEs: 'Menciona una habilidad de programación o inglés que estás mejorando actualmente.',
         example: 'Step by step, I am improving my CSS layout skills and spoken English.',
-        exampleEs: 'Paso a paso, estoy mejorando mis habilidades de maquetación en CSS y mi inglés hablado.',
+        exampleEs: 'Poco a poco, estoy aprendiendo a organizar mejor mis diseños con CSS y a hablar mejor en inglés.',
       },
     ],
     speaking: {
@@ -397,7 +397,7 @@ export const week3Lessons: DayLesson[] = [
         'How you are testing your work',
       ],
       guidingPointsEs: [
-        'Qué proyecto estás construyendo ahora mismo',
+        'Qué proyecto estás creando ahora mismo',
         'Qué herramientas o lenguajes estás usando',
         'Una sección o funcionalidad que estás agregando',
         'Cómo estás probando tu trabajo',
@@ -405,7 +405,7 @@ export const week3Lessons: DayLesson[] = [
     },
     grammar: {
       title: 'Present Continuous (am / is / are + -ing)',
-      explanationEs: 'Usamos el Present Continuous para acciones que están ocurriendo ahora mismo o proyectos temporales en progreso esta semana. Se forma con sujeto + am/is/are + verbo con "-ing". Si el verbo termina en "-e" silenciosa (write, make, use), quitamos la "e" antes de añadir "-ing" (writing, making, using).',
+      explanationEs: 'Usamos el Present Continuous para acciones que están pasando ahora mismo o para proyectos en los que estamos trabajando por un tiempo. Se forma con sujeto + am/is/are + verbo en "-ing". Si el verbo termina en "-e" muda (write, make, use), quitamos esa "e" antes de agregar "-ing" (writing, making, using).',
       examples: [
         {
           en: 'Right now I am writing clean HTML.',
@@ -413,11 +413,11 @@ export const week3Lessons: DayLesson[] = [
         },
         {
           en: 'My sister is giving me feedback on the colors.',
-          es: 'Mi hermana me está dando comentarios sobre los colores.',
+          es: 'Mi hermana me dice qué le parecen los colores.',
         },
         {
           en: 'We are testing the menu on a phone screen.',
-          es: 'Estamos probando el menú en una pantalla de teléfono.',
+          es: 'Estamos probando el menú en la pantalla de un celular.',
         },
       ],
       exercise: {
@@ -426,7 +426,7 @@ export const week3Lessons: DayLesson[] = [
         promptEs: 'Completa la oración con el Present Continuous de "write" (escribir): "Ahora mismo estoy escribiendo el archivo README."',
         answer: 'am writing',
         acceptedAnswers: ['am writing', "'m writing"],
-        feedbackEs: '¡Muy bien! Con "I" usamos "am" y el gerundio de "write" pierde la "e" final: "am writing".',
+        feedbackEs: '¡Muy bien! Con "I" usamos "am". A "write" le quitamos la "e" final antes de agregar "-ing": "am writing".',
       },
     },
   },
@@ -447,11 +447,11 @@ export const week3Lessons: DayLesson[] = [
         },
         {
           en: 'He answers quickly with a big laugh and asks, “What are you doing today?”',
-          es: 'Él responde rápido con una gran risa y pregunta: "¿Qué estás haciendo hoy?".',
+          es: 'Contesta enseguida, se ríe a carcajadas y pregunta: "¿Qué estás haciendo hoy?"',
         },
         {
           en: 'I tell him I am not studying right now because I am taking a short break.',
-          es: 'Le digo que no estoy estudiando ahora mismo porque me estoy tomando un descanso corto.',
+          es: 'Le digo que no estoy estudiando ahora mismo porque me estoy tomando un descanso breve.',
         },
         {
           en: 'Then I ask him, “Are you still working at the bakery this month?”',
@@ -467,11 +467,11 @@ export const week3Lessons: DayLesson[] = [
         },
         {
           en: 'Even though we live in different cities, a twenty-minute call feels great.',
-          es: 'Aunque vivimos en ciudades diferentes, una llamada de veinte minutos se siente genial.',
+          es: 'Aunque vivimos en ciudades distintas, da gusto hablar aunque sean veinte minutos.',
         },
         {
           en: 'Before hanging up, we promise to meet for coffee next weekend.',
-          es: 'Antes de colgar, prometemos reunirnos para tomar un café el próximo fin de semana.',
+          es: 'Antes de colgar, prometemos vernos para tomar un café el próximo fin de semana.',
         },
       ],
       glossary: [
@@ -479,11 +479,11 @@ export const week3Lessons: DayLesson[] = [
           term: 'catch up',
           translation: 'ponerse al día',
           pronunciation: '/kætʃ ʌp/ (kach ap)',
-          usage: 'Phrasal verb muy usado cuando hablas con un amigo tras varios días sin verlo.',
+          usage: 'Se usa cuando hablas con alguien para contarse las novedades.',
         },
         {
           term: 'short break',
-          translation: 'descanso corto',
+          translation: 'descanso breve / pausa',
           pronunciation: '/ʃɔːrt breɪk/ (short bréik)',
           usage: 'Pausa breve entre bloques de estudio o trabajo.',
         },
@@ -511,7 +511,7 @@ export const week3Lessons: DayLesson[] = [
       {
         en: 'I call my best friend to catch up.',
         es: 'Llamo a mi mejor amigo para ponernos al día.',
-        pronunciationTip: 'Enlaza "catch up" como una sola unidad suave: /kætʃʌp/.',
+        pronunciationTip: 'Di "catch up" sin hacer una pausa entre las dos palabras: /kætʃʌp/.',
       },
       {
         en: 'What are you doing today?',
@@ -530,7 +530,7 @@ export const week3Lessons: DayLesson[] = [
       },
       {
         en: 'Before hanging up, we promise to meet for coffee.',
-        es: 'Antes de colgar, prometemos vernos para un café.',
+        es: 'Antes de colgar, prometemos vernos para tomar un café.',
         pronunciationTip: 'Pronuncia "hanging" sin marcar una "g" dura al final; suena nasal como /ˈhæŋɪŋ/.',
       },
     ],
@@ -546,10 +546,10 @@ export const week3Lessons: DayLesson[] = [
       {
         id: 'q2',
         question: 'Is the speaker studying during the phone call?',
-        questionEs: '¿Está estudiando el hablante durante la llamada telefónica?',
-        hintEs: 'Revisa la oración negativa en la tercera línea.',
+        questionEs: '¿El hablante está estudiando durante la llamada?',
+        hintEs: 'Revisa lo que dice el hablante en la tercera oración.',
         sampleAnswer: 'No, the speaker is not studying; they are taking a short break.',
-        sampleAnswerEs: 'No, el hablante no está estudiando; se está tomando un descanso corto.',
+        sampleAnswerEs: 'No, el hablante no está estudiando; se está tomando un descanso breve.',
       },
       {
         id: 'q3',
@@ -565,7 +565,7 @@ export const week3Lessons: DayLesson[] = [
         questionEs: '¿Qué prometen hacer antes de colgar?',
         hintEs: 'Lee la última oración del texto.',
         sampleAnswer: 'They promise to meet for coffee next weekend.',
-        sampleAnswerEs: 'Prometen reunirse para tomar un café el próximo fin de semana.',
+        sampleAnswerEs: 'Prometen verse para tomar un café el próximo fin de semana.',
       },
     ],
     personalization: [
@@ -574,12 +574,12 @@ export const week3Lessons: DayLesson[] = [
         template: 'I am not ______ right now because I am ______.',
         instructionEs: 'Usa una frase negativa y una afirmativa en Present Continuous sobre este momento.',
         example: 'I am not checking social media right now because I am practicing my English speaking.',
-        exampleEs: 'No estoy revisando las redes sociales ahora mismo porque estoy practicando mi expresión oral en inglés.',
+        exampleEs: 'No estoy viendo las redes sociales ahora mismo porque estoy practicando inglés en voz alta.',
       },
       {
         id: 'p2',
         template: 'When I catch up with my friend ______, we usually talk about ______.',
-        instructionEs: 'Completa con el nombre de un amigo y los temas que comparten.',
+        instructionEs: 'Completa con el nombre de un amigo y los temas de los que suelen hablar.',
         example: 'When I catch up with my friend Lucas, we usually talk about university projects and video games.',
         exampleEs: 'Cuando me pongo al día con mi amigo Lucas, normalmente hablamos de proyectos universitarios y videojuegos.',
       },
@@ -593,7 +593,7 @@ export const week3Lessons: DayLesson[] = [
     ],
     speaking: {
       title: 'Catching Up on a Call',
-      promptEs: "Tienes 55 segundos. Graba una nota de voz amistosa para tu mejor amigo contándole qué estás haciendo ahora mismo, qué no estás haciendo hoy y haciéndole dos preguntas sobre su semana.",
+      promptEs: 'Tienes 55 segundos. Graba una nota de voz para tu mejor amigo. Cuéntale qué estás haciendo ahora, qué no vas a hacer hoy y hazle dos preguntas sobre su semana.',
       promptEn: "You have 55 seconds. Record a friendly voice note to your best friend saying what you are doing right now, what you are not doing today, and asking two questions about their week.",
       durationSeconds: 55,
       guidingPoints: [
@@ -603,15 +603,15 @@ export const week3Lessons: DayLesson[] = [
         'Ask two Present Continuous questions',
       ],
       guidingPointsEs: [
-        'Saluda a tu amigo con calidez',
+        'Saluda a tu amigo con cariño',
         'Di qué estás haciendo ahora mismo',
         'Di una cosa que no estás haciendo hoy',
         'Haz dos preguntas en Present Continuous',
       ],
     },
     grammar: {
-      title: 'Present Continuous en preguntas y negativos',
-      explanationEs: 'Para formar el negativo en Present Continuous solo agregamos "not" después de am/is/are (I am not studying, He isn’t working). Para hacer preguntas, ponemos el verbo "to be" antes del sujeto: "Are you working?" o "What are you doing?". No usamos "do/does" en este tiempo verbal.',
+      title: 'Present Continuous en preguntas y oraciones negativas',
+      explanationEs: 'Para negar en Present Continuous, agrega "not" después de am/is/are (I am not studying, He isn’t working). Para hacer preguntas, coloca am/is/are antes del sujeto: "Are you working?" o "What are you doing?". En este tiempo verbal no se usa "do/does".',
       examples: [
         {
           en: 'I am not studying right now.',
@@ -619,7 +619,7 @@ export const week3Lessons: DayLesson[] = [
         },
         {
           en: 'He isn’t working on Sundays anymore.',
-          es: 'Él ya no está trabajando los domingos.',
+          es: 'Él ya no trabaja los domingos.',
         },
         {
           en: 'Are you still living in the same apartment?',
@@ -629,7 +629,7 @@ export const week3Lessons: DayLesson[] = [
       exercise: {
         type: 'choice',
         prompt: 'Completa la pregunta correctamente: "______ your teammate testing the new login page?"',
-        promptEs: 'Completa la pregunta correctamente: "¿Está probando tu compañero la nueva página de inicio de sesión?"',
+        promptEs: 'Completa la pregunta correctamente: "¿Tu compañero está probando la nueva página de inicio de sesión?"',
         options: ['Does', 'Is', 'Are', 'Do'],
         answer: 'Is',
         feedbackEs: '¡Correcto! Como el verbo principal tiene "-ing" ("testing") y el sujeto es singular ("your teammate"), usamos "Is".',
@@ -649,11 +649,11 @@ export const week3Lessons: DayLesson[] = [
       sentences: [
         {
           en: 'Every morning in January, I check the weather forecast before choosing my clothes.',
-          es: 'Cada mañana de enero, reviso el pronóstico del clima antes de elegir mi ropa.',
+          es: 'Cada mañana de enero reviso el pronóstico del tiempo antes de decidir qué ponerme.',
         },
         {
           en: 'Today it is cool and windy outside, with gray clouds across the sky.',
-          es: 'Hoy hace fresco y sopla el viento, con nubes grises por todo el cielo.',
+          es: 'Hoy hace fresco y corre viento. El cielo está cubierto de nubes grises.',
         },
         {
           en: 'It is not raining yet, but the air feels damp near the bus stop.',
@@ -664,20 +664,20 @@ export const week3Lessons: DayLesson[] = [
           es: 'Como el viento es fuerte, uso una sudadera abrigada debajo de una chaqueta ligera.',
         },
         {
-          en: 'I also grab dark jeans, comfortable sneakers, and a small folding umbrella.',
-          es: 'También tomo unos vaqueros oscuros, zapatillas cómodas y un pequeño paraguas plegable.',
+          en: 'I also put on dark jeans and comfortable sneakers, and grab a small folding umbrella.',
+          es: 'También me pongo unos jeans oscuros y tenis cómodos, y agarro un paraguas plegable pequeño.',
         },
         {
           en: 'Inside the university lab, it is always warm because dozens of computers run together.',
-          es: 'Dentro del laboratorio universitario siempre hace calor porque decenas de computadoras funcionan a la vez.',
+          es: 'En el laboratorio de la universidad siempre hace calor porque hay decenas de computadoras prendidas al mismo tiempo.',
         },
         {
           en: 'Wearing layers helps me stay comfortable in both cold streets and heated rooms.',
-          es: 'Usar capas de ropa me ayuda a mantenerme cómodo tanto en calles frías como en salones con calefacción.',
+          es: 'Vestirme en capas me ayuda a estar cómodo tanto en la calle cuando hace frío como en lugares con calefacción.',
         },
         {
           en: 'In the evening, it gets chilly again, so I zip up my jacket for the walk home.',
-          es: 'Al anochecer, vuelve a refrescar, así que subo el cierre de mi chaqueta para caminar a casa.',
+          es: 'Al anochecer, vuelve a hacer fresco, así que me cierro la chaqueta para volver a casa a pie.',
         },
       ],
       glossary: [
@@ -685,13 +685,13 @@ export const week3Lessons: DayLesson[] = [
           term: 'weather forecast',
           translation: 'pronóstico del tiempo',
           pronunciation: '/ˈweðər ˈfɔːrkæst/ (uéder fórkast)',
-          usage: 'Predicción diaria del clima que consultas en el teléfono o en las noticias.',
+          usage: 'Predicción de cómo estará el tiempo, como la que consultas en el celular o ves en las noticias.',
         },
         {
           term: 'windy',
           translation: 'ventoso / con mucho viento',
           pronunciation: '/ˈwɪndi/ (uíndi)',
-          usage: 'Adjetivo climático derivado de "wind" (viento): "It is windy today."',
+          usage: 'Viene de "wind" (viento). Por ejemplo: "It is windy today" (Hoy hace viento).',
         },
         {
           term: 'damp',
@@ -709,7 +709,7 @@ export const week3Lessons: DayLesson[] = [
           term: 'layers',
           translation: 'capas (de ropa)',
           pronunciation: '/ˈleɪərz/ (léierz)',
-          usage: 'Vestirse por capas para adaptarse fácilmente a cambios de temperatura.',
+          usage: 'Ponerte varias prendas, una encima de otra, te permite adaptarte a los cambios de temperatura.',
         },
         {
           term: 'chilly',
@@ -722,12 +722,12 @@ export const week3Lessons: DayLesson[] = [
     shadowing: [
       {
         en: 'I check the weather forecast before choosing my clothes.',
-        es: 'Reviso el pronóstico del clima antes de elegir mi ropa.',
+        es: 'Reviso el pronóstico del tiempo antes de decidir qué ponerme.',
         pronunciationTip: 'En "clothes" la pronunciación más común es de una sola sílaba (/kloʊðz/ o /kloʊz/), no "clo-thes".',
       },
       {
         en: 'Today it is cool and windy outside.',
-        es: 'Hoy hace fresco y sopla el viento.',
+        es: 'Hoy hace fresco y corre viento.',
         pronunciationTip: 'Pronuncia "it is" como "it’s" (/ɪts/) si quieres mayor fluidez, y alarga la "oo" de "cool".',
       },
       {
@@ -737,12 +737,12 @@ export const week3Lessons: DayLesson[] = [
       },
       {
         en: 'Wearing layers helps me stay comfortable.',
-        es: 'Usar capas me ayuda a estar cómodo.',
+        es: 'Vestirme en capas me ayuda a estar cómodo.',
         pronunciationTip: '"Comfortable" suele pronunciarse en tres sílabas (/ˈkʌmftərbəl/), no en cuatro.',
       },
       {
         en: 'In the evening, it gets chilly again.',
-        es: 'Al anochecer, vuelve a refrescar.',
+        es: 'Al anochecer, vuelve a hacer fresco.',
         pronunciationTip: 'Conecta "gets chilly" suavemente y recuerda la "ch" fuerte en "chilly".',
       },
     ],
@@ -750,23 +750,23 @@ export const week3Lessons: DayLesson[] = [
       {
         id: 'q1',
         question: 'What is the weather like outside today?',
-        questionEs: '¿Cómo está el clima afuera hoy?',
+        questionEs: '¿Cómo está el tiempo hoy?',
         hintEs: 'Busca los adjetivos del clima en la segunda y tercera oración.',
         sampleAnswer: 'It is cool, windy, cloudy, and damp, though it is not raining yet.',
-        sampleAnswerEs: 'Hace fresco y viento, está nublado y húmedo, aunque todavía no está lloviendo.',
+        sampleAnswerEs: 'Hace fresco, corre viento y el cielo está nublado. Se siente la humedad, pero todavía no llueve.',
       },
       {
         id: 'q2',
         question: 'What clothes does the speaker wear because of the strong wind?',
-        questionEs: '¿Qué ropa usa el hablante debido al viento fuerte?',
+        questionEs: '¿Qué se pone el hablante para protegerse del viento fuerte?',
         hintEs: 'Revisa la cuarta y quinta oración.',
         sampleAnswer: 'The speaker wears a warm hoodie under a light jacket, dark jeans, and comfortable sneakers.',
-        sampleAnswerEs: 'El hablante usa una sudadera abrigada debajo de una chaqueta ligera, vaqueros oscuros y zapatillas cómodas.',
+        sampleAnswerEs: 'El hablante lleva una sudadera abrigada debajo de una chaqueta ligera, jeans oscuros y tenis cómodos.',
       },
       {
         id: 'q3',
         question: 'Why is it always warm inside the university lab?',
-        questionEs: '¿Por qué siempre hace calor dentro del laboratorio universitario?',
+        questionEs: '¿Por qué siempre hace calor en el laboratorio de la universidad?',
         hintEs: 'Mira la causa mencionada en la sexta oración.',
         sampleAnswer: 'Because dozens of computers run together inside the room.',
         sampleAnswerEs: 'Porque decenas de computadoras funcionan a la vez dentro del salón.',
@@ -774,33 +774,33 @@ export const week3Lessons: DayLesson[] = [
       {
         id: 'q4',
         question: 'How does wearing layers help the speaker during the day?',
-        questionEs: '¿Cómo ayuda usar capas de ropa al hablante durante el día?',
+        questionEs: '¿Cómo le ayuda al hablante vestirse en capas durante el día?',
         hintEs: 'Consulta la séptima oración.',
         sampleAnswer: 'It helps the speaker stay comfortable in both cold streets and heated rooms.',
-        sampleAnswerEs: 'Ayuda al hablante a mantenerse cómodo tanto en calles frías como en salones con calefacción.',
+        sampleAnswerEs: 'Le ayuda a estar cómodo tanto en la calle cuando hace frío como en lugares con calefacción.',
       },
     ],
     personalization: [
       {
         id: 'p1',
         template: 'Today in my city, it is ______ and ______.',
-        instructionEs: 'Describe el clima real de hoy usando dos adjetivos climáticos.',
+        instructionEs: 'Describe cómo está el tiempo hoy donde vives. Usa dos adjetivos en inglés.',
         example: 'Today in my city, it is sunny and slightly windy.',
-        exampleEs: 'Hoy en mi ciudad está soleado y ligeramente ventoso.',
+        exampleEs: 'Hoy hay sol y un poco de viento en mi ciudad.',
       },
       {
         id: 'p2',
         template: 'When it is cold or rainy, I usually wear ______ to study.',
         instructionEs: 'Cuenta qué prenda usas normalmente para estudiar en días fríos o lluviosos.',
         example: 'When it is cold or rainy, I usually wear a thick hoodie and warm socks to study.',
-        exampleEs: 'Cuando hace frío o llueve, normalmente uso una sudadera gruesa y calcetines abrigados para estudiar.',
+        exampleEs: 'Cuando hace frío o llueve, suelo ponerme una sudadera gruesa con capucha y calcetines abrigados para estudiar.',
       },
       {
         id: 'p3',
         template: "Inside my room, it is ___ in the morning, but it gets ___ in the afternoon.",
         instructionEs: 'Describe la temperatura de tu espacio de estudio.',
         example: 'Inside my room, it is comfortable in the morning, but it gets warm in the afternoon.',
-        exampleEs: 'Dentro de mi cuarto la temperatura es cómoda por la mañana, pero hace calor por la tarde.',
+        exampleEs: 'Dentro de mi cuarto la temperatura es agradable por la mañana, pero hace calor por la tarde.',
       },
     ],
     speaking: {
@@ -816,7 +816,7 @@ export const week3Lessons: DayLesson[] = [
       ],
       guidingPointsEs: [
         'Usa "It is + adjetivo" para describir el clima de hoy',
-        'Menciona si está soleado, nublado, ventoso o lluvioso',
+        'Menciona si hay sol, nubes, viento o lluvia',
         'Describe 3 prendas de ropa que usas',
         'Compara las temperaturas de la mañana y de la noche',
       ],
@@ -827,15 +827,15 @@ export const week3Lessons: DayLesson[] = [
       examples: [
         {
           en: 'It is cool and windy outside today.',
-          es: 'Hoy hace fresco y sopla el viento.',
+          es: 'Hoy hace fresco y corre viento.',
         },
         {
           en: 'Is it rainy in your city in January?',
-          es: '¿Es lluvioso en tu ciudad en enero?',
+          es: '¿Llueve en tu ciudad en enero?',
         },
         {
           en: 'It isn’t hot this morning; it is chilly.',
-          es: 'No hace calor esta mañana; hace fresco.',
+          es: 'Esta mañana no hace calor; hace fresco.',
         },
       ],
       exercise: {
@@ -861,11 +861,11 @@ export const week3Lessons: DayLesson[] = [
       sentences: [
         {
           en: 'This afternoon, I am doing pair programming with my classmate Sofía.',
-          es: 'Esta tarde, estoy haciendo programación en pareja con mi compañera Sofía.',
+          es: 'Esta tarde estoy programando en pareja con mi compañera Sofía.',
         },
         {
           en: 'Our teacher gave us a tricky JavaScript problem about filtering a shopping list.',
-          es: 'Nuestro profesor nos dio un problema complicado de JavaScript sobre filtrar una lista de compras.',
+          es: 'Nuestro profesor nos puso un ejercicio difícil de JavaScript: filtrar una lista de compras.',
         },
         {
           en: 'First, I share my screen with her and type the initial function.',
@@ -877,11 +877,11 @@ export const week3Lessons: DayLesson[] = [
         },
         {
           en: 'When a small bug appears, we do not panic; we read the console error together.',
-          es: 'Cuando aparece un pequeño error, no entramos en pánico; leemos el error de la consola juntos.',
+          es: 'Cuando aparece un error pequeño, no nos desesperamos; leemos juntos el mensaje de la consola.',
         },
         {
           en: 'I explain my idea to her, and she spots a missing return statement right away.',
-          es: 'Le explico mi idea y ella detecta de inmediato una sentencia return que falta.',
+          es: 'Le explico mi idea y enseguida se da cuenta de que falta un return.',
         },
         {
           en: 'After fifteen minutes, we switch roles so I can review her code too.',
@@ -889,7 +889,7 @@ export const week3Lessons: DayLesson[] = [
         },
         {
           en: 'Working with classmates helps me learn faster, and I really enjoy helping them.',
-          es: 'Trabajar con compañeros me ayuda a aprender más rápido, y realmente disfruto ayudarlos.',
+          es: 'Trabajar con mis compañeros me ayuda a aprender más rápido y me gusta mucho ayudarlos.',
         },
       ],
       glossary: [
@@ -915,20 +915,20 @@ export const week3Lessons: DayLesson[] = [
           term: 'spots',
           translation: 'detecta / ve rápidamente',
           pronunciation: '/spɒts/ (spots)',
-          usage: 'De "spot": notar un error o detalle pequeño con rapidez.',
+          usage: 'En programación, "spot" se usa cuando te das cuenta de que hay un error o de que falta algo.',
         },
         {
           term: 'switch roles',
           translation: 'cambiar de roles',
           pronunciation: '/swɪtʃ roʊlz/ (suích róulz)',
-          usage: 'Intercambiar quién programa ("driver") y quién guía ("navigator").',
+          usage: 'Cambiar de turno: quien estaba programando pasa a revisar el código y viceversa.',
         },
       ],
     },
     shadowing: [
       {
         en: 'Our teacher gave us a tricky JavaScript problem.',
-        es: 'Nuestro profesor nos dio un problema complicado de JavaScript.',
+        es: 'Nuestro profesor nos puso un ejercicio difícil de JavaScript.',
         pronunciationTip: 'Une "gave us" como /ɡeɪvʌs/ para mantener el ritmo natural de la frase.',
       },
       {
@@ -943,7 +943,7 @@ export const week3Lessons: DayLesson[] = [
       },
       {
         en: 'She spots a missing return statement right away.',
-        es: 'Ella detecta de inmediato una sentencia return que falta.',
+        es: 'Ella se da cuenta enseguida de que falta un return.',
         pronunciationTip: 'En "return" el acento va en la segunda sílaba (/rɪˈtɜːrn/) y "right away" se conecta como /raɪtəˈweɪ/.',
       },
       {
@@ -959,7 +959,7 @@ export const week3Lessons: DayLesson[] = [
         questionEs: '¿Qué tipo de problema les dio el profesor a los dos estudiantes?',
         hintEs: 'Busca la descripción del ejercicio en la segunda oración.',
         sampleAnswer: 'The teacher gave them a tricky JavaScript problem about filtering a shopping list.',
-        sampleAnswerEs: 'El profesor les dio un problema complicado de JavaScript sobre filtrar una lista de compras.',
+        sampleAnswerEs: 'El profesor les puso un ejercicio difícil de JavaScript: filtrar una lista de compras.',
       },
       {
         id: 'q2',
@@ -975,7 +975,7 @@ export const week3Lessons: DayLesson[] = [
         questionEs: '¿Qué error detecta Sofía en el código?',
         hintEs: 'Revisa la sexta oración del texto.',
         sampleAnswer: 'She spots a missing return statement right away.',
-        sampleAnswerEs: 'Detecta de inmediato una sentencia return que falta.',
+        sampleAnswerEs: 'Se da cuenta enseguida de que falta un return.',
       },
       {
         id: 'q4',
@@ -990,7 +990,7 @@ export const week3Lessons: DayLesson[] = [
       {
         id: 'p1',
         template: 'When I have a tricky bug, I ask ______ to help me check ______.',
-        instructionEs: 'Completa con quién te ayuda y qué parte del código suelen revisar.',
+        instructionEs: 'Indica quién te ayuda y qué suelen revisar.',
         example: 'When I have a tricky bug, I ask my classmate Carlos to help me check the console logs.',
         exampleEs: 'Cuando tengo un error complicado, le pido a mi compañero Carlos que me ayude a revisar los registros de la consola.',
       },
@@ -1033,7 +1033,7 @@ export const week3Lessons: DayLesson[] = [
       examples: [
         {
           en: 'Our teacher gave us a tricky JavaScript problem.',
-          es: 'Nuestro profesor nos dio un problema complicado de JavaScript.',
+          es: 'Nuestro profesor nos puso un ejercicio difícil de JavaScript.',
         },
         {
           en: 'I share my screen with her and explain the bug.',
@@ -1041,7 +1041,7 @@ export const week3Lessons: DayLesson[] = [
         },
         {
           en: 'I really enjoy helping them with CSS.',
-          es: 'Realmente disfruto ayudarlos con CSS.',
+          es: 'Me gusta mucho ayudarlos con CSS.',
         },
       ],
       exercise: {
@@ -1067,23 +1067,23 @@ export const week3Lessons: DayLesson[] = [
       sentences: [
         {
           en: 'On busy study nights, I cook a quick pasta dish with vegetables in twenty minutes.',
-          es: 'Las noches en que tengo mucho que estudiar, cocino un plato rápido de pasta con verduras en veinte minutos.',
+          es: 'Las noches en que tengo mucho que estudiar, preparo una pasta rápida con verduras en veinte minutos.',
         },
         {
           en: 'First, boil a pot of salted water and add two cups of pasta.',
-          es: 'Primero, hierve una olla de agua con sal y agrega dos tazas de pasta.',
+          es: 'Primero, pon a hervir agua con sal en una olla y agrega dos tazas de pasta.',
         },
         {
           en: 'While the pasta cooks, chop one tomato, some garlic, and fresh spinach.',
-          es: 'Mientras la pasta se cocina, pica un tomate, algo de ajo y espinaca fresca.',
+          es: 'Mientras la pasta se cocina, pica un tomate, un poco de ajo y espinaca fresca.',
         },
         {
-          en: 'Heat two tablespoons of olive oil in a frying pan over medium heat.',
-          es: 'Calienta dos cucharadas de aceite de oliva en una sartén a fuego medio.',
+          en: 'Heat two tablespoons of olive oil in a frying pan over medium heat and add the garlic.',
+          es: 'Calienta dos cucharadas de aceite de oliva en una sartén a fuego medio y agrega el ajo.',
         },
         {
           en: 'Do not burn the garlic; stir it gently for just thirty seconds.',
-          es: 'No quemes el ajo; revuélvelo suavemente durante solo treinta segundos.',
+          es: 'No dejes que se queme el ajo: revuélvelo despacio durante solo treinta segundos.',
         },
         {
           en: 'Next, add the chopped tomato and spinach, and season everything with salt and black pepper.',
@@ -1091,7 +1091,7 @@ export const week3Lessons: DayLesson[] = [
         },
         {
           en: 'Drain the pasta, mix it into the pan, and sprinkle a little cheese on top.',
-          es: 'Escurre la pasta, mézclala en la sartén y espolvorea un poco de queso encima.',
+          es: 'Escurre la pasta, échala a la sartén, mezcla todo y espolvorea un poco de queso encima.',
         },
         {
           en: 'Turn off the stove, serve the pasta hot, and enjoy a healthy homemade dinner.',
@@ -1133,14 +1133,14 @@ export const week3Lessons: DayLesson[] = [
           term: 'homemade',
           translation: 'casero / hecho en casa',
           pronunciation: '/ˌhoʊmˈmeɪd/ (jóum-méid)',
-          usage: 'Comida preparada por ti mismo en lugar de comida rápida comprada.',
+          usage: 'Se dice de la comida que preparas en casa.',
         },
       ],
     },
     shadowing: [
       {
         en: 'First, boil a pot of salted water.',
-        es: 'Primero, hierve una olla de agua con sal.',
+        es: 'Primero, pon a hervir agua con sal en una olla.',
         pronunciationTip: 'En "salted" pronuncia la terminación "-ed" como /ɪd/ (/ˈsɔːltɪd/) porque el verbo termina en "t".',
       },
       {
@@ -1150,12 +1150,12 @@ export const week3Lessons: DayLesson[] = [
       },
       {
         en: 'Do not burn the garlic; stir it gently.',
-        es: 'No quemes el ajo; revuélvelo suavemente.',
+        es: 'No dejes que se queme el ajo: revuélvelo despacio.',
         pronunciationTip: 'En "burn" y "stir" la vocal central suena igual: /ɜːr/ (como una "e" redondeada con "r").',
       },
       {
         en: 'Drain the pasta and mix it into the pan.',
-        es: 'Escurre la pasta y mézclala en la sartén.',
+        es: 'Escurre la pasta, échala a la sartén y mezcla todo.',
         pronunciationTip: 'Enlaza "mix it into" con ritmo continuo: /mɪks ɪt ˈɪntuː/.',
       },
       {
@@ -1168,10 +1168,10 @@ export const week3Lessons: DayLesson[] = [
       {
         id: 'q1',
         question: 'How long does it take to cook this vegetable pasta?',
-        questionEs: '¿Cuánto tiempo toma cocinar esta pasta con vegetales?',
+        questionEs: '¿Cuánto se tarda en preparar esta pasta con verduras?',
         hintEs: 'Revisa el tiempo mencionado en la primera oración.',
         sampleAnswer: 'It takes twenty minutes.',
-        sampleAnswerEs: 'Toma veinte minutos.',
+        sampleAnswerEs: 'Se tarda veinte minutos.',
       },
       {
         id: 'q2',
@@ -1179,7 +1179,7 @@ export const week3Lessons: DayLesson[] = [
         questionEs: '¿Qué tres ingredientes pica el hablante mientras la pasta se cocina?',
         hintEs: 'Mira la tercera oración.',
         sampleAnswer: 'One tomato, some garlic, and fresh spinach.',
-        sampleAnswerEs: 'Un tomate, algo de ajo y espinaca fresca.',
+        sampleAnswerEs: 'Un tomate, un poco de ajo y espinaca fresca.',
       },
       {
         id: 'q3',
@@ -1187,7 +1187,7 @@ export const week3Lessons: DayLesson[] = [
         questionEs: '¿Cuánto tiempo debes revolver el ajo para que no se queme?',
         hintEs: 'Fíjate en la advertencia de la quinta oración.',
         sampleAnswer: 'You should stir it gently for just thirty seconds.',
-        sampleAnswerEs: 'Debes revolverlo suavemente durante solo treinta segundos.',
+        sampleAnswerEs: 'Revuélvelo despacio durante solo treinta segundos.',
       },
       {
         id: 'q4',
@@ -1195,7 +1195,7 @@ export const week3Lessons: DayLesson[] = [
         questionEs: '¿Qué haces justo después de escurrir la pasta?',
         hintEs: 'Lee la séptima oración del texto.',
         sampleAnswer: 'You mix it into the pan and sprinkle a little cheese on top.',
-        sampleAnswerEs: 'La mezclas en la sartén y espolvoreas un poco de queso encima.',
+        sampleAnswerEs: 'La echas a la sartén, mezclas todo y espolvoreas un poco de queso encima.',
       },
     ],
     personalization: [
@@ -1203,13 +1203,13 @@ export const week3Lessons: DayLesson[] = [
         id: 'p1',
         template: 'To make my favorite quick meal, first ______ and then ______.',
         instructionEs: 'Escribe los dos primeros pasos de una comida rápida que sepas preparar usando imperativos.',
-        example: 'To make my favorite quick meal, first heat two eggs in a pan and then add sliced avocado.',
-        exampleEs: 'Para preparar mi comida rápida favorita, primero calienta dos huevos en una sartén y luego agrega aguacate en rodajas.',
+        example: 'To make my favorite quick meal, first cook two eggs in a pan and then add sliced avocado.',
+        exampleEs: 'Para preparar mi plato rápido favorito, primero cocina dos huevos en una sartén y luego agrega aguacate en rodajas.',
       },
       {
         id: 'p2',
         template: 'When you install my project, do not forget to ______.',
-        instructionEs: 'Usa un imperativo negativo para dar una instrucción técnica tipo README.',
+        instructionEs: 'Escribe una instrucción para un README usando un imperativo negativo.',
         example: 'When you install my project, do not forget to run npm install before starting the server.',
         exampleEs: 'Cuando instales mi proyecto, no olvides ejecutar npm install antes de iniciar el servidor.',
       },
@@ -1218,12 +1218,12 @@ export const week3Lessons: DayLesson[] = [
         template: 'After cooking dinner, I always ______ before returning to my code.',
         instructionEs: 'Cuenta un hábito sencillo después de cenar.',
         example: 'After cooking dinner, I always wash the pan before returning to my code.',
-        exampleEs: 'Después de cocinar la cena, siempre lavo la sartén antes de volver a mi código.',
+        exampleEs: 'Después de preparar la cena, siempre lavo la sartén antes de volver a programar.',
       },
     ],
     speaking: {
       title: 'My 20-Minute Recipe Instructions',
-      promptEs: "Tienes 55 segundos. Da instrucciones paso a paso para preparar tu comida o bebida rápida favorita usando imperativos claros y conectores de secuencia como first, next y finally.",
+      promptEs: 'Tienes 55 segundos. Elige un plato o una bebida que te guste y se prepare rápido. Explica paso a paso cómo se hace. Usa verbos en imperativo y palabras como first, next y finally.',
       promptEn: "You have 55 seconds. Give step-by-step instructions to prepare your favorite quick meal or drink using clear imperatives and sequence words like first, next, and finally.",
       durationSeconds: 55,
       guidingPoints: [
@@ -1233,9 +1233,9 @@ export const week3Lessons: DayLesson[] = [
         'Finish with how you serve or enjoy it',
       ],
       guidingPointsEs: [
-        'Nombra tu comida o bebida rápida',
+        'Di qué plato o bebida rápida vas a preparar',
         'Da de 3 a 4 pasos con verbos en imperativo',
-        'Incluye una advertencia negativa (Do not...)',
+        'Incluye una advertencia con "Do not..."',
         'Termina explicando cómo la sirves o la disfrutas',
       ],
     },
@@ -1245,7 +1245,7 @@ export const week3Lessons: DayLesson[] = [
       examples: [
         {
           en: 'Boil a pot of salted water and add the pasta.',
-          es: 'Hierve una olla de agua con sal y agrega la pasta.',
+          es: 'Pon a hervir agua con sal en una olla y agrega la pasta.',
         },
         {
           en: 'Do not burn the garlic.',
@@ -1284,7 +1284,7 @@ export const week3Lessons: DayLesson[] = [
       sentences: [
         {
           en: 'Every Thursday morning, I review my study board before opening any code.',
-          es: 'Cada jueves por la mañana, reviso mi tablero de estudio antes de abrir cualquier código.',
+          es: 'Los jueves por la mañana reviso mi tablero de tareas de estudio antes de abrir el código.',
         },
         {
           en: 'I use a simple task board with three columns: To Do, Doing, and Done.',
@@ -1292,27 +1292,27 @@ export const week3Lessons: DayLesson[] = [
         },
         {
           en: 'Today I have to finish my database homework because the deadline is tonight.',
-          es: 'Hoy tengo que terminar mi tarea de bases de datos porque la fecha límite es esta noche.',
+          es: 'Hoy tengo que terminar mi tarea de bases de datos porque la tengo que entregar esta noche.',
         },
         {
           en: 'I also need to fix two broken links on my personal portfolio page.',
-          es: 'También necesito arreglar dos enlaces rotos en mi página de portafolio personal.',
+          es: 'También necesito arreglar dos enlaces rotos en mi portafolio web.',
         },
         {
           en: 'After those priorities, I want to learn a new Tailwind CSS trick for cards.',
-          es: 'Después de esas prioridades, quiero aprender un nuevo truco de Tailwind CSS para tarjetas.',
+          es: 'Cuando termine lo más urgente, quiero aprender un truco nuevo de Tailwind CSS para hacer tarjetas.',
         },
         {
           en: 'If a task feels too big, I break it into tiny twenty-minute steps.',
-          es: 'Si una tarea parece demasiado grande, la divido en pasos pequeños de veinte minutos.',
+          es: 'Si una tarea parece demasiado grande, la divido en pasos cortos de veinte minutos.',
         },
         {
           en: 'I do not try to do everything at once, because multitasking slows me down.',
-          es: 'No intento hacer todo a la vez, porque la multitarea me hace ir más lento.',
+          es: 'No intento hacer todo a la vez porque, si hago varias cosas al mismo tiempo, avanzo más lento.',
         },
         {
           en: 'Moving a completed card to the Done column always gives me great motivation.',
-          es: 'Mover una tarjeta completada a la columna Hecho siempre me da una gran motivación.',
+          es: 'Siempre me anima pasar una tarea terminada a la columna «Hecho».',
         },
       ],
       glossary: [
@@ -1326,7 +1326,7 @@ export const week3Lessons: DayLesson[] = [
           term: 'deadline',
           translation: 'fecha límite / plazo de entrega',
           pronunciation: '/ˈdedlaɪn/ (dédlain)',
-          usage: 'Palabra esencial en universidad y equipos de software.',
+          usage: 'El último momento que tienes para entregar una tarea o terminar un trabajo.',
         },
         {
           term: 'broken links',
@@ -1348,7 +1348,7 @@ export const week3Lessons: DayLesson[] = [
         },
         {
           term: 'slows me down',
-          translation: 'me frena / me hace ir más lento',
+          translation: 'me frena / hace que avance más lento',
           pronunciation: '/sloʊz miː daʊn/ (slóuz mi dáun)',
           usage: 'Phrasal verb "slow down" con pronombre objeto en el medio.',
         },
@@ -1372,12 +1372,12 @@ export const week3Lessons: DayLesson[] = [
       },
       {
         en: 'I break it into tiny twenty-minute steps.',
-        es: 'La divido en pasos pequeños de veinte minutos.',
+        es: 'La divido en pasos cortos de veinte minutos.',
         pronunciationTip: 'En "tiny" la primera "i" se pronuncia "ai" (/ˈtaɪni/), no "ti-ni".',
       },
       {
         en: 'Multitasking slows me down.',
-        es: 'La multitarea me hace ir más lento.',
+        es: 'Si hago varias cosas a la vez, avanzo más lento.',
         pronunciationTip: 'No pongas una "e" antes de "slows"; empieza directo en /s/: /sloʊz/.',
       },
     ],
@@ -1396,7 +1396,7 @@ export const week3Lessons: DayLesson[] = [
         questionEs: '¿Por qué tiene que terminar el hablante su tarea de bases de datos hoy?',
         hintEs: 'Fíjate en la razón dada en la tercera oración.',
         sampleAnswer: 'Because the deadline is tonight.',
-        sampleAnswerEs: 'Porque la fecha límite es esta noche.',
+        sampleAnswerEs: 'Porque tiene que entregarla esta noche.',
       },
       {
         id: 'q3',
@@ -1404,24 +1404,24 @@ export const week3Lessons: DayLesson[] = [
         questionEs: '¿Qué hace el hablante cuando una tarea parece demasiado grande?',
         hintEs: 'Consulta la sexta oración.',
         sampleAnswer: 'They break it into tiny twenty-minute steps.',
-        sampleAnswerEs: 'La divide en pasos pequeños de veinte minutos.',
+        sampleAnswerEs: 'La divide en pasos cortos de veinte minutos.',
       },
       {
         id: 'q4',
         question: 'Why does the speaker avoid multitasking?',
-        questionEs: '¿Por qué evita la multitarea el hablante?',
+        questionEs: '¿Por qué el hablante evita hacer varias cosas a la vez?',
         hintEs: 'Revisa la séptima oración.',
         sampleAnswer: 'Because multitasking slows them down.',
-        sampleAnswerEs: 'Porque la multitarea lo hace ir más lento.',
+        sampleAnswerEs: 'Porque, si hace varias cosas a la vez, avanza más lento.',
       },
     ],
     personalization: [
       {
         id: 'p1',
         template: 'Today I have to ______ because ______.',
-        instructionEs: 'Usa "have to" para una obligación externa o entrega importante.',
-        example: 'Today I have to submit my Git branch because the team review is tomorrow.',
-        exampleEs: 'Hoy tengo que enviar mi rama de Git porque la revisión del equipo es mañana.',
+        instructionEs: 'Usa "have to" para hablar de una obligación o de algo que tienes que entregar.',
+        example: 'Today I have to push my Git branch because the team review is tomorrow.',
+        exampleEs: 'Hoy tengo que subir mi rama de Git porque la revisión del equipo es mañana.',
       },
       {
         id: 'p2',
@@ -1435,7 +1435,7 @@ export const week3Lessons: DayLesson[] = [
         template: 'When I finish my main tasks, I want to ______.',
         instructionEs: 'Usa "want to" para algo que deseas aprender o hacer por gusto.',
         example: 'When I finish my main tasks, I want to try building a small CLI tool in Node.js.',
-        exampleEs: 'Cuando termine mis tareas principales, quiero intentar construir una pequeña herramienta CLI en Node.js.',
+        exampleEs: 'Cuando termine mis tareas principales, quiero intentar crear una herramienta pequeña de línea de comandos con Node.js.',
       },
     ],
     speaking: {
@@ -1451,7 +1451,7 @@ export const week3Lessons: DayLesson[] = [
       ],
       guidingPointsEs: [
         'Una herramienta o lista que usas para mantenerte organizado',
-        'Una entrega que tienes que terminar (have to)',
+        'Algo que tienes que entregar (have to)',
         'Una corrección o revisión importante (need to)',
         'Un tema entretenido que quieres explorar (want to)',
       ],
@@ -1479,7 +1479,7 @@ export const week3Lessons: DayLesson[] = [
         promptEs: 'Completa con la forma correcta de "have to" (tener que) en tercera persona: "Mi compañero ___ probar el formulario de pago antes del viernes."',
         answer: 'has to',
         acceptedAnswers: ['has to'],
-        feedbackEs: '¡Excelente! Con "my teammate" (he/she) el verbo "have to" cambia a "has to".',
+        feedbackEs: '¡Excelente! "My teammate" equivale a "he" o "she", así que usamos "has to".',
       },
     },
   },

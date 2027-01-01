@@ -107,6 +107,9 @@ test('Día 1: nuevo comienzo, estado de ánimo y dos metas anuales', () => {
 test('El resaltado conserva juntos los auxiliares y las expresiones sin traducción literal', () => {
   for (const [day, id, en, es] of [
     [1, 'q3', 'does the speaker want to study English', 'quiere estudiar inglés el hablante'],
+    [3, 'read1', 'a tall glass', 'un vaso grande'],
+    [3, 'shadow1', 'a tall glass', 'un vaso grande'],
+    [3, 'aq2', 'a tall glass', 'un vaso grande'],
     [3, 'read5', 'We do not check', 'No revisamos'],
     [10, 'read4', 'a paperback book', 'un libro de tapa blanda'],
     [36, 'read7', 'Did the bill cost a lot', 'La cuenta costó mucho'],

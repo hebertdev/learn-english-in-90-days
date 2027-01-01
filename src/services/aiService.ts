@@ -233,7 +233,7 @@ export async function evaluateSpeakingMonologue(params: {
     }
   ],
   "naturalUpgrade": "versión reescrita y natural de su mismo mensaje en inglés (nivel ligeramente superior pero alcanzable)",
-  "naturalUpgradeEs": "traducción natural fiel al español de naturalUpgrade",
+  "naturalUpgradeEs": "traducción fiel a naturalUpgrade en español latinoamericano natural, sin calcar el inglés",
   "naturalUpgradePairs": [["fragmento inglés exacto", "equivalente español exacto"]],
   "nextTipEs": "1 recomendación concreta para mejorar en la grabación de mañana"
 }`
@@ -273,8 +273,9 @@ Respuesta real del estudiante a evaluar: "${cleanAnswer || '(vacía)'}"
 
 ${gradingRules}
 Además:
-1. Da 1 "improvedEn" (versión pulida, fiel a la lectura y correcta en inglés que corrige los errores reales de significado, gramática y puntuación de la respuesta del estudiante, conservando su persona gramatical cuando sea válida) con su "improvedEs" (traducción fiel al español) y "improvedPairs" (alineación exacta palabra/frase [enChunk, esChunk] cubriendo casi toda la frase, substrings exactos sin puntuación externa).
+1. Da 1 "improvedEn" (versión pulida, fiel a la lectura y correcta en inglés que corrige los errores reales de significado, gramática y puntuación de la respuesta del estudiante, conservando su persona gramatical cuando sea válida) con su "improvedEs" y "improvedPairs" (alineación exacta palabra/frase [enChunk, esChunk] cubriendo casi toda la frase, substrings exactos sin puntuación externa).
 2. Da 2 "extraIdeas": otras formas naturales o ideas adicionales breves basadas en el cuento que el estudiante podría usar para responder esta misma pregunta, cada una con "en", "es" y "pairs" ([enChunk, esChunk] exactos).
+Traduce "improvedEs" y las ideas a un español latinoamericano natural y fiel al sentido, sin calcar el orden ni las expresiones del inglés.
 
 Responde ÚNICAMENTE con un JSON válido con esta estructura exacta:
 {
@@ -287,8 +288,8 @@ Responde ÚNICAMENTE con un JSON válido con esta estructura exacta:
   "extraIdeas": [
     {
       "en": "Short alternative way to answer.",
-      "es": "Forma alternativa corta de responder.",
-      "pairs": [["Short", "corta"], ["alternative way", "Forma alternativa"], ["to answer", "de responder"]]
+      "es": "Otra forma breve de responder.",
+      "pairs": [["Short alternative way", "Otra forma breve"], ["to answer", "de responder"]]
     }
   ]
 }`
@@ -339,8 +340,9 @@ Reglas importantes:
 ${gradingRules}
 - En comprensión, "referenceAnswer" es solo un ejemplo de referencia del curso: evalúa únicamente "studentAnswer" contrastándolo con la lectura.
 - En cada "feedbackEs", sé MUY breve y directo (1-2 frases cortas: qué estuvo bien y qué faltó o qué ajustar; si está vacía, indícalo brevemente).
-- En "improvedEn" da la versión pulida, fiel a la lectura (en comprensión) y natural en inglés corrigiendo los errores reales del estudiante; en "improvedEs" su traducción fiel al español; en "improvedPairs" la alineación exacta palabra/frase [[enChunk, esChunk], ...] (substrings exactos de improvedEn e improvedEs, sin puntuación externa, cubriendo casi todas las palabras).
+- En "improvedEn" da la versión pulida, fiel a la lectura (en comprensión) y natural en inglés corrigiendo los errores reales del estudiante; en "improvedEs" su traducción; en "improvedPairs" la alineación exacta palabra/frase [[enChunk, esChunk], ...] (substrings exactos de improvedEn e improvedEs, sin puntuación externa, cubriendo casi todas las palabras).
 - En "extraIdeas" incluye 1-2 ideas o formas alternativas breves en inglés que el estudiante podría usar para responder, cada una con "en", "es" y "pairs" (alineación exacta [[enChunk, esChunk], ...]).
+- Traduce "improvedEs" y las ideas a un español latinoamericano natural y fiel al sentido, sin calcar el orden ni las expresiones del inglés.
 - Usa exactamente los id recibidos, sin renumerarlos. Si una lista de entrada está vacía, devuelve [] para esa lista.
 
 Responde ÚNICAMENTE con un JSON válido con esta estructura exacta:
@@ -359,8 +361,8 @@ Responde ÚNICAMENTE con un JSON válido con esta estructura exacta:
       "extraIdeas": [
         {
           "en": "Alternative short answer in English.",
-          "es": "Respuesta corta alternativa en inglés.",
-          "pairs": [["Alternative", "alternativa"], ["short answer", "Respuesta corta"], ["in English", "en inglés"]]
+          "es": "Otra respuesta breve en inglés.",
+          "pairs": [["Alternative short answer", "Otra respuesta breve"], ["in English", "en inglés"]]
         }
       ]
     }
@@ -416,6 +418,8 @@ Genera una práctica extra fresca y realista (NO repitas textualmente la lectura
 1) Un mini-diálogo de 4 líneas en inglés (vida diaria o escenario tech acorde al tema) usando algunas de las frases objetivo.
 2) Un mini-quiz de 2 preguntas de opción múltiple (3 opciones cada una) para practicar el vocabulario/gramática de hoy.
 3) 1 pregunta oral bonus rápida.
+
+Traduce al español latinoamericano con frases que se usarían en ese contexto. Conserva el sentido, el tono y los huecos del quiz sin traducir palabra por palabra.
 
 Responde ÚNICAMENTE con un JSON válido con esta estructura exacta:
 {

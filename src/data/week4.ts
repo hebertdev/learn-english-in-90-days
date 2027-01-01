@@ -9,7 +9,7 @@ export const week4Lessons: DayLesson[] = [
     level: 'A1+',
     category: 'everyday',
     title: 'My Neighborhood and Favorite Cafe',
-    topicEs: 'Describir mi barrio y cafetería favorita',
+    topicEs: 'Describir mi barrio y mi cafetería favorita',
     reading: {
       sentences: [
         {
@@ -18,11 +18,11 @@ export const week4Lessons: DayLesson[] = [
         },
         {
           en: 'There is a small bakery right next to my apartment building.',
-          es: 'Hay una pequeña panadería justo al lado de mi edificio de apartamentos.',
+          es: 'Hay una panadería pequeña justo al lado del edificio donde vivo.',
         },
         {
           en: 'Across the street, a green park sits in front of the public library.',
-          es: 'Al otro lado de la calle, un parque verde queda frente a la biblioteca pública.',
+          es: 'Al otro lado de la calle, un parque arbolado queda frente a la biblioteca pública.',
         },
         {
           en: 'My favorite place to study is a cozy cafe between a bookstore and a flower shop.',
@@ -34,15 +34,15 @@ export const week4Lessons: DayLesson[] = [
         },
         {
           en: 'There are power outlets under every bench, so my laptop battery never dies.',
-          es: 'Hay enchufes debajo de cada banca, así que la batería de mi portátil nunca se agota.',
+          es: 'Hay enchufes debajo de cada banca, así que la batería de mi laptop nunca se agota.',
         },
         {
           en: 'The barista plays soft jazz music and serves fresh espresso with warm toast.',
-          es: 'El barista pone música jazz suave y sirve café espresso recién hecho con pan tostado caliente.',
+          es: 'El barista pone jazz suave y sirve espresso recién hecho con tostadas calientes.',
         },
         {
           en: 'Spending two focused hours in this corner makes studying English feel relaxing.',
-          es: 'Pasar dos horas concentrado en este rincón hace que estudiar inglés se sienta relajante.',
+          es: 'En ese rincón puedo concentrarme durante dos horas y estudiar inglés con calma.',
         },
       ],
       glossary: [
@@ -50,19 +50,19 @@ export const week4Lessons: DayLesson[] = [
           term: 'neighborhood',
           translation: 'barrio / vecindario',
           pronunciation: '/ˈneɪbərhʊd/ (néiborjud)',
-          usage: 'Zona residencial donde vives con tus calles y tiendas locales.',
+          usage: 'Zona donde vives: las calles, las casas y los negocios que tienes cerca.',
         },
         {
           term: 'across the street',
           translation: 'al otro lado de la calle',
           pronunciation: '/əˈkrɒs ðə striːt/ (akrós de striit)',
-          usage: 'Expresión espacial muy común al dar direcciones.',
+          usage: 'Se usa para indicar que algo queda del otro lado de la calle.',
         },
         {
           term: 'cozy',
           translation: 'acogedor / cálido',
           pronunciation: '/ˈkoʊzi/ (kóuzi)',
-          usage: 'Describe un espacio pequeño, cómodo y agradable para pasar tiempo.',
+          usage: 'Describe un lugar cómodo donde da gusto pasar tiempo.',
         },
         {
           term: 'bookstore',
@@ -74,7 +74,7 @@ export const week4Lessons: DayLesson[] = [
           term: 'power outlets',
           translation: 'enchufes / tomacorrientes',
           pronunciation: '/ˈpaʊər ˈaʊtlets/ (páuer áutlets)',
-          usage: 'Clave para desarrolladores que trabajan desde cafés o bibliotecas.',
+          usage: 'Sirven para conectar la laptop o el cargador, por ejemplo, en una cafetería o una biblioteca.',
         },
         {
           term: 'corner',
@@ -92,7 +92,7 @@ export const week4Lessons: DayLesson[] = [
       },
       {
         en: 'There is a small bakery right next to my building.',
-        es: 'Hay una pequeña panadería justo al lado de mi edificio.',
+        es: 'Hay una panadería pequeña justo al lado de mi edificio.',
         pronunciationTip: 'Pronuncia "next to" suavizando la primera "t" para que fluya: /ˈnekstuː/.',
       },
       {
@@ -115,15 +115,15 @@ export const week4Lessons: DayLesson[] = [
       {
         id: 'q1',
         question: 'What is located right next to the speaker’s apartment building?',
-        questionEs: '¿Qué está ubicado justo al lado del edificio de apartamentos del hablante?',
+        questionEs: '¿Qué hay justo al lado del edificio donde vive el hablante?',
         hintEs: 'Revisa la segunda oración del texto.',
         sampleAnswer: 'A small bakery is right next to their apartment building.',
-        sampleAnswerEs: 'Una pequeña panadería está justo al lado de su edificio de apartamentos.',
+        sampleAnswerEs: 'Hay una panadería pequeña justo al lado del edificio donde vive.',
       },
       {
         id: 'q2',
         question: 'Where is the speaker’s favorite cafe located?',
-        questionEs: '¿Dónde está ubicada la cafetería favorita del hablante?',
+        questionEs: '¿Dónde queda la cafetería favorita del hablante?',
         hintEs: 'Busca la preposición "between" en la cuarta oración.',
         sampleAnswer: 'It is between a bookstore and a flower shop.',
         sampleAnswerEs: 'Está entre una librería y una floristería.',
@@ -131,7 +131,7 @@ export const week4Lessons: DayLesson[] = [
       {
         id: 'q3',
         question: 'Why does the speaker’s laptop battery never die at the cafe?',
-        questionEs: '¿Por qué la batería del portátil del hablante nunca se agota en la cafetería?',
+        questionEs: '¿Por qué nunca se queda sin batería la laptop del hablante en la cafetería?',
         hintEs: 'Fíjate en qué hay debajo de cada banca en la sexta oración.',
         sampleAnswer: 'Because there are power outlets under every bench.',
         sampleAnswerEs: 'Porque hay enchufes debajo de cada banca.',
@@ -142,7 +142,7 @@ export const week4Lessons: DayLesson[] = [
         questionEs: '¿Qué pone y qué sirve el barista en la cafetería?',
         hintEs: 'Consulta la séptima oración.',
         sampleAnswer: 'The barista plays soft jazz music and serves fresh espresso with warm toast.',
-        sampleAnswerEs: 'El barista pone música jazz suave y sirve café espresso recién hecho con pan tostado caliente.',
+        sampleAnswerEs: 'El barista pone jazz suave y sirve espresso recién hecho con tostadas calientes.',
       },
     ],
     personalization: [
@@ -165,12 +165,12 @@ export const week4Lessons: DayLesson[] = [
         template: 'On my desk, my laptop sits in front of ______, and my notebook is next to ______.',
         instructionEs: 'Describe la ubicación de los objetos en tu escritorio con preposiciones de lugar.',
         example: 'On my desk, my laptop sits in front of my second monitor, and my notebook is next to my mouse.',
-        exampleEs: 'En mi escritorio, mi portátil está frente a mi segundo monitor, y mi cuaderno está al lado de mi ratón.',
+        exampleEs: 'En mi escritorio, la laptop está delante de mi segundo monitor y el cuaderno está al lado del mouse.',
       },
     ],
     speaking: {
       title: 'A Tour of My Neighborhood',
-      promptEs: "Haz un recorrido de 60 segundos por tu barrio y tu lugar favorito para estudiar, usando preposiciones de lugar como next to, between e in front of.",
+      promptEs: 'Haz de guía durante 60 segundos: muestra tu barrio y tu lugar favorito para estudiar. Usa preposiciones de lugar como next to, between e in front of.',
       promptEn: 'Give a 60-second tour of your neighborhood and your favorite spot to study, using prepositions of place like next to, between, and in front of.',
       durationSeconds: 60,
       guidingPoints: [
@@ -183,7 +183,7 @@ export const week4Lessons: DayLesson[] = [
         'Describe tu barrio (tranquilo, concurrido, seguro)',
         'Nombra lugares usando next to, between e in front of',
         'Describe tu cafetería o lugar favorito para estudiar',
-        'Menciona por qué es bueno para estudiar o programar',
+        'Cuenta por qué te gusta estudiar o programar ahí',
       ],
     },
     grammar: {
@@ -192,7 +192,7 @@ export const week4Lessons: DayLesson[] = [
       examples: [
         {
           en: 'The bakery is next to my apartment building.',
-          es: 'La panadería está al lado de mi edificio de apartamentos.',
+          es: 'La panadería está al lado del edificio donde vivo.',
         },
         {
           en: 'The cafe is between the bookstore and the flower shop.',
@@ -200,7 +200,7 @@ export const week4Lessons: DayLesson[] = [
         },
         {
           en: 'There is a green park in front of the library.',
-          es: 'Hay un parque verde frente a la biblioteca.',
+          es: 'Hay un parque arbolado frente a la biblioteca.',
         },
       ],
       exercise: {
@@ -209,7 +209,7 @@ export const week4Lessons: DayLesson[] = [
         promptEs: 'Elige la opción correcta: "El centro tecnológico está ___ el banco y la cafetería."',
         options: ['next to', 'between', 'in front', 'under'],
         answer: 'between',
-        feedbackEs: '¡Perfecto! Cuando un lugar está en medio de dos puntos ("A and B"), siempre usamos "between".',
+        feedbackEs: '¡Perfecto! Usamos "between" para indicar que un lugar está entre otros dos: "between A and B".',
       },
     },
   },
@@ -221,28 +221,28 @@ export const week4Lessons: DayLesson[] = [
     level: 'A1+',
     category: 'software',
     title: 'Debugging a Simple CSS Layout',
-    topicEs: 'Arreglar un diseño roto en CSS',
+    topicEs: 'Corregir un problema de diseño en CSS',
     reading: {
       sentences: [
         {
           en: 'Usually, my web pages look clean on both desktop and mobile screens.',
-          es: 'Por lo general, mis páginas web se ven limpias tanto en pantallas de escritorio como móviles.',
+          es: 'Por lo general, mis páginas web se ven ordenadas tanto en la computadora como en el celular.',
         },
         {
           en: 'However, today a stubborn CSS bug is breaking my project card grid.',
-          es: 'Sin embargo, hoy un error persistente de CSS está rompiendo mi cuadrícula de tarjetas de proyecto.',
+          es: 'Pero hoy un error de CSS que no logro resolver está desacomodando la cuadrícula de tarjetas del proyecto.',
         },
         {
           en: 'Normally, three cards sit in one row with equal space between them.',
-          es: 'Normalmente, tres tarjetas se ubican en una fila con la misma separación entre ellas.',
+          es: 'Normalmente, las tres tarjetas quedan en una sola fila, con la misma separación entre ellas.',
         },
         {
           en: 'Right now, the third card is jumping to the left and overlapping the footer.',
-          es: 'Ahora mismo, la tercera tarjeta está saltando hacia la izquierda y superponiéndose al pie de página.',
+          es: 'Ahora mismo, la tercera tarjeta se mueve a la izquierda y tapa parte del pie de página.',
         },
         {
           en: 'I always open browser DevTools first when something looks wrong on the screen.',
-          es: 'Siempre abro las DevTools del navegador primero cuando algo se ve mal en la pantalla.',
+          es: 'Cuando algo se ve mal en la pantalla, lo primero que hago es abrir las DevTools del navegador.',
         },
         {
           en: 'I inspect the container element and check every margin and padding rule.',
@@ -254,7 +254,7 @@ export const week4Lessons: DayLesson[] = [
         },
         {
           en: 'I replace the fixed width with a max-width of one hundred percent, and the layout snaps back into place.',
-          es: 'Sustituyo el ancho fijo por un ancho máximo del cien por cien y el diseño vuelve a la normalidad.',
+          es: 'Cambio el ancho fijo por un max-width del cien por ciento y el diseño vuelve a quedar bien.',
         },
       ],
       glossary: [
@@ -262,7 +262,7 @@ export const week4Lessons: DayLesson[] = [
           term: 'stubborn',
           translation: 'terco / persistente',
           pronunciation: '/ˈstʌbərn/ (stáborn)',
-          usage: 'Se usa mucho en tech para describir un bug difícil de quitar.',
+          usage: 'Cuando se habla de un error de código, indica que cuesta resolverlo.',
         },
         {
           term: 'overlapping',
@@ -290,36 +290,36 @@ export const week4Lessons: DayLesson[] = [
         },
         {
           term: 'snaps back',
-          translation: 'vuelve a encajar de golpe',
+          translation: 'vuelve a su sitio enseguida',
           pronunciation: '/snæps bæk/ (snaps bak)',
-          usage: 'Expresión muy visual cuando un diseño roto se corrige al instante.',
+          usage: 'Se usa cuando algo que estaba fuera de lugar vuelve a acomodarse de inmediato.',
         },
       ],
     },
     shadowing: [
       {
         en: 'Usually, my web pages look clean on mobile screens.',
-        es: 'Por lo general, mis páginas web se ven limpias en pantallas móviles.',
+        es: 'Por lo general, mis páginas web se ven ordenadas en el celular.',
         pronunciationTip: '"Usually" suena /ˈjuːʒuəli/ (yú-shu-a-li), con una "sh" sonora en el medio.',
       },
       {
         en: 'Today a stubborn CSS bug is breaking my grid.',
-        es: 'Hoy un error persistente de CSS está rompiendo mi cuadrícula.',
+        es: 'Hoy un error de CSS que no logro resolver está desacomodando mi cuadrícula.',
         pronunciationTip: 'Pronuncia "stubborn" empezando directo en /s/ y con la primera vocal corta como en "cup".',
       },
       {
         en: 'The third card is overlapping the footer.',
-        es: 'La tercera tarjeta se está superponiendo al pie de página.',
+        es: 'La tercera tarjeta está tapando parte del pie de página.',
         pronunciationTip: 'Coloca la punta de la lengua entre los dientes para la "th" de "third" (/θɜːrd/).',
       },
       {
         en: 'I always open browser DevTools first.',
-        es: 'Siempre abro las DevTools del navegador primero.',
+        es: 'Lo primero que hago siempre es abrir las DevTools del navegador.',
         pronunciationTip: 'En "browser" la "s" vibra como una "z" inglesa: /ˈbraʊzər/.',
       },
       {
         en: 'The layout snaps back into place.',
-        es: 'El diseño vuelve a encajar en su lugar.',
+        es: 'El diseño vuelve a quedar bien.',
         pronunciationTip: 'Conecta "snaps back" con ritmo ágil y alarga la "a" como "ei" en "place" (/pleɪs/).',
       },
     ],
@@ -330,7 +330,7 @@ export const week4Lessons: DayLesson[] = [
         questionEs: '¿Cómo aparecen normalmente las tres tarjetas de proyecto en la página?',
         hintEs: 'Busca la palabra "Normally" en la tercera oración.',
         sampleAnswer: 'Normally, three cards sit in one row with equal space between them.',
-        sampleAnswerEs: 'Normalmente, tres tarjetas se ubican en una fila con el mismo espacio entre ellas.',
+        sampleAnswerEs: 'Normalmente, las tres tarjetas quedan en una sola fila, con el mismo espacio entre ellas.',
       },
       {
         id: 'q2',
@@ -338,15 +338,15 @@ export const week4Lessons: DayLesson[] = [
         questionEs: '¿Qué le está pasando a la tercera tarjeta ahora mismo?',
         hintEs: 'Mira las dos acciones en Present Continuous en la cuarta oración.',
         sampleAnswer: 'It is jumping to the left and overlapping the footer.',
-        sampleAnswerEs: 'Está saltando hacia la izquierda y superponiéndose al pie de página.',
+        sampleAnswerEs: 'Se mueve a la izquierda y tapa parte del pie de página.',
       },
       {
         id: 'q3',
         question: 'What tool does the speaker always open first to debug the page?',
-        questionEs: '¿Qué herramienta abre siempre primero el hablante para depurar la página?',
+        questionEs: '¿Qué herramienta abre primero el hablante cada vez que depura la página?',
         hintEs: 'Revisa la quinta oración.',
         sampleAnswer: 'They always open browser DevTools first.',
-        sampleAnswerEs: 'Siempre abre las DevTools del navegador primero.',
+        sampleAnswerEs: 'Lo primero que hace siempre es abrir las DevTools del navegador.',
       },
       {
         id: 'q4',
@@ -354,7 +354,7 @@ export const week4Lessons: DayLesson[] = [
         questionEs: '¿Qué estaba causando el problema de diseño y cómo lo arregló el hablante?',
         hintEs: 'Lee las últimas dos oraciones del texto.',
         sampleAnswer: 'An image had a fixed width of 600 pixels, so the speaker replaced that with a max-width of 100 percent.',
-        sampleAnswerEs: 'Una imagen tenía un ancho fijo de 600 píxeles, así que el hablante lo sustituyó por un ancho máximo del 100 por ciento.',
+        sampleAnswerEs: 'Una imagen tenía un ancho fijo de 600 píxeles, así que el hablante lo cambió por un max-width del 100 por ciento.',
       },
     ],
     personalization: [
@@ -363,14 +363,14 @@ export const week4Lessons: DayLesson[] = [
         template: 'Usually, my ______ works well, but right now it is ______.',
         instructionEs: 'Contrasta el comportamiento normal (Present Simple) con un problema actual (Present Continuous).',
         example: 'Usually, my navigation bar works well, but right now it is hiding behind the banner.',
-        exampleEs: 'Por lo general, mi barra de navegación funciona bien, pero ahora mismo se está escondiendo detrás del banner.',
+        exampleEs: 'Por lo general, mi barra de navegación funciona bien, pero ahora mismo se esconde detrás del banner.',
       },
       {
         id: 'p2',
         template: 'Whenever a CSS bug appears, I always ______ first.',
         instructionEs: 'Describe tu primer paso habitual al depurar un error visual.',
         example: 'Whenever a CSS bug appears, I always add a red border to inspect the container first.',
-        exampleEs: 'Cada vez que aparece un error de CSS, siempre agrego un borde rojo para inspeccionar el contenedor primero.',
+        exampleEs: 'Cada vez que aparece un error de CSS, lo primero que hago es agregar un borde rojo para inspeccionar el contenedor.',
       },
       {
         id: 'p3',
@@ -382,7 +382,7 @@ export const week4Lessons: DayLesson[] = [
     ],
     speaking: {
       title: 'Explaining a Bug to a Teammate',
-      promptEs: "Explica a un compañero un error de interfaz o de código en 60 segundos: contrasta lo que sucede normalmente (presente simple) con lo que está sucediendo ahora mismo (presente continuo) y describe cómo lo investigas.",
+      promptEs: 'En 60 segundos, explícale a un compañero un error de interfaz o de código. Cuenta qué pasa normalmente (presente simple), qué está pasando ahora (presente continuo) y cómo buscas la causa.',
       promptEn: 'Explain a UI or code bug to a teammate in 60 seconds: contrast what normally happens (Present Simple) with what is happening right now (Present Continuous), and describe how you inspect it.',
       durationSeconds: 60,
       guidingPoints: [
@@ -393,9 +393,9 @@ export const week4Lessons: DayLesson[] = [
       ],
       guidingPointsEs: [
         'Qué sucede normalmente cuando la página funciona',
-        'Qué se está rompiendo o qué está pasando ahora mismo',
-        'Qué herramienta abres para inspeccionar el problema',
-        'Cómo pruebas o solucionas el problema',
+        'Qué falla o qué está pasando ahora mismo',
+        'Qué herramienta abres para investigar el problema',
+        'Cómo haces pruebas o resuelves el problema',
       ],
     },
     grammar: {
@@ -404,15 +404,15 @@ export const week4Lessons: DayLesson[] = [
       examples: [
         {
           en: 'Normally, three cards sit in one row.',
-          es: 'Normalmente, tres tarjetas se ubican en una fila.',
+          es: 'Normalmente, las tres tarjetas quedan en una sola fila.',
         },
         {
           en: 'Right now, the third card is overlapping the footer.',
-          es: 'Ahora mismo, la tercera tarjeta se está superponiendo al pie de página.',
+          es: 'Ahora mismo, la tercera tarjeta está tapando parte del pie de página.',
         },
         {
           en: 'I always check DevTools, and today I am testing a grid fix.',
-          es: 'Siempre reviso DevTools, y hoy estoy probando una corrección de la cuadrícula.',
+          es: 'Siempre reviso las DevTools y hoy estoy probando un ajuste en la cuadrícula.',
         },
       ],
       exercise: {
@@ -426,7 +426,7 @@ export const week4Lessons: DayLesson[] = [
           'responds / responds',
         ],
         answer: 'responds / is responding',
-        feedbackEs: '¡Excelente! "Normally" pide Present Simple ("responds"), y "right now" pide Present Continuous ("is responding").',
+        feedbackEs: '¡Excelente! "Normally" indica un hábito, así que usamos el presente simple ("responds"). "Right now" indica lo que pasa en este momento, así que usamos el presente continuo ("is responding").',
       },
     },
   },
@@ -442,16 +442,16 @@ export const week4Lessons: DayLesson[] = [
     reading: {
       sentences: [
         {
-          en: 'Many students ask me, “What do you listen to while you study code?”',
-          es: 'Muchos estudiantes me preguntan: "¿Qué escuchas mientras estudias código?".',
+          en: 'Many students ask me, “What do you listen to while you code?”',
+          es: 'Muchos estudiantes me preguntan: "¿Qué escuchas mientras programas?".',
         },
         {
           en: 'When I read documentation or solve math problems, I choose instrumental lo-fi beats.',
-          es: 'Cuando leo documentación o resuelvo problemas de matemáticas, elijo ritmos instrumentales lo-fi.',
+          es: 'Cuando leo documentación o resuelvo problemas de matemáticas, pongo música instrumental lo-fi.',
         },
         {
           en: 'Why do I avoid songs with lyrics during deep study?',
-          es: '¿Por qué evito las canciones con letra durante el estudio profundo?',
+          es: '¿Por qué evito las canciones con letra cuando necesito concentrarme para estudiar?',
         },
         {
           en: 'Because lyrics distract me when I try to read in English.',
@@ -459,11 +459,11 @@ export const week4Lessons: DayLesson[] = [
         },
         {
           en: 'However, podcasts are wonderful during walks, chores, or bus rides.',
-          es: 'Sin embargo, los podcasts son maravillosos durante caminatas, tareas del hogar o viajes en autobús.',
+          es: 'En cambio, me encanta escuchar podcasts cuando salgo a caminar, hago quehaceres o viajo en autobús.',
         },
         {
           en: 'Where do I find good shows for learners? I follow two simple tech podcasts online.',
-          es: '¿Dónde encuentro buenos programas para estudiantes? Sigo dos podcasts sencillos de tecnología en línea.',
+          es: '¿Dónde encuentro buenos programas para quienes están aprendiendo inglés? Sigo dos podcasts de tecnología fáciles de entender en internet.',
         },
         {
           en: 'When do I listen to them? Usually in the morning while I make breakfast.',
@@ -471,7 +471,7 @@ export const week4Lessons: DayLesson[] = [
         },
         {
           en: 'How does daily audio help me? It trains my ears to recognize natural English rhythm.',
-          es: '¿Cómo me ayuda el audio diario? Entrena mis oídos para reconocer el ritmo natural del inglés.',
+          es: '¿Cómo me ayuda escuchar audio a diario? Me acostumbra al ritmo natural del inglés.',
         },
       ],
       glossary: [
@@ -483,15 +483,15 @@ export const week4Lessons: DayLesson[] = [
         },
         {
           term: 'deep study',
-          translation: 'estudio profundo / alta concentración',
+          translation: 'estudio que exige concentración',
           pronunciation: '/diːp ˈstʌdi/ (diip stádi)',
           usage: 'Momentos en que necesitas concentración total sin interrupciones.',
         },
         {
           term: 'distract',
           translation: 'distraer',
-          pronunciation: '/dɪˈstrækt/',
-          usage: 'De "distract": desviar tu atención de lo que estás haciendo.',
+          pronunciation: '/dɪˈstrækt/ (distrákt)',
+          usage: 'Desviar tu atención de lo que estás haciendo.',
         },
         {
           term: 'chores',
@@ -501,16 +501,16 @@ export const week4Lessons: DayLesson[] = [
         },
         {
           term: 'trains my ears',
-          translation: 'entrena mis oídos',
+          translation: 'me ayuda a acostumbrar el oído',
           pronunciation: '/treɪnz maɪ ɪərz/ (tréinz mai íerz)',
-          usage: 'Frase muy natural para explicar el beneficio de escuchar inglés todos los días.',
+          usage: 'Se usa para decir que escuchar inglés te ayuda a reconocer sus sonidos y su ritmo.',
         },
       ],
     },
     shadowing: [
       {
-        en: 'What do you listen to while you study code?',
-        es: '¿Qué escuchas mientras estudias código?',
+        en: 'What do you listen to while you code?',
+        es: '¿Qué escuchas mientras programas?',
         pronunciationTip: 'En "listen" la "t" es completamente muda (/ˈlɪsən/), y recuerda mantener la preposición "to" al final.',
       },
       {
@@ -520,17 +520,17 @@ export const week4Lessons: DayLesson[] = [
       },
       {
         en: 'Podcasts are wonderful during walks or bus rides.',
-        es: 'Los podcasts son maravillosos durante caminatas o viajes en autobús.',
+        es: 'Me encanta escuchar podcasts cuando salgo a caminar o viajo en autobús.',
         pronunciationTip: 'En "walks" la "l" es muda (/wɔːks/), sonando parecido a "woks".',
       },
       {
         en: 'Where do I find good shows for learners?',
-        es: '¿Dónde encuentro buenos programas para estudiantes?',
+        es: '¿Dónde encuentro buenos programas para quienes están aprendiendo inglés?',
         pronunciationTip: 'Al ser pregunta con Wh-, deja que la entonación baje suavemente al final en "learners".',
       },
       {
         en: 'It trains my ears to recognize natural English rhythm.',
-        es: 'Entrena mis oídos para reconocer el ritmo natural del inglés.',
+        es: 'Me acostumbra al ritmo natural del inglés.',
         pronunciationTip: 'Pronuncia "rhythm" en dos sílabas (/ˈrɪðəm/) con "th" sonora en el centro.',
       },
     ],
@@ -541,15 +541,15 @@ export const week4Lessons: DayLesson[] = [
         questionEs: '¿Qué tipo de música elige el hablante mientras lee documentación?',
         hintEs: 'Mira el género musical en la segunda oración.',
         sampleAnswer: 'They choose instrumental lo-fi beats.',
-        sampleAnswerEs: 'Elige ritmos instrumentales lo-fi.',
+        sampleAnswerEs: 'Pone música instrumental lo-fi.',
       },
       {
         id: 'q2',
         question: 'Why does the speaker avoid songs with lyrics during deep study?',
-        questionEs: '¿Por qué evita el hablante las canciones con letra durante el estudio profundo?',
+        questionEs: '¿Por qué el hablante evita las canciones con letra cuando necesita concentrarse para estudiar?',
         hintEs: 'Revisa la explicación en la cuarta oración.',
         sampleAnswer: 'Because lyrics distract them when they try to read in English.',
-        sampleAnswerEs: 'Porque la letra le distrae cuando intenta leer en inglés.',
+        sampleAnswerEs: 'Porque la letra lo distrae cuando intenta leer en inglés.',
       },
       {
         id: 'q3',
@@ -557,7 +557,7 @@ export const week4Lessons: DayLesson[] = [
         questionEs: '¿Cuándo suele escuchar podcasts de tecnología el hablante?',
         hintEs: 'Consulta la séptima oración.',
         sampleAnswer: 'Usually in the morning while making breakfast, and during walks, chores, or bus rides.',
-        sampleAnswerEs: 'Por lo general en la mañana mientras prepara el desayuno, y durante caminatas, tareas del hogar o viajes en autobús.',
+        sampleAnswerEs: 'Casi siempre por la mañana, mientras prepara el desayuno, y también cuando sale a caminar, hace quehaceres o viaja en autobús.',
       },
       {
         id: 'q4',
@@ -565,14 +565,14 @@ export const week4Lessons: DayLesson[] = [
         questionEs: '¿Cómo ayuda al hablante escuchar audio en inglés todos los días?',
         hintEs: 'Fíjate en la última oración del texto.',
         sampleAnswer: 'It trains their ears to recognize natural English rhythm.',
-        sampleAnswerEs: 'Entrena sus oídos para reconocer el ritmo natural del inglés.',
+        sampleAnswerEs: 'Le ayuda a acostumbrarse al ritmo natural del inglés.',
       },
     ],
     personalization: [
       {
         id: 'p1',
         template: 'When I code, I usually listen to ______ because ______.',
-        instructionEs: 'Cuenta qué escuchas (o si prefieres silencio) mientras programas y por qué.',
+        instructionEs: 'Cuenta qué escuchas mientras programas o si prefieres trabajar en silencio. Explica por qué.',
         example: 'When I code, I usually listen to video game soundtracks because they have no lyrics.',
         exampleEs: 'Cuando programo, suelo escuchar bandas sonoras de videojuegos porque no tienen letra.',
       },
@@ -593,7 +593,7 @@ export const week4Lessons: DayLesson[] = [
     ],
     speaking: {
       title: 'My Study Audio Habits',
-      promptEs: "Habla durante 60 segundos sobre tus hábitos de escucha de música y pódcasts al estudiar o programar. Explica qué escuchas, dónde, cuándo, por qué y cómo afecta a tu concentración.",
+      promptEs: 'Tienes 60 segundos para hablar de lo que escuchas cuando estudias o programas, ya sea música o podcasts. Responde: ¿qué escuchas, dónde, cuándo y por qué? ¿Cómo influye en tu concentración?',
       promptEn: "Talk for 60 seconds about your music and podcast habits while studying or coding. Answer these questions: What do you listen to, where, when, and why? How does it affect your focus?",
       durationSeconds: 60,
       guidingPoints: [
@@ -606,7 +606,7 @@ export const week4Lessons: DayLesson[] = [
         'Qué escuchas mientras programas o lees',
         'Por qué eliges ese estilo (o el silencio)',
         'Dónde y cuándo escuchas audio en inglés',
-        'Cómo ayuda el audio a tu concentración o a tu oído en inglés',
+        'Cómo te ayuda lo que escuchas a concentrarte o a acostumbrarte al sonido del inglés',
       ],
     },
     grammar: {
@@ -619,11 +619,11 @@ export const week4Lessons: DayLesson[] = [
         },
         {
           en: 'Where does she find English tech podcasts?',
-          es: '¿Dónde encuentra ella podcasts tech en inglés?',
+          es: '¿Dónde encuentra ella podcasts de tecnología en inglés?',
         },
         {
           en: 'How does daily audio help your pronunciation?',
-          es: '¿Cómo ayuda el audio diario a tu pronunciación?',
+          es: '¿Cómo te ayuda a pronunciar mejor escuchar audio todos los días?',
         },
       ],
       exercise: {
@@ -644,12 +644,12 @@ export const week4Lessons: DayLesson[] = [
     level: 'A1+',
     category: 'everyday',
     title: 'A Busy Monday Schedule',
-    topicEs: 'Horarios y bloques de un lunes ocupado',
+    topicEs: 'El horario de un lunes con muchas actividades',
     reading: {
       sentences: [
         {
           en: 'Monday is always the busiest day of my university week.',
-          es: 'El lunes es siempre el día más ocupado de mi semana universitaria.',
+          es: 'El lunes siempre es el día en que más cosas tengo que hacer en la universidad.',
         },
         {
           en: 'My alarm rings at six thirty, and I leave home at seven fifteen.',
@@ -657,15 +657,15 @@ export const week4Lessons: DayLesson[] = [
         },
         {
           en: 'From eight o’clock to ten o’clock, I attend my Data Structures lecture.',
-          es: 'De las ocho en punto a las diez en punto, asisto a mi clase de estructuras de datos.',
+          es: 'De ocho a diez voy a mi clase de Estructuras de Datos.',
         },
         {
           en: 'Then I have a short break before my math workshop at half past ten.',
-          es: 'Luego tengo un descanso corto antes de mi taller de matemáticas a las diez y media.',
+          es: 'Luego tengo una pausa antes de mi taller de matemáticas, que empieza a las diez y media.',
         },
         {
           en: 'At noon, I eat a quick lunch with friends in the campus cafeteria.',
-          es: 'Al mediodía, como un almuerzo rápido con amigos en la cafetería del campus.',
+          es: 'Al mediodía, almuerzo rápido con amigos en la cafetería del campus.',
         },
         {
           en: 'From two to four thirty in the afternoon, I work on lab exercises.',
@@ -673,19 +673,19 @@ export const week4Lessons: DayLesson[] = [
         },
         {
           en: 'In the evening, I practice English from seven to seven forty-five.',
-          es: 'Por la noche, practico inglés de siete a siete cuarenta y cinco.',
+          es: 'Por la noche, practico inglés de siete a siete y cuarenta y cinco.',
         },
         {
           en: 'By ten thirty, I put my phone away so I can go to bed on time.',
-          es: 'Para las diez y media, guardo mi teléfono para poder acostarme a tiempo.',
+          es: 'A más tardar a las diez y media, guardo el celular para acostarme a tiempo.',
         },
       ],
       glossary: [
         {
           term: 'busiest',
-          translation: 'el más ocupado',
+          translation: 'con más actividades / con más trabajo',
           pronunciation: '/ˈbɪziɪst/ (bízi-ist)',
-          usage: 'Superlativo de "busy"; muy útil para hablar de tu calendario semanal.',
+          usage: 'Es el superlativo de "busy". Se usa, por ejemplo, para el día en que más cosas tienes que hacer.',
         },
         {
           term: 'attend',
@@ -703,11 +703,11 @@ export const week4Lessons: DayLesson[] = [
           term: 'noon',
           translation: 'mediodía (12:00 PM)',
           pronunciation: '/nuːn/ (nuun)',
-          usage: 'Siempre se usa con la preposición "at": "at noon".',
+          usage: 'Para indicar que algo ocurre al mediodía, usa "at noon".',
         },
         {
           term: 'put my phone away',
-          translation: 'guardar / apartar mi teléfono',
+          translation: 'guardar el celular / dejarlo a un lado',
           pronunciation: '/pʊt maɪ foʊn əˈweɪ/ (put mai fóun auéi)',
           usage: 'Dejar el celular lejos de la vista para dormir o concentrarse mejor.',
         },
@@ -742,7 +742,7 @@ export const week4Lessons: DayLesson[] = [
       },
       {
         en: 'I put my phone away so I can go to bed on time.',
-        es: 'Guardo mi teléfono para poder acostarme a tiempo.',
+        es: 'Guardo el celular para acostarme a tiempo.',
         pronunciationTip: 'Une "phone away" (/foʊn əˈweɪ/) y "bed on" (/bed ɒn/) sin cortar el aire.',
       },
     ],
@@ -758,10 +758,10 @@ export const week4Lessons: DayLesson[] = [
       {
         id: 'q2',
         question: 'Which class does the speaker attend from eight to ten o’clock?',
-        questionEs: '¿A qué clase asiste el hablante de ocho a diez en punto?',
+        questionEs: '¿A qué clase va el hablante de ocho a diez?',
         hintEs: 'Mira el nombre de la materia en la tercera oración.',
         sampleAnswer: 'They attend their Data Structures lecture.',
-        sampleAnswerEs: 'Asiste a su clase magistral de Estructuras de Datos.',
+        sampleAnswerEs: 'Va a su clase de Estructuras de Datos.',
       },
       {
         id: 'q3',
@@ -774,10 +774,10 @@ export const week4Lessons: DayLesson[] = [
       {
         id: 'q4',
         question: 'How long is the speaker’s evening English practice block?',
-        questionEs: '¿Cuánto dura el bloque nocturno de práctica de inglés del hablante?',
-        hintEs: 'Calcula la duración del rango en la séptima oración.',
+        questionEs: '¿Cuánto tiempo practica inglés el hablante por la noche?',
+        hintEs: 'Mira a qué hora empieza y a qué hora termina en la séptima oración.',
         sampleAnswer: 'It is forty-five minutes long, from seven to seven forty-five.',
-        sampleAnswerEs: 'Dura cuarenta y cinco minutos, de siete a siete cuarenta y cinco.',
+        sampleAnswerEs: 'Dura cuarenta y cinco minutos, de siete a siete y cuarenta y cinco.',
       },
     ],
     personalization: [
@@ -786,19 +786,19 @@ export const week4Lessons: DayLesson[] = [
         template: 'My busiest day of the week is ______ because I have ______.',
         instructionEs: 'Identifica tu día más intenso y explica la razón.',
         example: 'My busiest day of the week is Wednesday because I have three classes and a coding lab.',
-        exampleEs: 'Mi día más ocupado de la semana es el miércoles porque tengo tres clases y un laboratorio de programación.',
+        exampleEs: 'El miércoles es el día más ocupado de mi semana porque tengo tres clases y una práctica de programación.',
       },
       {
         id: 'p2',
         template: 'From ______ to ______, I usually ______.',
         instructionEs: 'Describe uno de tus bloques fijos de estudio o clase usando "from... to...".',
         example: 'From nine o’clock to eleven thirty, I usually attend my Software Engineering class.',
-        exampleEs: 'De nueve en punto a once y media, suelo asistir a mi clase de Ingeniería de Software.',
+        exampleEs: 'De nueve a once y media, suelo ir a mi clase de Ingeniería de Software.',
       },
       {
         id: 'p3',
         template: 'At ______, I practice English for ______ minutes.',
-        instructionEs: 'Indica tu bloque diario ideal para DevEnglish 90.',
+        instructionEs: 'Di a qué hora te conviene practicar con DevEnglish 90 y durante cuántos minutos.',
         example: 'At eight o’clock in the evening, I practice English for forty-five minutes.',
         exampleEs: 'A las ocho de la noche, practico inglés durante cuarenta y cinco minutos.',
       },
@@ -818,7 +818,7 @@ export const week4Lessons: DayLesson[] = [
         'A qué hora te despiertas o empiezas tu día',
         'Bloque de clases o trabajo de la mañana (de... a...)',
         'Almuerzo y actividad de la tarde',
-        'Bloque nocturno de inglés o estudio y hora de dormir',
+        'Tiempo que dedicas a practicar inglés o a estudiar por la noche y hora de acostarte',
       ],
     },
     grammar: {
@@ -831,11 +831,11 @@ export const week4Lessons: DayLesson[] = [
         },
         {
           en: 'From eight o’clock to ten o’clock, I attend my lecture.',
-          es: 'De las ocho a las diez en punto, asisto a mi clase.',
+          es: 'De ocho a diez, voy a mi clase.',
         },
         {
           en: 'I practice English from seven to seven forty-five.',
-          es: 'Practico inglés de siete a siete cuarenta y cinco.',
+          es: 'Practico inglés de siete a siete y cuarenta y cinco.',
         },
       ],
       exercise: {
@@ -856,12 +856,12 @@ export const week4Lessons: DayLesson[] = [
     level: 'A1+',
     category: 'software',
     title: 'Joining an Online Tech Meetup',
-    topicEs: 'Participar en una comunidad tech en inglés',
+    topicEs: 'Participar en un encuentro de tecnología en inglés',
     reading: {
       sentences: [
         {
           en: 'Tonight I am joining my first online tech meetup in English.',
-          es: 'Esta noche me uno a mi primer encuentro tecnológico en línea en inglés.',
+          es: 'Esta noche voy a participar en mi primer encuentro virtual de tecnología en inglés.',
         },
         {
           en: 'The event brings together junior developers from five different countries.',
@@ -869,7 +869,7 @@ export const week4Lessons: DayLesson[] = [
         },
         {
           en: 'Before the talk starts, attendees introduce themselves in the chat box.',
-          es: 'Antes de que empiece la charla, los asistentes se presentan en el cuadro de chat.',
+          es: 'Antes de que empiece la charla, los asistentes se presentan en el chat.',
         },
         {
           en: 'I write, “Hi everyone! I am studying software engineering, and I would like to learn more about web accessibility.”',
@@ -877,27 +877,27 @@ export const week4Lessons: DayLesson[] = [
         },
         {
           en: 'The speaker gives a clear demo about keyboard navigation and clean HTML tags.',
-          es: 'El ponente da una demostración clara sobre navegación por teclado y etiquetas HTML limpias.',
+          es: 'La ponente explica con una demostración cómo navegar con el teclado y usar etiquetas HTML bien estructuradas.',
         },
         {
           en: 'During the Q&A session, I feel a bit nervous, yet I turn on my microphone.',
-          es: 'Durante la sesión de preguntas y respuestas, me siento un poco nervioso, pero enciendo mi micrófono.',
+          es: 'Durante la sesión de preguntas y respuestas, me pongo un poco nervioso, pero activo el micrófono.',
         },
         {
-          en: 'I politely ask, “Would you like to recommend a beginner guide for testing screen readers?”',
-          es: 'Pregunto amablemente: "¿Le gustaría recomendar una guía para principiantes para probar lectores de pantalla?".',
+          en: 'I politely ask, “I would like to ask if you recommend a beginner guide for testing screen readers.”',
+          es: 'Pregunto con respeto: "Me gustaría saber si recomienda alguna guía para principiantes sobre cómo probar lectores de pantalla".',
         },
         {
           en: 'She smiles and shares a helpful link, and I feel proud of speaking live in English.',
-          es: 'Ella sonríe y comparte un enlace útil, y yo me siento orgulloso de hablar en vivo en inglés.',
+          es: 'Ella sonríe, comparte un enlace útil y yo me siento orgulloso de haber hablado en inglés en vivo.',
         },
       ],
       glossary: [
         {
           term: 'meetup',
-          translation: 'encuentro / reunión de comunidad',
+          translation: 'encuentro / reunión de un grupo',
           pronunciation: '/ˈmiːtʌp/ (míit-ap)',
-          usage: 'Evento informal de comunidad donde desarrolladores comparten charlas y hacen networking.',
+          usage: 'Reunión informal en la que los desarrolladores comparten ideas y conocen a otras personas del sector.',
         },
         {
           term: 'attendees',
@@ -909,7 +909,7 @@ export const week4Lessons: DayLesson[] = [
           term: 'accessibility',
           translation: 'accesibilidad',
           pronunciation: '/əkˌsesəˈbɪləti/ (aksésa-bílati)',
-          usage: 'Práctica de construir webs y apps usables por todas las personas, incluidas aquellas con discapacidades.',
+          usage: 'Diseñar sitios web y aplicaciones que todas las personas puedan usar, incluidas las personas con discapacidad.',
         },
         {
           term: 'politely',
@@ -921,20 +921,20 @@ export const week4Lessons: DayLesson[] = [
           term: 'screen readers',
           translation: 'lectores de pantalla',
           pronunciation: '/skriːn ˈriːdərz/ (skriin ríiderz)',
-          usage: 'Software que lee en voz alta el contenido web para usuarios con discapacidad visual.',
+          usage: 'Programas que leen en voz alta lo que aparece en pantalla. Los usan, por ejemplo, personas con discapacidad visual.',
         },
         {
           term: 'proud of',
           translation: 'orgulloso de',
           pronunciation: '/praʊd əv/ (práud ov)',
-          usage: 'Siempre va con "of" + sustantivo o verbo en "-ing" ("proud of speaking").',
+          usage: 'La expresión "proud of" va seguida de un sustantivo o de un verbo en "-ing" ("proud of speaking").',
         },
       ],
     },
     shadowing: [
       {
         en: 'Tonight I am joining my first online tech meetup.',
-        es: 'Esta noche me uno a mi primer encuentro tecnológico en línea.',
+        es: 'Esta noche voy a participar en mi primer encuentro virtual de tecnología.',
         pronunciationTip: 'En "joining" el diptongo es "oi" (/ˈdʒɔɪnɪŋ/) y la "j" suena fuerte como en "Java".',
       },
       {
@@ -944,17 +944,17 @@ export const week4Lessons: DayLesson[] = [
       },
       {
         en: 'Attendees introduce themselves in the chat box.',
-        es: 'Los asistentes se presentan en el cuadro de chat.',
+        es: 'Los asistentes se presentan en el chat.',
         pronunciationTip: 'En "introduce" el acento cae al final (/ˌɪntrəˈduːs/).',
       },
       {
-        en: 'Would you like to recommend a beginner guide?',
-        es: '¿Le gustaría recomendar una guía para principiantes?',
+        en: 'Would you like to join our next tech meetup?',
+        es: '¿Te gustaría participar en nuestro próximo encuentro de tecnología?',
         pronunciationTip: 'Al hablar rápido, "Would you" se fusiona suavemente en /ˈwʊdʒuː/ ("wud-yu").',
       },
       {
         en: 'I feel proud of speaking live in English.',
-        es: 'Me siento orgulloso de hablar en vivo en inglés.',
+        es: 'Me siento orgulloso de haber hablado en inglés en vivo.',
         pronunciationTip: 'En "live" como adverbio ("en vivo") la "i" se pronuncia "ai" (/laɪv/), distinto del verbo "live" (/lɪv/).',
       },
     ],
@@ -962,10 +962,10 @@ export const week4Lessons: DayLesson[] = [
       {
         id: 'q1',
         question: 'Who attends this online tech meetup?',
-        questionEs: '¿Quiénes asisten a este encuentro tecnológico en línea?',
+        questionEs: '¿Quiénes participan en este encuentro virtual de tecnología?',
         hintEs: 'Mira la segunda oración del texto.',
         sampleAnswer: 'Junior developers from five different countries attend the event.',
-        sampleAnswerEs: 'Desarrolladores junior de cinco países diferentes asisten al evento.',
+        sampleAnswerEs: 'Participan desarrolladores junior de cinco países distintos.',
       },
       {
         id: 'q2',
@@ -978,10 +978,10 @@ export const week4Lessons: DayLesson[] = [
       {
         id: 'q3',
         question: 'What does the speaker demonstrate during the talk?',
-        questionEs: '¿Qué demuestra el ponente durante la charla?',
+        questionEs: '¿Qué muestra la ponente durante la charla?',
         hintEs: 'Fíjate en la quinta oración.',
         sampleAnswer: 'The speaker gives a demo about keyboard navigation and clean HTML tags.',
-        sampleAnswerEs: 'El ponente da una demostración sobre navegación por teclado y etiquetas HTML limpias.',
+        sampleAnswerEs: 'La ponente muestra cómo navegar con el teclado y usar etiquetas HTML bien estructuradas.',
       },
       {
         id: 'q4',
@@ -989,28 +989,28 @@ export const week4Lessons: DayLesson[] = [
         questionEs: '¿Cómo se siente el estudiante al final del encuentro?',
         hintEs: 'Lee la última oración del texto.',
         sampleAnswer: 'They feel proud of speaking live in English.',
-        sampleAnswerEs: 'Se siente orgulloso de hablar en vivo en inglés.',
+        sampleAnswerEs: 'Se siente orgulloso de haber hablado en inglés en vivo.',
       },
     ],
     personalization: [
       {
         id: 'p1',
         template: 'Hi everyone! I am studying software engineering, and I would like to learn more about ______.',
-        instructionEs: 'Escribe tu presentación real para el chat de un meetup internacional.',
+        instructionEs: 'Preséntate como lo harías en el chat de un encuentro internacional de tecnología.',
         example: 'Hi everyone! I am studying software engineering, and I would like to learn more about backend APIs.',
         exampleEs: '¡Hola a todos! Estudio ingeniería de software y me gustaría aprender más sobre APIs de backend.',
       },
       {
         id: 'p2',
         template: 'In the future, I would like to build ______ with a remote team.',
-        instructionEs: 'Expresa una meta profesional educada usando "would like to".',
+        instructionEs: 'Usa "would like to" para contar qué te gustaría hacer en tu vida profesional.',
         example: 'In the future, I would like to build educational apps with a remote team.',
         exampleEs: 'En el futuro, me gustaría construir aplicaciones educativas con un equipo remoto.',
       },
       {
         id: 'p3',
         template: 'Would you like to ______ after class?',
-        instructionEs: 'Formula una invitación educada para un compañero de clase.',
+        instructionEs: 'Invita a un compañero de clase usando "would like to".',
         example: 'Would you like to practice our English presentation after class?',
         exampleEs: '¿Te gustaría practicar nuestra presentación en inglés después de clase?',
       },
@@ -1027,15 +1027,15 @@ export const week4Lessons: DayLesson[] = [
         'One polite question for the speaker or group',
       ],
       guidingPointsEs: [
-        'Saludo amigable y tu perfil o estudios',
+        'Un saludo amistoso y algo sobre ti o tus estudios',
         'Un tema de tecnología que te gustaría aprender',
-        'Un proyecto que te gustaría construir',
+        'Un proyecto que te gustaría crear',
         'Una pregunta educada para el ponente o el grupo',
       ],
     },
     grammar: {
-      title: 'Would like to para deseos educados',
-      explanationEs: 'Usamos "would like to" + verbo base (contracción: "I’d like to") como una forma mucho más educada y profesional de decir "want to" ("me gustaría"). No cambia en tercera persona ("She would like to join"). Para invitar o preguntar con cortesía invertimos "would": "Would you like to join our study group?".',
+      title: 'Would like to para decir qué te gustaría hacer',
+      explanationEs: 'Usa "would like to" + verbo en forma base para decir lo que te gustaría hacer de forma más cortés que con "want to". Puedes decir "I’d like to" en lugar de "I would like to". La estructura no cambia con "he", "she" o "it" ("She would like to join"). Si haces una pregunta o una invitación, pon "would" al inicio: "Would you like to join our study group?".',
       examples: [
         {
           en: 'I would like to learn more about web accessibility.',
@@ -1053,7 +1053,7 @@ export const week4Lessons: DayLesson[] = [
       exercise: {
         type: 'fill',
         prompt: 'Completa la frase educada: "Hello! I ______ (would like) join the TypeScript workshop."',
-        promptEs: 'Completa la frase educada: "¡Hola! ___ unirme al taller de TypeScript."',
+        promptEs: 'Completa la frase para pedirlo con cortesía: "¡Hola! ___ unirme al taller de TypeScript."',
         answer: 'would like to',
         acceptedAnswers: ['would like to', "'d like to"],
         feedbackEs: "Para expresar lo que te gustaría hacer, usa “would like to” seguido del verbo en su forma base: “would like to join”.",
@@ -1073,23 +1073,23 @@ export const week4Lessons: DayLesson[] = [
       sentences: [
         {
           en: 'Last semester, I often stayed up late debugging code until two in the morning.',
-          es: 'El semestre pasado, a menudo me quedaba despierto hasta tarde depurando código hasta las dos de la mañana.',
+          es: 'El semestre pasado, muchas veces me quedaba despierto hasta las dos de la mañana depurando código.',
         },
         {
           en: 'How many hours did I sleep each night back then? Barely five hours a night.',
-          es: '¿Cuántas horas dormía por noche en ese entonces? Apenas cinco horas por noche.',
+          es: '¿Cuántas horas dormía por noche en esa época? Apenas cinco.',
         },
         {
           en: 'Naturally, I felt tired in class and drank too much coffee to stay awake.',
-          es: 'Naturalmente, me sentía cansado en clase y bebía demasiado café para mantenerme despierto.',
+          es: 'Claro, en clase me sentía cansado y tomaba demasiado café para no dormirme.',
         },
         {
           en: 'Now I pay close attention to how much water I drink and how many breaks I take.',
-          es: 'Ahora presto mucha atención a cuánta agua bebo y cuántos descansos tomo.',
+          es: 'Ahora me fijo mucho en cuánta agua tomo y cuántas pausas hago.',
         },
         {
           en: 'I keep a large bottle on my desk and drink two liters of water every day.',
-          es: 'Mantengo una botella grande en mi escritorio y bebo dos litros de agua al día.',
+          es: 'Tengo una botella grande en el escritorio y tomo dos litros de agua al día.',
         },
         {
           en: 'How much coffee do I drink now? Just one small cup in the morning.',
@@ -1101,7 +1101,7 @@ export const week4Lessons: DayLesson[] = [
         },
         {
           en: 'Getting seven or eight hours of rest makes my memory sharper for coding and English.',
-          es: 'Dormir siete u ocho horas de descanso hace que mi memoria sea más aguda para programar e inglés.',
+          es: 'Dormir siete u ocho horas me ayuda a tener mejor memoria para programar y estudiar inglés.',
         },
       ],
       glossary: [
@@ -1131,7 +1131,7 @@ export const week4Lessons: DayLesson[] = [
         },
         {
           term: 'sharper',
-          translation: 'más aguda / más ágil (la mente)',
+          translation: 'más ágil / más despejada (la mente)',
           pronunciation: '/ˈʃɑːrpər/ (shárper)',
           usage: 'Comparativo de "sharp"; describe una mente clara, rápida y atenta.',
         },
@@ -1140,17 +1140,17 @@ export const week4Lessons: DayLesson[] = [
     shadowing: [
       {
         en: 'How many hours of sleep do you get each night?',
-        es: '¿Cuántas horas de sueño duermes cada noche?',
+        es: '¿Cuántas horas duermes cada noche?',
         pronunciationTip: 'La "h" de "hours" es muda (/aʊərz/), así que suena igual que "ours".',
       },
       {
         en: 'I drank too much coffee to stay awake.',
-        es: 'Bebía demasiado café para mantenerme despierto.',
+        es: 'Tomaba demasiado café para no dormirme.',
         pronunciationTip: 'En "awake" el acento va en la segunda sílaba: a-WAKE (/əˈweɪk/).',
       },
       {
         en: 'I pay attention to how much water I drink.',
-        es: 'Presto atención a cuánta agua bebo.',
+        es: 'Me fijo en cuánta agua tomo.',
         pronunciationTip: 'En inglés americano, la "t" de "water" suena suave como una "r" rápida española ([ˈwɑɾɚ] en muchas variedades de Estados Unidos).',
       },
       {
@@ -1160,7 +1160,7 @@ export const week4Lessons: DayLesson[] = [
       },
       {
         en: 'Getting eight hours of rest makes my memory sharper.',
-        es: 'Dormir ocho horas de descanso hace que mi memoria sea más aguda.',
+        es: 'Dormir ocho horas me ayuda a recordar mejor.',
         pronunciationTip: 'En "eight" la "gh" es muda (/eɪt/) y enlaza directamente con "hours": /eɪt ˈaʊərz/.',
       },
     ],
@@ -1171,12 +1171,12 @@ export const week4Lessons: DayLesson[] = [
         questionEs: '¿Por qué se quedaba despierto el hablante hasta las dos de la mañana el semestre pasado?',
         hintEs: 'Revisa la primera oración del texto.',
         sampleAnswer: 'Because they stayed up late debugging code.',
-        sampleAnswerEs: 'Porque se quedaba despierto hasta tarde depurando código.',
+        sampleAnswerEs: 'Porque se quedaba hasta tarde depurando código.',
       },
       {
         id: 'q2',
         question: 'How many hours did the speaker sleep each night back then?',
-        questionEs: '¿Cuántas horas dormía el hablante por noche en ese entonces?',
+        questionEs: '¿Cuántas horas dormía por noche en esa época?',
         hintEs: 'Fíjate en la respuesta dentro de la segunda oración.',
         sampleAnswer: 'They got barely five hours of sleep a night.',
         sampleAnswerEs: 'Dormía apenas cinco horas por noche.',
@@ -1218,12 +1218,12 @@ export const week4Lessons: DayLesson[] = [
         template: 'To protect my energy, I try not to drink too much ______ at night.',
         instructionEs: 'Usa "too much" con un sustantivo incontable (coffee, soda, sugar, caffeine).',
         example: 'To protect my energy, I try not to drink too much coffee at night.',
-        exampleEs: 'Para proteger mi energía, trato de no beber demasiado café por la noche.',
+        exampleEs: 'Para no quedarme sin energía, trato de no tomar demasiado café por la noche.',
       },
     ],
     speaking: {
       title: 'My Sleep and Energy Habits',
-      promptEs: "Habla durante 60 segundos sobre cómo gestionas el sueño, el consumo de agua y cafeína y los descansos para mantenerte alerta al estudiar, usando tanto \"how many\" como \"how much\".",
+      promptEs: 'En 60 segundos, cuenta qué haces para rendir mejor al estudiar: cuánto duermes, cuánta agua y cafeína tomas y cuántas pausas haces. Usa "how many" y "how much".',
       promptEn: 'Talk for 60 seconds about how you manage your sleep, water, caffeine, and breaks to stay sharp for studying, using both "how many" and "how much".',
       durationSeconds: 60,
       guidingPoints: [
@@ -1235,8 +1235,8 @@ export const week4Lessons: DayLesson[] = [
       guidingPointsEs: [
         'Cuántas horas sueles dormir',
         'Cuánta agua o café bebes a diario',
-        'Cuántos descansos cortos tomas mientras programas',
-        'Un hábito que mantiene tu mente más aguda',
+        'Cuántas pausas haces mientras programas',
+        'Un hábito que te ayuda a pensar con más claridad',
       ],
     },
     grammar: {
@@ -1253,7 +1253,7 @@ export const week4Lessons: DayLesson[] = [
         },
         {
           en: 'How many breaks do you take during a study session?',
-          es: '¿Cuántos descansos tomas durante una sesión de estudio?',
+          es: '¿Cuántas pausas haces cuando estudias?',
         },
       ],
       exercise: {
@@ -1283,15 +1283,15 @@ export const week4Lessons: DayLesson[] = [
         },
         {
           en: 'Every day, I open a simple Markdown folder on my laptop after class.',
-          es: 'Todos los días, abro una carpeta sencilla de Markdown en mi portátil después de clase.',
+          es: 'Todos los días después de clase, abro en mi laptop una carpeta con archivos Markdown.',
         },
         {
           en: 'I write clear headings, bullet points, and one small code snippet for each topic.',
-          es: 'Escribo títulos claros, viñetas y un pequeño fragmento de código para cada tema.',
+          es: 'Para cada tema, escribo títulos claros, hago una lista con viñetas e incluyo un fragmento breve de código.',
         },
         {
           en: 'Twice a week, I review my old notes and fix any confusing sentences.',
-          es: 'Dos veces por semana, reviso mis notas antiguas y corrijo cualquier oración confusa.',
+          es: 'Dos veces por semana, reviso mis apuntes anteriores y aclaro las frases que no se entienden bien.',
         },
         {
           en: 'I also save useful error messages so I remember how to fix those problems later.',
@@ -1303,11 +1303,11 @@ export const week4Lessons: DayLesson[] = [
         },
         {
           en: 'Good notes save me hours before exams and make my README files much clearer.',
-          es: 'Las buenas notas me ahorran horas antes de los exámenes y hacen que mis archivos README sean mucho más claros.',
+          es: 'Unos buenos apuntes me ahorran horas antes de los exámenes y hacen que mis archivos README sean mucho más claros.',
         },
         {
           en: 'After one full month of daily practice, thinking in English feels much more natural.',
-          es: 'Después de un mes completo de práctica diaria, pensar en inglés se siente mucho más natural.',
+          es: 'Después de un mes entero de práctica diaria, pensar en inglés me resulta mucho más natural.',
         },
       ],
       glossary: [
@@ -1321,7 +1321,7 @@ export const week4Lessons: DayLesson[] = [
           term: 'bullet points',
           translation: 'viñetas / puntos de lista',
           pronunciation: '/ˈbʊlɪt pɔɪnts/ (búlit póints)',
-          usage: 'Lista corta con puntos que facilita escanear información técnica rápido.',
+          usage: 'Puntos de una lista que te permiten encontrar información rápidamente.',
         },
         {
           term: 'code snippet',
@@ -1345,14 +1345,14 @@ export const week4Lessons: DayLesson[] = [
           term: 'full month',
           translation: 'mes completo',
           pronunciation: '/fʊl mʌnθ/ (ful manth)',
-          usage: 'Periodo entero de un mes; ¡gran hito al completar la Semana 4!',
+          usage: 'Un mes entero, como el que completas al terminar la semana 4.',
         },
       ],
     },
     shadowing: [
       {
         en: 'Every day, I open a simple Markdown folder.',
-        es: 'Todos los días, abro una carpeta sencilla de Markdown.',
+        es: 'Todos los días abro una carpeta con archivos Markdown.',
         pronunciationTip: 'Pronuncia "every" en dos sílabas naturales (/ˈevri/), no tres.',
       },
       {
@@ -1362,7 +1362,7 @@ export const week4Lessons: DayLesson[] = [
       },
       {
         en: 'Twice a week, I review my old notes.',
-        es: 'Dos veces por semana, reviso mis notas antiguas.',
+        es: 'Dos veces por semana, reviso mis apuntes anteriores.',
         pronunciationTip: 'Enlaza "twice a week" suavemente (/twaɪs ə wiːk/) y acentúa "review" al final (/rɪˈvjuː/).',
       },
       {
@@ -1372,7 +1372,7 @@ export const week4Lessons: DayLesson[] = [
       },
       {
         en: 'Thinking in English feels much more natural.',
-        es: 'Pensar en inglés se siente mucho más natural.',
+        es: 'Pensar en inglés me resulta mucho más natural.',
         pronunciationTip: 'Mantén la "th" suave en "thinking" (/ˈθɪŋkɪŋ/) y pronuncia "natural" como /ˈnætʃrəl/.',
       },
     ],
@@ -1380,18 +1380,18 @@ export const week4Lessons: DayLesson[] = [
       {
         id: 'q1',
         question: 'What does the speaker include inside each Markdown note?',
-        questionEs: '¿Qué incluye el hablante dentro de cada nota de Markdown?',
+        questionEs: '¿Qué incluye el hablante en cada nota de Markdown?',
         hintEs: 'Busca los tres elementos mencionados en la tercera oración.',
         sampleAnswer: 'They include clear headings, bullet points, and one small code snippet.',
-        sampleAnswerEs: 'Incluye títulos claros, viñetas y un pequeño fragmento de código.',
+        sampleAnswerEs: 'Incluye títulos claros, viñetas y un fragmento breve de código.',
       },
       {
         id: 'q2',
         question: 'How often does the speaker review old notes and fix confusing sentences?',
-        questionEs: '¿Con qué frecuencia revisa el hablante sus notas antiguas y corrige oraciones confusas?',
+        questionEs: '¿Con qué frecuencia revisa el hablante sus apuntes anteriores y corrige las frases que no se entienden?',
         hintEs: 'Fíjate en la expresión de frecuencia al inicio de la cuarta oración.',
         sampleAnswer: 'They review their old notes twice a week.',
-        sampleAnswerEs: 'Revisa sus notas antiguas dos veces por semana.',
+        sampleAnswerEs: 'Revisa sus apuntes anteriores dos veces por semana.',
       },
       {
         id: 'q3',
@@ -1416,21 +1416,21 @@ export const week4Lessons: DayLesson[] = [
         template: 'Every day, I practice ______ for ______ minutes.',
         instructionEs: 'Usa "every day" para describir tu hábito diario más constante.',
         example: 'Every day, I practice speaking English aloud for fifteen minutes.',
-        exampleEs: 'Todos los días, practico hablar inglés en voz alta durante quince minutos.',
+        exampleEs: 'Todos los días, practico mi inglés en voz alta durante quince minutos.',
       },
       {
         id: 'p2',
         template: 'Twice a week, I review ______ in my notes.',
         instructionEs: 'Usa "twice a week" para un repaso técnico o de vocabulario.',
         example: 'Twice a week, I review JavaScript array methods and flashcards in my notes.',
-        exampleEs: 'Dos veces por semana, repaso métodos de arreglos de JavaScript y tarjetas de memoria en mis notas.',
+        exampleEs: 'Dos veces por semana, reviso en mis apuntes los métodos de los arreglos en JavaScript y las tarjetas que uso para repasar.',
       },
       {
         id: 'p3',
         template: 'Once a week, I like to ______ to track my progress.',
         instructionEs: 'Usa "once a week" para describir cómo evalúas tu avance semanal.',
         example: 'Once a week, I like to push a small demo project to GitHub to track my progress.',
-        exampleEs: 'Una vez a la semana, me gusta subir un pequeño proyecto de demostración a GitHub para seguir mi progreso.',
+        exampleEs: 'Una vez a la semana, me gusta subir a GitHub una demo pequeña para ver cuánto he avanzado.',
       },
     ],
     speaking: {
@@ -1448,12 +1448,12 @@ export const week4Lessons: DayLesson[] = [
         'Dónde escribes tus notas de estudio o programación',
         'Algo que haces todos los días',
         'Algo que haces dos veces por semana',
-        'Algo que haces una vez a la semana y cómo te sientes tras el Mes 1',
+        'Algo que haces una vez a la semana y cómo te sientes al terminar el mes 1',
       ],
     },
     grammar: {
       title: 'Expresiones de frecuencia (every day, twice a week)',
-      explanationEs: 'A diferencia de los adverbios como "always" o "often" (que van antes del verbo), las expresiones de frecuencia de varias palabras como "every day", "once a week" (una vez a la semana), "twice a week" (dos veces a la semana) o "three times a month" se colocan normalmente al FINAL o al PRINCIPIO de la oración. Para preguntar por la frecuencia usamos "How often...?".',
+      explanationEs: 'Las expresiones de frecuencia como "every day" (todos los días), "once a week" (una vez a la semana), "twice a week" (dos veces a la semana) y "three times a month" (tres veces al mes) suelen ir al final o al principio de la oración. En cambio, con adverbios como "always" y "often", lo más común es que vayan antes del verbo principal. Para preguntar con qué frecuencia ocurre algo, usa "How often...?".',
       examples: [
         {
           en: 'I open my Markdown folder every day.',
@@ -1461,7 +1461,7 @@ export const week4Lessons: DayLesson[] = [
         },
         {
           en: 'Twice a week, I review my old notes.',
-          es: 'Dos veces por semana, reviso mis notas antiguas.',
+          es: 'Dos veces por semana, reviso mis apuntes anteriores.',
         },
         {
           en: 'How often do you share summaries? — Once a week.',
@@ -1471,7 +1471,7 @@ export const week4Lessons: DayLesson[] = [
       exercise: {
         type: 'choice',
         prompt: 'Elige la oración con el orden natural correcto en inglés:',
-        promptEs: 'Elige la oración con el orden natural correcto en inglés ("Reviso mis notas dos veces por semana").',
+        promptEs: 'Elige la oración con el orden de palabras más natural en inglés ("Reviso mis notas dos veces por semana"):',
         options: [
           'I twice a week review my notes.',
           'I review twice a week my notes.',

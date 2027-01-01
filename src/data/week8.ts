@@ -18,15 +18,15 @@ export const week8Lessons: DayLesson[] = [
         },
         {
           en: 'Last term was stressful because I left several assignments until the last minute.',
-          es: 'El periodo pasado fue estresante porque dejé varias tareas hasta el último minuto.',
+          es: 'El semestre pasado fue estresante porque dejé varias tareas para el último minuto.',
         },
         {
           en: "This time, I will not repeat that mistake, and I won't stay up past midnight before an exam.",
-          es: 'Esta vez no repetiré ese error, y no me quedaré despierto pasada la medianoche antes de un examen.',
+          es: 'Esta vez no repetiré ese error y no me quedaré despierto después de medianoche antes de un examen.',
         },
         {
           en: 'I just saw a clean wall planner online, so I will order it right now for my desk.',
-          es: 'Acabo de ver un planificador de pared muy limpio en línea, así que lo pediré ahora mismo para mi escritorio.',
+          es: 'Acabo de ver un calendario de pared de diseño sencillo en internet, así que lo pediré ahora mismo para mi escritorio.',
         },
         {
           en: 'Every Sunday afternoon, I will review my deadlines and split big projects into small daily tasks.',
@@ -34,7 +34,7 @@ export const week8Lessons: DayLesson[] = [
         },
         {
           en: 'My classes will probably be harder this term, especially algorithms and database design.',
-          es: 'Mis clases probablemente serán más difíciles este periodo, especialmente algoritmos y diseño de bases de datos.',
+          es: 'Mis clases probablemente serán más difíciles este semestre, especialmente algoritmos y diseño de bases de datos.',
         },
         {
           en: 'However, I think a steady routine will help me stay calm and improve my grades.',
@@ -42,11 +42,11 @@ export const week8Lessons: DayLesson[] = [
         },
         {
           en: 'If a classmate gets stuck on a difficult topic, I will offer to study with them at the library.',
-          es: 'Si un compañero se atasca en un tema difícil, le propondré estudiar en la biblioteca.',
+          es: 'Si un compañero se atasca en un tema difícil, le propondré estudiar conmigo en la biblioteca.',
         },
         {
           en: 'I am sure this semester will bring better habits and much less panic.',
-          es: 'Estoy seguro de que este semestre traerá mejores hábitos y mucho menos pánico.',
+          es: 'Estoy seguro de que este semestre tendré mejores hábitos y me estresaré mucho menos.',
         },
       ],
       glossary: [
@@ -54,7 +54,7 @@ export const week8Lessons: DayLesson[] = [
           term: 'assignments',
           translation: 'tareas / trabajos académicos',
           pronunciation: 'a-SÁIN-ments',
-          usage: 'Se usa en la universidad para referirse a entregas, ejercicios o trabajos con calificación.',
+          usage: 'Se usa en la universidad para referirse a ejercicios o trabajos que cuentan para la nota.',
         },
         {
           term: 'stay up',
@@ -96,12 +96,12 @@ export const week8Lessons: DayLesson[] = [
       },
       {
         en: "This time, I will not repeat that mistake, and I won't stay up past midnight before an exam.",
-        es: 'Esta vez no repetiré ese error, y no me quedaré despierto pasada la medianoche antes de un examen.',
+        es: 'Esta vez no repetiré ese error y no me quedaré despierto después de medianoche antes de un examen.',
         pronunciationTip: 'Distingue bien "won\'t" (uóunt, con diptongo "ou") de "want" (uánt / uónt).',
       },
       {
         en: 'I just saw a clean wall planner online, so I will order it right now for my desk.',
-        es: 'Acabo de ver un planificador de pared muy limpio en línea, así que lo pediré ahora mismo para mi escritorio.',
+        es: 'Acabo de ver un calendario de pared de diseño sencillo en internet, así que lo pediré ahora mismo para mi escritorio.',
         pronunciationTip: 'Enlaza "order it" con una "r" suave (ÓR-de-rit) y marca el acento en "right NOW".',
       },
       {
@@ -119,26 +119,26 @@ export const week8Lessons: DayLesson[] = [
       {
         id: 'q1',
         question: 'Why was last term stressful for the speaker?',
-        questionEs: '¿Por qué fue estresante el periodo pasado para quien habla?',
+        questionEs: '¿Por qué le resultó estresante el semestre pasado?',
         hintEs: 'Revisa la segunda oración para ver qué hábito provocó el estrés.',
         sampleAnswer: 'Last term was stressful because the speaker left several assignments until the last minute.',
-        sampleAnswerEs: 'El periodo pasado fue estresante porque dejó varias tareas hasta el último minuto.',
+        sampleAnswerEs: 'El semestre pasado fue estresante porque dejó varias tareas para el último minuto.',
       },
       {
         id: 'q2',
         question: 'What quick decision does the speaker make after seeing a wall planner online?',
-        questionEs: '¿Qué decisión rápida toma después de ver un planificador de pared en línea?',
+        questionEs: '¿Qué decisión rápida toma después de ver un calendario de pared en internet?',
         hintEs: 'Fíjate en la cuarta oración con "so I will...".',
         sampleAnswer: 'The speaker decides to order the wall planner right now for their desk.',
-        sampleAnswerEs: 'Decide pedir el planificador de pared ahora mismo para su escritorio.',
+        sampleAnswerEs: 'Decide pedir el calendario de pared ahora mismo para su escritorio.',
       },
       {
         id: 'q3',
         question: 'Which two classes will probably be harder this term?',
-        questionEs: '¿Qué dos clases probablemente serán más difíciles este periodo?',
+        questionEs: '¿Qué dos clases probablemente serán más difíciles este semestre?',
         hintEs: 'Busca las dos materias técnicas mencionadas en la sexta oración.',
         sampleAnswer: 'Algorithms and database design will probably be harder this term.',
-        sampleAnswerEs: 'Algoritmos y diseño de bases de datos probablemente serán más difíciles este periodo.',
+        sampleAnswerEs: 'Algoritmos y diseño de bases de datos probablemente serán más difíciles este semestre.',
       },
       {
         id: 'q4',
@@ -146,14 +146,14 @@ export const week8Lessons: DayLesson[] = [
         questionEs: '¿Cómo ayudará a un compañero que se atasque en un tema?',
         hintEs: 'Mira la penúltima oración sobre estudiar en la biblioteca.',
         sampleAnswer: 'The speaker will offer to study together with the classmate at the library.',
-        sampleAnswerEs: 'Le ofrecerá estudiar juntos en la biblioteca.',
+        sampleAnswerEs: 'Le propondrá que estudien juntos en la biblioteca.',
       },
     ],
     personalization: [
       {
         id: 'p1',
         template: 'Next semester, I will ___ every week so I can ___.',
-        instructionEs: 'Usa "will" para prometerte un hábito concreto de estudio o programación.',
+        instructionEs: 'Usa "will" para comprometerte a adoptar un hábito concreto de estudio o programación.',
         example: 'Next semester, I will review my lecture notes every week so I can pass data structures.',
         exampleEs: 'El próximo semestre repasaré mis apuntes de clase cada semana para poder aprobar estructuras de datos.',
       },
@@ -162,7 +162,7 @@ export const week8Lessons: DayLesson[] = [
         template: "This term, I won't ___ because it makes me ___.",
         instructionEs: 'Usa "won\'t" para decidir qué mal hábito vas a evitar.',
         example: "This term, I won't start my coding labs on Sunday night because it makes me exhausted.",
-        exampleEs: 'Este periodo no empezaré mis laboratorios de programación el domingo por la noche porque me deja agotado.',
+        exampleEs: 'Este semestre no empezaré mis prácticas de programación el domingo por la noche porque me deja agotado.',
       },
       {
         id: 'p3',
@@ -186,8 +186,8 @@ export const week8Lessons: DayLesson[] = [
         'How you will help classmates or ask for help',
       ],
       guidingPointsEs: [
-        'Un error del periodo pasado que no repetirás',
-        'Una rutina semanal que seguirás para cumplir las fechas límite',
+        'Un error del semestre pasado que no repetirás',
+        'Una rutina semanal que seguirás para entregar a tiempo',
         'Una predicción sobre tu materia más difícil',
         'Cómo ayudarás a tus compañeros o cómo pedirás ayuda',
       ],
@@ -203,7 +203,7 @@ export const week8Lessons: DayLesson[] = [
         },
         {
           en: "I promise I won't leave my lab assignment until the last minute.",
-          es: 'Prometo que no dejaré mi laboratorio hasta el último minuto.',
+          es: 'Prometo que no dejaré mi práctica de laboratorio para el último minuto.',
         },
         {
           en: 'A steady routine will probably improve my grades this semester.',
@@ -234,7 +234,7 @@ export const week8Lessons: DayLesson[] = [
       sentences: [
         {
           en: 'This morning, a client sent an urgent email about our freelance web application.',
-          es: 'Esta mañana, un cliente envió un correo urgente sobre nuestra aplicación web freelance.',
+          es: 'Esta mañana, un cliente envió un correo urgente sobre la aplicación web que estamos haciendo por encargo.',
         },
         {
           en: 'We are going to launch the first version on Friday, and the design is already approved.',
@@ -246,7 +246,7 @@ export const week8Lessons: DayLesson[] = [
         },
         {
           en: 'Looking at our current backlog, we are not going to finish both additions in three days without breaking something.',
-          es: 'Mirando nuestro backlog actual, no vamos a terminar ambas adiciones en tres días sin romper algo.',
+          es: 'Con todo lo que tenemos pendiente, no vamos a terminar las dos funciones nuevas en tres días sin romper algo.',
         },
         {
           en: 'I called my teammate Laura, and we checked the exact scope of our original agreement.',
@@ -258,15 +258,15 @@ export const week8Lessons: DayLesson[] = [
         },
         {
           en: 'Right now, I will write a polite reply to explain the timeline clearly and protect our quality.',
-          es: 'Ahora mismo escribiré una respuesta amable para explicar el cronograma con claridad y proteger nuestra calidad.',
+          es: 'Ahora mismo escribiré una respuesta amable para explicar el cronograma con claridad y mantener la calidad de la aplicación.',
         },
         {
           en: 'I will also offer a fair estimate for adding dark mode in the second sprint next Tuesday.',
-          es: 'También ofreceré una estimación justa para agregar el modo oscuro en el segundo sprint el próximo martes.',
+          es: 'También ofreceré una estimación razonable para agregar el modo oscuro en el segundo sprint el próximo martes.',
         },
         {
           en: 'Good communication usually turns a tense request into a productive conversation.',
-          es: 'Una buena comunicación suele convertir una solicitud tensa en una conversación productiva.',
+          es: 'Una buena comunicación suele convertir un pedido que genera tensión en una conversación productiva.',
         },
       ],
       glossary: [
@@ -296,7 +296,7 @@ export const week8Lessons: DayLesson[] = [
         },
         {
           term: 'timeline',
-          translation: 'cronograma / línea de tiempo',
+          translation: 'cronograma / calendario del proyecto',
           pronunciation: 'TÁIM-lain',
           usage: 'Describe las fechas y etapas planificadas para completar una entrega.',
         },
@@ -312,11 +312,11 @@ export const week8Lessons: DayLesson[] = [
       {
         en: 'We are going to launch the first version on Friday, and the design is already approved.',
         es: 'Vamos a lanzar la primera versión el viernes y el diseño ya está aprobado.',
-        pronunciationTip: 'En habla natural "going to" fluye rápido; cuida la "v" vibrante de "version" (VÉR-shon).',
+        pronunciationTip: 'En habla natural "going to" fluye rápido; en "version" (VÉR-shon), haz la "v" con el labio inferior contra los dientes de arriba.',
       },
       {
         en: 'Looking at our current backlog, we are not going to finish both additions in three days without breaking something.',
-        es: 'Mirando nuestro backlog actual, no vamos a terminar ambas adiciones en tres días sin romper algo.',
+        es: 'Con todo lo que tenemos pendiente, no vamos a terminar las dos funciones nuevas en tres días sin romper algo.',
         pronunciationTip: 'Marca el sonido "th" suave al final de "both" (bóuz) y al inicio de "three" (zrí).',
       },
       {
@@ -326,12 +326,12 @@ export const week8Lessons: DayLesson[] = [
       },
       {
         en: 'Right now, I will write a polite reply to explain the timeline clearly and protect our quality.',
-        es: 'Ahora mismo escribiré una respuesta amable para explicar el cronograma con claridad y proteger nuestra calidad.',
+        es: 'Ahora mismo escribiré una respuesta amable para explicar el cronograma con claridad y mantener la calidad de la aplicación.',
         pronunciationTip: 'La "w" de "write" es muda (ráit); acentúa la segunda sílaba en "po-LITE" y "re-PLY".',
       },
       {
         en: 'I will also offer a fair estimate for adding dark mode in the second sprint next Tuesday.',
-        es: 'También ofreceré una estimación justa para agregar el modo oscuro en el segundo sprint el próximo martes.',
+        es: 'También ofreceré una estimación razonable para agregar el modo oscuro en el segundo sprint el próximo martes.',
         pronunciationTip: 'Acentúa la primera sílaba de "estimate" cuando es sustantivo: ÉS-ti-met.',
       },
     ],
@@ -339,8 +339,8 @@ export const week8Lessons: DayLesson[] = [
       {
         id: 'q1',
         question: 'What two new features did the client ask for before Friday?',
-        questionEs: '¿Qué dos funciones nuevas pidió el cliente antes del viernes?',
-        hintEs: 'Lee la tercera oración para identificar las dos adiciones.',
+        questionEs: '¿Qué dos funciones nuevas quiere el cliente para antes del viernes?',
+        hintEs: 'Lee la tercera oración para identificar las dos funciones nuevas.',
         sampleAnswer: 'The client asked for a complete dark mode and a new export feature before launch.',
         sampleAnswerEs: 'El cliente pidió un modo oscuro completo y una nueva función de exportación antes del lanzamiento.',
       },
@@ -348,9 +348,9 @@ export const week8Lessons: DayLesson[] = [
         id: 'q2',
         question: 'Why does the speaker think they are not going to finish both features in three days?',
         questionEs: '¿Por qué cree quien habla que no van a terminar ambas funciones en tres días?',
-        hintEs: 'Mira la cuarta oración donde mencionan el backlog actual.',
+        hintEs: 'Mira la cuarta oración sobre todo lo que tienen pendiente.',
         sampleAnswer: 'Because looking at their current backlog, finishing both additions in three days could break something.',
-        sampleAnswerEs: 'Porque, mirando su backlog actual, terminar ambas adiciones en tres días podría romper algo.',
+        sampleAnswerEs: 'Porque, con todo lo que tienen pendiente, terminar las dos funciones nuevas en tres días podría romper algo.',
       },
       {
         id: 'q3',
@@ -358,7 +358,7 @@ export const week8Lessons: DayLesson[] = [
         questionEs: '¿En qué se va a enfocar el equipo para el lanzamiento del viernes?',
         hintEs: 'Busca lo que ya habían planeado la semana pasada en la sexta oración.',
         sampleAnswer: 'They are going to keep Friday focused on core stability and bug fixes.',
-        sampleAnswerEs: 'Van a mantener el viernes enfocado en la estabilidad central y la corrección de errores.',
+        sampleAnswerEs: 'Se van a enfocar el viernes en mantener estables las funciones principales y corregir errores.',
       },
       {
         id: 'q4',
@@ -366,7 +366,7 @@ export const week8Lessons: DayLesson[] = [
         questionEs: '¿Qué solución ofrecerá en su respuesta por correo electrónico?',
         hintEs: 'Revisa la octava oración sobre el segundo sprint.',
         sampleAnswer: 'The speaker will offer a fair estimate for adding dark mode in the second sprint next Tuesday.',
-        sampleAnswerEs: 'Ofrecerá una estimación justa para agregar el modo oscuro en el segundo sprint el próximo martes.',
+        sampleAnswerEs: 'Ofrecerá una estimación razonable para agregar el modo oscuro en el segundo sprint el próximo martes.',
       },
     ],
     personalization: [
@@ -380,22 +380,22 @@ export const week8Lessons: DayLesson[] = [
       {
         id: 'p2',
         template: 'Looking at the schedule, I am not going to ___ today.',
-        instructionEs: 'Usa "not going to" para una predicción basada en evidencia actual (tiempo, carga de trabajo).',
+        instructionEs: 'Usa "not going to" para una predicción basada en lo que sabes en ese momento (tiempo, carga de trabajo).',
         example: 'Looking at the schedule, I am not going to finish the whole dashboard today.',
-        exampleEs: 'Viendo el horario, hoy no voy a terminar todo el panel de control.',
+        exampleEs: 'Por cómo va el cronograma, hoy no voy a terminar todo el panel de control.',
       },
       {
         id: 'p3',
         template: 'If a client asks for an extra feature late, I will ___.',
         instructionEs: 'Usa "will" para describir tu respuesta u ofrecimiento inmediato en esa situación.',
         example: 'If a client asks for an extra feature late, I will explain the timeline and propose a second phase.',
-        exampleEs: 'Si un cliente pide una función extra tarde, explicaré el cronograma y propondré una segunda fase.',
+        exampleEs: 'Si un cliente pide una función extra a última hora, explicaré el cronograma y propondré una segunda fase.',
       },
     ],
     speaking: {
       title: 'Responding to a Last-Minute Scope Change',
       promptEs:
-        "Habla durante 110 segundos sobre cómo atender una solicitud de última hora en un proyecto de software. Contrasta tus planes previos (\"going to\") con tu respuesta y tu oferta inmediatas (\"will\").",
+        "Habla durante 110 segundos sobre cómo responder a un pedido de última hora en un proyecto de software. Contrasta lo que ya tenías planeado (\"going to\") con lo que vas a responder y ofrecer en el momento (\"will\").",
       promptEn:
         'Speak for 110 seconds about handling a last-minute request on a software project. Contrast your existing plans ("going to") with your immediate response and offer ("will").',
       durationSeconds: 110,
@@ -408,8 +408,8 @@ export const week8Lessons: DayLesson[] = [
       guidingPointsEs: [
         'Qué va a lanzar tu equipo según lo planeado originalmente',
         'Qué función inesperada solicitó el cliente',
-        'Por qué no lo vas a apresurar según la evidencia actual',
-        'Qué respuesta amable y qué estimación enviarás ahora mismo',
+        'Por qué, con lo que sabes ahora, no vas a hacerlo con prisas',
+        'Qué respuesta cordial y qué estimación enviarás ahora mismo',
       ],
     },
     grammar: {
@@ -427,7 +427,7 @@ export const week8Lessons: DayLesson[] = [
         },
         {
           en: 'You sound busy; I will send the client an updated estimate right now.',
-          es: 'Suenas ocupado; le enviaré al cliente una estimación actualizada ahora mismo.',
+          es: 'Parece que estás ocupado; le enviaré al cliente una estimación actualizada ahora mismo.',
         },
       ],
       exercise: {
@@ -462,15 +462,15 @@ export const week8Lessons: DayLesson[] = [
         },
         {
           en: 'Also, my evening walks were never long enough to clear my head after hours of studying.',
-          es: 'Además, mis caminatas nocturnas nunca eran lo suficientemente largas para despejarme después de horas de estudio.',
+          es: 'Además, mis caminatas al final de la tarde nunca eran lo suficientemente largas para despejarme después de horas de estudio.',
         },
         {
           en: 'So I started a simple fourteen-day experiment to test small changes in my daily energy.',
-          es: 'Así que empecé un experimento sencillo de catorce días para probar pequeños cambios en mi energía diaria.',
+          es: 'Así que empecé un experimento sencillo de catorce días para ver si unos cambios pequeños mejoraban mi energía durante el día.',
         },
         {
           en: 'Now I keep a refillable bottle on my desk so I always have enough water within reach.',
-          es: 'Ahora mantengo una botella rellenable en mi escritorio para tener siempre suficiente agua a mi alcance.',
+          es: 'Ahora tengo una botella reutilizable en mi escritorio para tener siempre suficiente agua a mano.',
         },
         {
           en: 'At four o’clock, I step outside for a twenty-minute walk even when my schedule is packed.',
@@ -478,15 +478,15 @@ export const week8Lessons: DayLesson[] = [
         },
         {
           en: 'At first, twenty minutes felt too short to make any real difference in my mood.',
-          es: 'Al principio, veinte minutos parecían demasiado cortos para marcar una diferencia real en mi estado de ánimo.',
+          es: 'Al principio, veinte minutos me parecían muy poco para mejorar de verdad mi estado de ánimo.',
         },
         {
           en: 'To my surprise, that short break was enough to help me refocus for my evening practice.',
-          es: 'Para mi sorpresa, esa pausa breve bastó para ayudarme a recuperar la concentración y practicar por la noche.',
+          es: 'Para mi sorpresa, esa pausa breve bastó para ayudarme a volver a concentrarme para practicar por la noche.',
         },
         {
           en: 'I am not an athlete yet, but I finally have enough energy to enjoy my nights again.',
-          es: 'Todavía no soy un atleta, pero por fin tengo suficiente energía para volver a disfrutar mis noches.',
+          es: 'Todavía no soy deportista, pero por fin tengo suficiente energía para volver a disfrutar de mis noches.',
         },
       ],
       glossary: [
@@ -498,19 +498,19 @@ export const week8Lessons: DayLesson[] = [
         },
         {
           term: 'clear my head',
-          translation: 'despejar mi mente',
+          translation: 'despejarme',
           pronunciation: 'klír mai hed',
           usage: 'Expresión idiomática cotidiana para aliviar el cansancio mental con una pausa o caminata.',
         },
         {
           term: 'refillable',
-          translation: 'rellenable / recargable',
+          translation: 'reutilizable / que se puede volver a llenar',
           pronunciation: 'ri-FÍ-la-bol',
           usage: 'Adjetivo común para botellas o envases que puedes volver a llenar varias veces.',
         },
         {
           term: 'within reach',
-          translation: 'a mi alcance / cerca',
+          translation: 'a mano / cerca',
           pronunciation: 'ui-DÍN rich',
           usage: 'Indica que algo está lo bastante cerca como para tomarlo sin esfuerzo.',
         },
@@ -518,12 +518,12 @@ export const week8Lessons: DayLesson[] = [
           term: 'mood',
           translation: 'estado de ánimo',
           pronunciation: 'mud',
-          usage: 'Se refiere a cómo te sientes emocionalmente (de buen humor, cansado, motivado).',
+          usage: 'Se refiere a tu estado de ánimo: por ejemplo, si estás de buen humor, triste o irritable.',
         },
         {
           term: 'refocus',
           translation: 'volver a concentrarse',
-          pronunciation: '/ˌriːˈfoʊkəs/',
+          pronunciation: 'ri-FÓU-kas',
           usage: 'Se usa cuando recuperas la concentración después de una pausa o distracción.',
         },
       ],
@@ -541,17 +541,17 @@ export const week8Lessons: DayLesson[] = [
       },
       {
         en: 'Also, my evening walks were never long enough to clear my head after hours of studying.',
-        es: 'Además, mis caminatas nocturnas nunca eran lo suficientemente largas para despejarme después de horas de estudio.',
-        pronunciationTip: 'Nota la posición: "long enough" (adjetivo + enough) y enlaza la "g" con "i-NÁF".',
+        es: 'Además, mis caminatas al final de la tarde nunca eran lo suficientemente largas para despejarme después de horas de estudio.',
+        pronunciationTip: 'Nota la posición: "long enough" (adjetivo + enough) y enlaza el sonido nasal final de "long" con "i-NÁF".',
       },
       {
         en: 'Now I keep a refillable bottle on my desk so I always have enough water within reach.',
-        es: 'Ahora mantengo una botella rellenable en mi escritorio para tener siempre suficiente agua a mi alcance.',
+        es: 'Ahora tengo una botella reutilizable en mi escritorio para tener siempre suficiente agua a mano.',
         pronunciationTip: 'Alarga la "i" en "keep" (kip) y en "reach" (rich) para que no suenen cortas.',
       },
       {
         en: 'That short break was enough to help me refocus for my evening practice.',
-        es: 'Esa pausa breve bastó para ayudarme a recuperar la concentración y practicar por la noche.',
+        es: 'Esa pausa breve bastó para ayudarme a volver a concentrarme para practicar por la noche.',
         pronunciationTip: 'En "refocus" acentúa la segunda sílaba (ri-FÓU-kas) y pronuncia "enough" terminando en sonido /f/ (i-NÁF).',
       },
     ],
@@ -567,7 +567,7 @@ export const week8Lessons: DayLesson[] = [
       {
         id: 'q2',
         question: 'What two drink habits were causing trouble before the experiment?',
-        questionEs: '¿Qué dos hábitos de bebida estaban causando problemas antes del experimento?',
+        questionEs: '¿Qué dos hábitos relacionados con lo que tomaba le causaban problemas antes del experimento?',
         hintEs: 'Revisa la segunda oración sobre café y agua.',
         sampleAnswer: 'The speaker drank too much coffee in the morning and did not drink enough water during the day.',
         sampleAnswerEs: 'Tomaba demasiado café por la mañana y no bebía suficiente agua durante el día.',
@@ -578,7 +578,7 @@ export const week8Lessons: DayLesson[] = [
         questionEs: '¿Qué hace ahora todos los días a las cuatro en punto?',
         hintEs: 'Busca la rutina de la tarde en la sexta oración.',
         sampleAnswer: 'At four o’clock, the speaker steps outside for a twenty-minute walk.',
-        sampleAnswerEs: 'A las cuatro en punto sale a dar una caminata de veinte minutos.',
+        sampleAnswerEs: 'A las cuatro en punto sale a caminar veinte minutos.',
       },
       {
         id: 'q4',
@@ -628,8 +628,8 @@ export const week8Lessons: DayLesson[] = [
       guidingPointsEs: [
         'Cuándo te sientes demasiado cansado o demasiado distraído para estudiar',
         'Algo que consumes o haces demasiado (café, tiempo frente a pantallas)',
-        'Si duermes, bebes agua o haces suficiente ejercicio',
-        'Un pequeño hábito lo suficientemente fuerte para mejorar tu estado de ánimo',
+        'Si duermes lo suficiente, tomas suficiente agua o haces suficiente ejercicio',
+        'Un hábito sencillo que basta para mejorar tu estado de ánimo',
       ],
     },
     grammar: {
@@ -690,7 +690,7 @@ export const week8Lessons: DayLesson[] = [
         },
         {
           en: 'On the train, the seats are wide, and the ride is as smooth as sitting in a quiet study room.',
-          es: 'En el tren, los asientos son amplios y el viaje es tan suave como sentarse en una sala de estudio tranquila.',
+          es: 'En el tren, los asientos son amplios y el viaje es tan estable y cómodo como estar sentado en una sala de estudio tranquila.',
         },
         {
           en: 'I can open my laptop, review flashcards, and read technical articles without getting dizzy.',
@@ -702,7 +702,7 @@ export const week8Lessons: DayLesson[] = [
         },
         {
           en: 'In addition, the train schedule is just as frequent as the bus schedule during the daytime.',
-          es: 'Además, el horario del tren es igual de frecuente que el horario del autobús durante el día.',
+          es: 'Además, el tren pasa con la misma frecuencia que el autobús durante el día.',
         },
         {
           en: 'For long weekends, I usually pick the train because arriving rested matters as much as saving money.',
@@ -720,7 +720,7 @@ export const week8Lessons: DayLesson[] = [
           term: 'affordable',
           translation: 'accesible / asequible (de precio)',
           pronunciation: 'a-FÓR-da-bol',
-          usage: 'Describe algo cuyo precio se ajusta bien a tu presupuesto sin sonar de mala calidad.',
+          usage: 'Describe algo cuyo precio se ajusta bien a tu presupuesto; no implica que sea de mala calidad.',
         },
         {
           term: 'highway',
@@ -756,7 +756,7 @@ export const week8Lessons: DayLesson[] = [
       },
       {
         en: 'On the train, the seats are wide, and the ride is as smooth as sitting in a quiet study room.',
-        es: 'En el tren, los asientos son amplios y el viaje es tan suave como sentarse en una sala de estudio tranquila.',
+        es: 'En el tren, los asientos son amplios y el viaje es tan estable y cómodo como estar sentado en una sala de estudio tranquila.',
         pronunciationTip: 'Cuida la "s" inicial sin vocal extra en "smooth" (smud) y pronuncia "quiet" en dos sílabas (KUÁI-et).',
       },
       {
@@ -766,7 +766,7 @@ export const week8Lessons: DayLesson[] = [
       },
       {
         en: 'The train schedule is just as frequent as the bus schedule during the daytime.',
-        es: 'El horario del tren es igual de frecuente que el horario del autobús durante el día.',
+        es: 'El tren pasa con la misma frecuencia que el autobús durante el día.',
         pronunciationTip: 'Usa "just as" junto para sonar muy natural: "yast az FRÍ-kuent az".',
       },
       {
@@ -796,7 +796,7 @@ export const week8Lessons: DayLesson[] = [
         id: 'q3',
         question: 'What can the speaker do comfortably during the train ride?',
         questionEs: '¿Qué puede hacer cómodamente durante el viaje en tren?',
-        hintEs: 'Revisa la sexta oración sobre la portátil y los materiales de estudio.',
+        hintEs: 'Revisa la sexta oración sobre el portátil y los materiales de estudio.',
         sampleAnswer: 'The speaker can open their laptop, review flashcards, and read technical articles without getting dizzy.',
         sampleAnswerEs: 'Puede abrir su portátil, repasar tarjetas de estudio y leer artículos técnicos sin marearse.',
       },
@@ -822,7 +822,7 @@ export const week8Lessons: DayLesson[] = [
         template: 'Studying at home is just as ___ as studying at ___.',
         instructionEs: 'Usa "just as ... as" para mostrar que dos lugares o herramientas son igual de buenos.',
         example: 'Studying at home is just as productive as studying at the campus library when I silence my phone.',
-        exampleEs: 'Estudiar en casa es igual de productivo que estudiar en la biblioteca del campus cuando pongo mi teléfono en silencio.',
+        exampleEs: 'Estudiar en casa es igual de productivo que estudiar en la biblioteca del campus cuando silencio el teléfono.',
       },
       {
         id: 'p3',
@@ -859,7 +859,7 @@ export const week8Lessons: DayLesson[] = [
       examples: [
         {
           en: 'The train schedule is just as frequent as the bus schedule.',
-          es: 'El horario del tren es igual de frecuente que el horario del autobús.',
+          es: 'El tren pasa con la misma frecuencia que el autobús.',
         },
         {
           en: 'The bus is not as comfortable as the commuter train.',
@@ -894,23 +894,23 @@ export const week8Lessons: DayLesson[] = [
       sentences: [
         {
           en: 'Until this week, I always tested my JavaScript functions by clicking through the browser manually.',
-          es: 'Hasta esta semana, siempre probaba mis funciones de JavaScript haciendo clic manualmente en el navegador.',
+          es: 'Hasta esta semana, siempre probaba mis funciones de JavaScript a mano, haciendo clic en el navegador.',
         },
         {
           en: 'That method worked for tiny scripts, but our course project now has dozens of calculations.',
-          es: 'Ese método funcionaba para scripts diminutos, pero nuestro proyecto del curso ahora tiene docenas de cálculos.',
+          es: 'Ese método funcionaba para scripts muy cortos, pero nuestro proyecto del curso ahora tiene docenas de cálculos.',
         },
         {
           en: 'Our instructor told us that every developer must verify critical logic with automated unit tests.',
-          es: 'Nuestro instructor nos dijo que cada desarrollador debe verificar la lógica crítica con pruebas unitarias automatizadas.',
+          es: 'Nuestro instructor nos dijo que cada desarrollador debe comprobar la lógica más importante con pruebas unitarias automáticas.',
         },
         {
           en: 'Before we merge a pull request, we have to make sure all test suites pass without errors.',
-          es: 'Antes de fusionar un pull request, tenemos que asegurarnos de que todas las suites de pruebas pasen sin errores.',
+          es: 'Antes de fusionar un pull request, tenemos que asegurarnos de que todos los grupos de pruebas se completen sin errores.',
         },
         {
           en: 'At first, I felt nervous because I thought I had to test every single line of CSS too.',
-          es: 'Al principio me sentí nervioso porque pensé que tenía que probar cada línea de CSS también.',
+          es: 'Al principio me sentí nervioso porque pensé que tenía que probar también cada línea de CSS.',
         },
         {
           en: 'Thankfully, my mentor explained that we do not have to test visual styles in unit tests.',
@@ -922,11 +922,11 @@ export const week8Lessons: DayLesson[] = [
         },
         {
           en: 'This afternoon, I wrote five tests for our discount calculator and caught a hidden rounding bug immediately.',
-          es: 'Esta tarde escribí cinco pruebas para nuestra calculadora de descuentos y detecté un error oculto de redondeo de inmediato.',
+          es: 'Esta tarde escribí cinco pruebas para nuestra calculadora de descuentos y detecté de inmediato un error de redondeo que había pasado desapercibido.',
         },
         {
           en: 'Seeing five green checkmarks in the terminal gave me real confidence in my code.',
-          es: 'Ver cinco marcas verdes en la terminal me dio verdadera confianza en mi código.',
+          es: 'Ver cinco marcas verdes de verificación en la terminal me dio mucha confianza en mi código.',
         },
       ],
       glossary: [
@@ -934,7 +934,7 @@ export const week8Lessons: DayLesson[] = [
           term: 'manually',
           translation: 'manualmente',
           pronunciation: 'MÁN-iu-a-li',
-          usage: 'Describe hacer un proceso paso a paso a mano, en contraste con automatizarlo.',
+          usage: 'Se usa cuando haces algo a mano, en vez de dejar que lo haga una máquina o un programa.',
         },
         {
           term: 'automated',
@@ -971,12 +971,12 @@ export const week8Lessons: DayLesson[] = [
     shadowing: [
       {
         en: 'Our instructor told us that every developer must verify critical logic with automated unit tests.',
-        es: 'Nuestro instructor nos dijo que cada desarrollador debe verificar la lógica crítica con pruebas unitarias automatizadas.',
-        pronunciationTip: 'En "verify" la "v" es vibrante y el acento va al principio: VÉ-ri-fai.',
+        es: 'Nuestro instructor nos dijo que cada desarrollador debe comprobar la lógica más importante con pruebas unitarias automáticas.',
+        pronunciationTip: 'En "verify" la "v" se hace con el labio inferior contra los dientes de arriba y el acento va al principio: VÉ-ri-fai.',
       },
       {
         en: 'Before we merge a pull request, we have to make sure all test suites pass without errors.',
-        es: 'Antes de fusionar un pull request, tenemos que asegurarnos de que todas las suites de pruebas pasen sin errores.',
+        es: 'Antes de fusionar un pull request, tenemos que asegurarnos de que todos los grupos de pruebas se completen sin errores.',
         pronunciationTip: 'Ojo con "suites": se pronuncia igual que "sweets" (suíts), no "siuts".',
       },
       {
@@ -986,12 +986,12 @@ export const week8Lessons: DayLesson[] = [
       },
       {
         en: 'Each test must focus on one small function, clear inputs, and the expected output.',
-        es: 'Cada prueba debe enfocarse en una función pequeña, entradas claras y la salida esperada.',
+        es: 'Cada prueba debe enfocarse en una función pequeña, datos de entrada claros y el resultado esperado.',
         pronunciationTip: 'Acentúa la primera sílaba en "IN-puts" y "ÁUT-put" para marcar el contraste.',
       },
       {
         en: 'Seeing five green checkmarks in the terminal gave me real confidence in my code.',
-        es: 'Ver cinco marcas verdes en la terminal me dio verdadera confianza en mi código.',
+        es: 'Ver cinco marcas verdes de verificación en la terminal me dio mucha confianza en mi código.',
         pronunciationTip: 'Pronuncia "confidence" con acento en la primera sílaba: KÓN-fi-dens.',
       },
     ],
@@ -1008,9 +1008,9 @@ export const week8Lessons: DayLesson[] = [
         id: 'q2',
         question: 'What do students have to verify before merging a pull request?',
         questionEs: '¿Qué tienen que verificar los estudiantes antes de fusionar un pull request?',
-        hintEs: 'Mira la cuarta oración sobre las suites de pruebas.',
+        hintEs: 'Mira la cuarta oración sobre los grupos de pruebas.',
         sampleAnswer: 'They have to make sure all test suites pass without errors.',
-        sampleAnswerEs: 'Tienen que asegurarse de que todas las suites de pruebas pasen sin errores.',
+        sampleAnswerEs: 'Tienen que asegurarse de que todos los grupos de pruebas se completen sin errores.',
       },
       {
         id: 'q3',
@@ -1026,7 +1026,7 @@ export const week8Lessons: DayLesson[] = [
         questionEs: '¿Qué error descubrió después de escribir cinco pruebas unitarias?',
         hintEs: 'Busca la penúltima oración sobre la calculadora de descuentos.',
         sampleAnswer: 'The speaker caught a hidden rounding bug in the discount calculator immediately.',
-        sampleAnswerEs: 'Detectó de inmediato un error oculto de redondeo en la calculadora de descuentos.',
+        sampleAnswerEs: 'Detectó de inmediato un error de redondeo que había pasado desapercibido en la calculadora de descuentos.',
       },
     ],
     personalization: [
@@ -1042,7 +1042,7 @@ export const week8Lessons: DayLesson[] = [
         template: 'Every good developer must ___ to avoid bugs in production.',
         instructionEs: 'Usa "must" para expresar una buena práctica importante que consideras esencial.',
         example: 'Every good developer must validate user inputs to avoid bugs in production.',
-        exampleEs: 'Todo buen desarrollador debe validar las entradas del usuario para evitar errores en producción.',
+        exampleEs: 'Todo buen desarrollador debe validar los datos que ingresa el usuario para evitar errores en producción.',
       },
       {
         id: 'p3',
@@ -1066,24 +1066,24 @@ export const week8Lessons: DayLesson[] = [
         'One thing you do not have to worry about at the beginning',
       ],
       guidingPointsEs: [
-        'Cómo solías probar el código manualmente frente a las pruebas automatizadas',
+        'Cómo probabas el código a mano y en qué se diferencia de hacerlo con pruebas automáticas',
         'Qué deben verificar los desarrolladores en las funciones críticas',
         'Qué tiene que ejecutar tu equipo antes de fusionar un pull request',
-        'Una cosa por la que no tienes que preocuparte al principio',
+        'Algo de lo que no tienes que preocuparte al principio',
       ],
     },
     grammar: {
       title: 'Obligación con must, have to y don\'t have to',
       explanationEs:
-        'En afirmativo, tanto "must" como "have to" expresan obligación: "must" suele sonar a regla fuerte o convicción personal ("Each test must focus on one function") y nunca lleva "to"; "have to" se usa mucho para obligaciones externas o procesos ("We have to make sure all tests pass"). ¡Cuidado en negativo! "Don\'t have to" significa "NO es necesario / no es obligatorio" (opcional), mientras que "mustn\'t" significa "prohibido".',
+        'En afirmativo, tanto "must" como "have to" expresan obligación: "must" suele sonar a regla estricta o convicción personal ("Each test must focus on one function") y nunca lleva "to"; "have to" se usa mucho para obligaciones externas o procesos ("We have to make sure all tests pass"). ¡Cuidado en negativo! "Don\'t have to" significa "NO es necesario / no es obligatorio" (opcional), mientras que "mustn\'t" significa "prohibido".',
       examples: [
         {
           en: 'Every developer must verify critical logic with automated tests.',
-          es: 'Cada desarrollador debe verificar la lógica crítica con pruebas automatizadas.',
+          es: 'Cada desarrollador debe comprobar la lógica más importante con pruebas automatizadas.',
         },
         {
           en: 'Before we merge a pull request, we have to run the test suite.',
-          es: 'Antes de fusionar un pull request, tenemos que ejecutar la suite de pruebas.',
+          es: 'Antes de fusionar un pull request, tenemos que ejecutar el conjunto de pruebas.',
         },
         {
           en: 'You do not have to test CSS colors in a unit test.',
@@ -1093,7 +1093,7 @@ export const week8Lessons: DayLesson[] = [
       exercise: {
         type: 'choice',
         prompt: 'Elige la opción correcta para decir que algo NO es necesario: "The script runs automatically, so you ___ click the button manually."',
-        promptEs: 'Elige la opción correcta para decir que algo NO es necesario: "El script se ejecuta automáticamente, así que tú ___ hacer clic en el botón manualmente."',
+        promptEs: 'Elige la opción correcta para decir que algo NO es necesario: "El script se ejecuta automáticamente, así que ___ hacer clic en el botón manualmente."',
         options: ["don't have to", 'must to not', "haven't to", 'not have to'],
         answer: "don't have to",
         feedbackEs:
@@ -1114,11 +1114,11 @@ export const week8Lessons: DayLesson[] = [
       sentences: [
         {
           en: 'Last night, my roommates and I decided to watch a science fiction movie after a tiring week.',
-          es: 'Anoche, mis compañeros de piso y yo decidimos ver una película de ciencia ficción después de una semana agotadora.',
+          es: 'Anoche, mis compañeros de cuarto y yo decidimos ver una película de ciencia ficción después de una semana agotadora.',
         },
         {
           en: 'We picked a space mystery with great reviews, so everyone felt excited before pressing play.',
-          es: 'Elegimos un misterio espacial con excelentes reseñas, así que todos nos sentimos emocionados antes de darle play.',
+          es: 'Elegimos una historia de misterio ambientada en el espacio con excelentes reseñas, así que todos nos sentimos emocionados antes de darle play.',
         },
         {
           en: 'The opening scene was visually stunning, and the soundtrack was genuinely thrilling.',
@@ -1130,19 +1130,19 @@ export const week8Lessons: DayLesson[] = [
         },
         {
           en: 'My roommate Diego looked bored and checked his phone twice, while I felt slightly confused about the timeline.',
-          es: 'Mi compañero Diego parecía aburrido y revisó su teléfono dos veces, mientras yo me sentía un poco confundido con el orden de los acontecimientos.',
+          es: 'Mi compañero de cuarto Diego parecía aburrido y revisó su teléfono dos veces, mientras yo me sentía un poco confundido con el orden de los acontecimientos.',
         },
         {
           en: 'Luckily, the final thirty minutes were surprisingly gripping and answered every major question.',
-          es: 'Por suerte, los últimos treinta minutos fueron sorprendentemente atrapantes y respondieron cada pregunta principal.',
+          es: 'Por suerte, los últimos treinta minutos fueron mucho más emocionantes de lo que esperábamos y aclararon las dudas más importantes.',
         },
         {
           en: 'We were all amazed by the plot twist at the end and kept discussing it over popcorn.',
-          es: 'Todos quedamos asombrados por el giro de la trama al final y seguimos comentándolo comiendo palomitas.',
+          es: 'Todos quedamos asombrados por el giro de la trama al final y seguimos comentándolo mientras comíamos palomitas.',
         },
         {
           en: 'Even Diego admitted the movie was not boring at all once the mystery clicked together.',
-          es: 'Incluso Diego admitió que la película no era nada aburrida una vez que el misterio encajó.',
+          es: 'Incluso Diego admitió que la película no era nada aburrida cuando todo el misterio cobró sentido.',
         },
         {
           en: 'I felt relaxed and happy afterward, and I would recommend it to anyone who enjoys clever stories.',
@@ -1170,7 +1170,7 @@ export const week8Lessons: DayLesson[] = [
         },
         {
           term: 'gripping',
-          translation: 'atrapante / absorbente',
+          translation: 'que te mantiene en suspenso / que te engancha',
           pronunciation: 'GRÍ-ping',
           usage: 'Adjetivo terminado en -ing muy expresivo para una historia que no te deja apartar la vista.',
         },
@@ -1191,27 +1191,27 @@ export const week8Lessons: DayLesson[] = [
     shadowing: [
       {
         en: 'My roommates and I decided to watch a science fiction movie after a tiring week.',
-        es: 'Mis compañeros de piso y yo decidimos ver una película de ciencia ficción después de una semana agotadora.',
+        es: 'Mis compañeros de cuarto y yo decidimos ver una película de ciencia ficción después de una semana agotadora.',
         pronunciationTip: 'Pronuncia "tiring" con diptongo claro (TÁI-ring) y "decided" en tres sílabas (di-SÁI-did).',
       },
       {
         en: 'During the middle act, however, the plot became confusing because too many characters appeared at once.',
         es: 'Sin embargo, en la parte central la trama se volvió confusa porque aparecieron demasiados personajes a la vez.',
-        pronunciationTip: 'En "confusing" la "s" suena vibrante como "z" (kon-FIÚ-zing) y en "characters" la "ch" suena "k".',
+        pronunciationTip: 'En "confusing" la "s" suena como una "z" inglesa, con vibración en la garganta (kon-FIÚ-zing) y en "characters" la "ch" suena "k".',
       },
       {
         en: 'My roommate Diego looked bored and checked his phone twice, while I felt slightly confused about the timeline.',
-        es: 'Mi compañero Diego parecía aburrido y revisó su teléfono dos veces, mientras yo me sentía un poco confundido con el orden de los acontecimientos.',
+        es: 'Mi compañero de cuarto Diego parecía aburrido y revisó su teléfono dos veces, mientras yo me sentía un poco confundido con el orden de los acontecimientos.',
         pronunciationTip: 'Distingue "bored" (una sola sílaba: bord) de "boring" (BÓ-ring).',
       },
       {
         en: 'We were all amazed by the plot twist at the end and kept discussing it over popcorn.',
-        es: 'Todos quedamos asombrados por el giro de la trama al final y seguimos comentándolo comiendo palomitas.',
+        es: 'Todos quedamos asombrados por el giro de la trama al final y seguimos comentándolo mientras comíamos palomitas.',
         pronunciationTip: 'En "amazed" la terminación "-ed" suena como una "d" suave sin sílaba extra: a-MÉIZD.',
       },
       {
         en: 'Even Diego admitted the movie was not boring at all once the mystery clicked together.',
-        es: 'Incluso Diego admitió que la película no era nada aburrida una vez que el misterio encajó.',
+        es: 'Incluso Diego admitió que la película no era nada aburrida cuando todo el misterio cobró sentido.',
         pronunciationTip: 'Enlaza "not boring at all" con fluidez: "at all" suena casi como "a-DÓL".',
       },
     ],
@@ -1222,12 +1222,12 @@ export const week8Lessons: DayLesson[] = [
         questionEs: '¿Por qué todos se sintieron emocionados antes de darle play?',
         hintEs: 'Mira la segunda oración sobre el género y las reseñas.',
         sampleAnswer: 'Everyone felt excited because they picked a space mystery with great reviews.',
-        sampleAnswerEs: 'Todos se sintieron emocionados porque eligieron un misterio espacial con excelentes reseñas.',
+        sampleAnswerEs: 'Todos se sintieron emocionados porque eligieron una historia de misterio ambientada en el espacio con excelentes reseñas.',
       },
       {
         id: 'q2',
         question: 'Why did the middle act of the movie become confusing?',
-        questionEs: '¿Por qué el acto intermedio de la película se volvió confuso?',
+        questionEs: '¿Por qué la parte central de la película se volvió confusa?',
         hintEs: 'Busca la causa mencionada en la cuarta oración.',
         sampleAnswer: 'The plot became confusing because too many characters appeared at once.',
         sampleAnswerEs: 'La trama se volvió confusa porque aparecieron demasiados personajes a la vez.',
@@ -1235,7 +1235,7 @@ export const week8Lessons: DayLesson[] = [
       {
         id: 'q3',
         question: 'How did Diego react during the middle of the movie?',
-        questionEs: '¿Cómo reaccionó Diego durante la mitad de la película?',
+        questionEs: '¿Cómo reaccionó Diego en la parte intermedia de la película?',
         hintEs: 'Fíjate en la quinta oración sobre el teléfono de Diego.',
         sampleAnswer: 'Diego looked bored and checked his phone twice.',
         sampleAnswerEs: 'Diego parecía aburrido y revisó su teléfono dos veces.',
@@ -1244,9 +1244,9 @@ export const week8Lessons: DayLesson[] = [
         id: 'q4',
         question: 'What changed their opinion by the end of the film?',
         questionEs: '¿Qué cambió su opinión hacia el final de la película?',
-        hintEs: 'Lee la sexta y séptima oración sobre los últimos treinta minutos.',
+        hintEs: 'Lee la sexta y séptima oraciones sobre los últimos treinta minutos.',
         sampleAnswer: 'The final thirty minutes were gripping, answered every major question, and ended with an amazing plot twist.',
-        sampleAnswerEs: 'Los últimos treinta minutos fueron atrapantes, respondieron cada pregunta principal y terminaron con un giro de trama asombroso.',
+        sampleAnswerEs: 'Los últimos treinta minutos nos mantuvieron en suspenso, aclararon las dudas más importantes y terminaron con un giro inesperado en la trama.',
       },
     ],
     personalization: [
@@ -1269,7 +1269,7 @@ export const week8Lessons: DayLesson[] = [
         template: 'I was really amazed when ___ because ___.',
         instructionEs: 'Cuenta un momento reciente (en una película, serie o proyecto) que te dejó asombrado.',
         example: 'I was really amazed when my first game prototype worked because I built the physics engine from scratch.',
-        exampleEs: 'Quedé realmente asombrado cuando funcionó mi primer prototipo de videojuego porque construí el motor de físicas desde cero.',
+        exampleEs: 'Quedé realmente asombrado cuando funcionó mi primer prototipo de videojuego porque construí el motor de física desde cero.',
       },
     ],
     speaking: {
@@ -1286,9 +1286,9 @@ export const week8Lessons: DayLesson[] = [
         'How you felt at the end and whether you recommend it',
       ],
       guidingPointsEs: [
-        'Título, género y por qué te sentías emocionado por verla',
+        'Título, género y por qué tenías tantas ganas de verla',
         'Qué parte fue emocionante, interesante o sorprendente',
-        'Si algún momento se sintió confuso o aburrido',
+        'Si hubo alguna parte confusa o aburrida',
         'Cómo te sentiste al final y si la recomiendas',
       ],
     },
@@ -1334,15 +1334,15 @@ export const week8Lessons: DayLesson[] = [
       sentences: [
         {
           en: 'Six months ago, I could only run my web projects locally on my own laptop.',
-          es: 'Hace seis meses solo podía ejecutar mis proyectos web de forma local en mi propia computadora portátil.',
+          es: 'Hace seis meses solo podía ejecutar mis proyectos web en local, en mi propia computadora.',
         },
         {
           en: 'I could build clean HTML pages, but I could not configure a live server or a custom domain.',
-          es: 'Podía construir páginas HTML limpias, pero no podía configurar un servidor accesible desde Internet ni un dominio personalizado.',
+          es: 'Podía crear páginas HTML con código bien organizado, pero no podía configurar un servidor accesible desde Internet ni un dominio personalizado.',
         },
         {
           en: 'This weekend, I finally decided to deploy my study timer app so anyone could open it online.',
-          es: 'Este fin de semana finalmente decidí desplegar mi app de temporizador de estudio para que cualquiera pudiera abrirla en línea.',
+          es: 'Este fin de semana finalmente decidí desplegar mi app que mide el tiempo de estudio para que cualquiera pudiera abrirla en línea.',
         },
         {
           en: 'First, I pushed my repository to GitHub and connected it to a free cloud hosting platform.',
@@ -1354,19 +1354,19 @@ export const week8Lessons: DayLesson[] = [
         },
         {
           en: 'I messaged my more experienced friend Marco and asked, "Could you check my build log for two minutes?"',
-          es: 'Le escribí a mi amigo Marco, que tiene más experiencia y le pregunté: "¿Podrías revisar mi registro de compilación dos minutos?"',
+          es: 'Le escribí a mi amigo Marco, que tiene más experiencia, y le pregunté: "¿Podrías dedicar dos minutos a revisar mi registro de compilación?"',
         },
         {
           en: 'He spotted the typo right away and said, "Could you add the missing key and trigger a fresh build?"',
-          es: 'Él detectó el error de escritura de inmediato y dijo: "¿Podrías agregar la clave que falta y lanzar una compilación nueva?"',
+          es: 'Él detectó el error de tipeo de inmediato y dijo: "¿Podrías agregar la clave que falta y lanzar una compilación nueva?"',
         },
         {
           en: 'Three minutes later, the public link loaded smoothly on both my laptop and my phone.',
-          es: 'Tres minutos después, el enlace público cargó sin problemas tanto en mi portátil como en mi teléfono.',
+          es: 'Tres minutos después, el enlace público se abrió sin problemas tanto en mi portátil como en mi teléfono.',
         },
         {
           en: 'Sharing a real live URL with my classmates felt like a huge milestone in my learning journey.',
-          es: 'Compartir una URL real en producción con mis compañeros se sintió como un gran hito en mi camino de aprendizaje.',
+          es: 'Compartir una URL real en producción con mis compañeros fue un gran logro en mi aprendizaje.',
         },
       ],
       glossary: [
@@ -1374,7 +1374,7 @@ export const week8Lessons: DayLesson[] = [
           term: 'locally',
           translation: 'de forma local (en tu propia computadora)',
           pronunciation: 'LÓU-ka-li',
-          usage: 'En desarrollo web indica que la app solo corre en tu máquina (localhost) y aún no está en internet.',
+          usage: 'En desarrollo web indica que la app solo se ejecuta en tu computadora (localhost) y aún no está en internet.',
         },
         {
           term: 'deploy',
@@ -1386,7 +1386,7 @@ export const week8Lessons: DayLesson[] = [
           term: 'cloud hosting',
           translation: 'alojamiento en la nube',
           pronunciation: 'kláud JÓUS-ting',
-          usage: 'Servicio en línea (como Vercel, Netlify o Render) donde vive tu sitio o API en internet.',
+          usage: 'Servicio en línea (como Vercel, Netlify o Render) donde alojas tu sitio o API para que esté disponible en internet.',
         },
         {
           term: 'environment variable',
@@ -1396,7 +1396,7 @@ export const week8Lessons: DayLesson[] = [
         },
         {
           term: 'typo',
-          translation: 'error de escritura / errata',
+          translation: 'error de tipeo / errata',
           pronunciation: 'TÁI-pou',
           usage: 'Forma corta y muy común de "typographical error", frecuente en nombres de variables o comandos.',
         },
@@ -1411,12 +1411,12 @@ export const week8Lessons: DayLesson[] = [
     shadowing: [
       {
         en: 'Six months ago, I could only run my web projects locally on my own laptop.',
-        es: 'Hace seis meses solo podía ejecutar mis proyectos web de forma local en mi propia computadora portátil.',
+        es: 'Hace seis meses solo podía ejecutar mis proyectos web en local, en mi propia computadora.',
         pronunciationTip: 'En "could" la "l" es completamente muda: kud (suena corto, nunca "kuld").',
       },
       {
         en: 'I could build clean HTML pages, but I could not configure a live server or a custom domain.',
-        es: 'Podía construir páginas HTML limpias, pero no podía configurar un servidor accesible desde Internet ni un dominio personalizado.',
+        es: 'Podía crear páginas HTML con código bien organizado, pero no podía configurar un servidor accesible desde Internet ni un dominio personalizado.',
         pronunciationTip: 'En "build" la "u" es muda (bild) y en "domain" el acento va al final: do-MÉIN.',
       },
       {
@@ -1426,12 +1426,12 @@ export const week8Lessons: DayLesson[] = [
       },
       {
         en: 'Could you check my build log for two minutes?',
-        es: '¿Podrías revisar mi registro de compilación dos minutos?',
+        es: '¿Podrías dedicar dos minutos a revisar mi registro de compilación?',
         pronunciationTip: 'En habla natural "Could you" se une suavemente como "KU-dyu", ideal para sonar cortés y fluido.',
       },
       {
         en: 'Sharing a real live URL with my classmates felt like a huge milestone in my learning journey.',
-        es: 'Compartir una URL real en producción con mis compañeros se sintió como un gran hito en mi camino de aprendizaje.',
+        es: 'Compartir una URL real en producción con mis compañeros fue un gran logro en mi aprendizaje.',
         pronunciationTip: 'Deletrea "URL" claramente en inglés: "iu-ar-el", y pronuncia "huge" con "j" suave y "iu": jiúdy.',
       },
     ],
@@ -1442,7 +1442,7 @@ export const week8Lessons: DayLesson[] = [
         questionEs: '¿Qué podía hacer quien habla hace seis meses y qué no podía hacer todavía?',
         hintEs: 'Lee las dos primeras oraciones para ver el contraste.',
         sampleAnswer: 'Six months ago, they could build clean HTML pages and run projects locally, but they could not configure a live server or a custom domain.',
-        sampleAnswerEs: 'Hace seis meses podía construir páginas HTML limpias y ejecutar proyectos localmente, pero no podía configurar un servidor accesible desde Internet ni un dominio personalizado.',
+        sampleAnswerEs: 'Hace seis meses podía crear páginas HTML con código bien organizado y ejecutar proyectos en local, pero no podía configurar un servidor accesible desde Internet ni un dominio personalizado.',
       },
       {
         id: 'q2',
@@ -1458,7 +1458,7 @@ export const week8Lessons: DayLesson[] = [
         questionEs: '¿Cómo le pidió ayuda a Marco de forma educada?',
         hintEs: 'Busca la pregunta directa con "Could you..." en la sexta oración.',
         sampleAnswer: 'The speaker asked, "Could you check my build log for two minutes?"',
-        sampleAnswerEs: 'Le preguntó: "¿Podrías revisar mi registro de compilación dos minutos?"',
+        sampleAnswerEs: 'Le preguntó: "¿Podrías dedicar dos minutos a revisar mi registro de compilación?"',
       },
       {
         id: 'q4',
@@ -1466,7 +1466,7 @@ export const week8Lessons: DayLesson[] = [
         questionEs: '¿Cómo ayudó Marco a resolver el problema?',
         hintEs: 'Mira la séptima oración para ver qué encontró Marco.',
         sampleAnswer: 'Marco spotted the typo right away and suggested adding the missing key and triggering a fresh build.',
-        sampleAnswerEs: 'Marco detectó el error de escritura de inmediato y sugirió agregar la clave faltante y lanzar una compilación nueva.',
+        sampleAnswerEs: 'Marco detectó el error de tipeo de inmediato y sugirió agregar la clave que faltaba y lanzar una compilación nueva.',
       },
     ],
     personalization: [
@@ -1475,14 +1475,14 @@ export const week8Lessons: DayLesson[] = [
         template: 'A year ago, I could not ___, but now I can ___.',
         instructionEs: 'Usa "could not" para mostrar una habilidad técnica que antes no tenías y hoy sí.',
         example: 'A year ago, I could not use Git branches comfortably, but now I can manage pull requests on my own.',
-        exampleEs: 'Hace un año no podía usar ramas de Git con comodidad, pero ahora puedo gestionar pull requests por mi cuenta.',
+        exampleEs: 'Hace un año no podía manejar bien las ramas de Git, pero ahora puedo gestionar pull requests por mi cuenta.',
       },
       {
         id: 'p2',
         template: 'Could you please ___ when you have a moment?',
         instructionEs: 'Practica una petición educada con "Could you" como la que harías a un compañero o mentor.',
         example: 'Could you please test my live portfolio link on your phone when you have a moment?',
-        exampleEs: '¿Podrías probar el enlace en vivo de mi portafolio en tu teléfono cuando tengas un momento, por favor?',
+        exampleEs: '¿Podrías probar el enlace a mi portafolio en línea en tu teléfono cuando tengas un momento, por favor?',
       },
       {
         id: 'p3',
@@ -1506,9 +1506,9 @@ export const week8Lessons: DayLesson[] = [
         'Two polite requests with "Could you...?" for a teammate or mentor',
       ],
       guidingPointsEs: [
-        'Una habilidad de programación que ya podías hacer hace seis meses',
+        'Algo de programación que ya podías hacer hace seis meses',
         'Una cosa que no podías hacer en ese entonces (como desplegar o probar)',
-        'Un proyecto paralelo real o planeado que quieras publicar en línea',
+        'Un proyecto personal que ya tengas o estés planeando y que quieras publicar en internet',
         'Dos peticiones educadas con "Could you...?" para un compañero o mentor',
       ],
     },

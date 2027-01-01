@@ -14,39 +14,39 @@ export const week6Lessons: DayLesson[] = [
       sentences: [
         {
           en: 'Last weekend was surprisingly peaceful, and I really needed that break after a busy week of classes.',
-          es: 'El fin de semana pasado fue sorprendentemente tranquilo, y de verdad necesitaba ese descanso después de una semana de muchas clases.',
+          es: 'El fin de semana pasado fue más tranquilo de lo que esperaba, y de verdad necesitaba ese descanso después de una semana llena de clases.',
         },
         {
           en: 'On Saturday morning, the weather was cool and bright, so my neighborhood felt calm and welcoming.',
-          es: 'El sábado por la mañana el clima estuvo fresco y luminoso, así que mi vecindario se sintió tranquilo y acogedor.',
+          es: 'El sábado por la mañana hacía fresco y había sol, así que mi barrio se sentía tranquilo y acogedor.',
         },
         {
           en: 'My parents were in town for two days, and we were all happy to share a long breakfast together.',
-          es: 'Mis padres estuvieron en la ciudad durante dos días, y todos estuvimos felices de compartir un desayuno sin prisas.',
+          es: 'Mis padres estuvieron en la ciudad durante dos días, y todos estábamos contentos de compartir un desayuno sin prisas.',
         },
         {
           en: 'The fresh fruit and homemade pancakes were delicious, and the coffee was stronger than usual.',
-          es: 'La fruta fresca y los panqueques caseros estuvieron deliciosos, y el café estaba más fuerte de lo normal.',
+          es: 'La fruta fresca y los panqueques caseros estaban deliciosos, y el café estaba más fuerte de lo normal.',
         },
         {
           en: 'In the afternoon, the central park was crowded with families, runners, and musicians playing acoustic guitars.',
-          es: 'Por la tarde, el parque central estuvo lleno de familias, corredores y músicos tocando guitarras acústicas.',
+          es: 'Por la tarde, el parque central estaba lleno de familias, corredores y músicos tocando guitarras acústicas.',
         },
         {
           en: 'We were outside for almost three hours, and nobody was stressed about phones or deadlines.',
-          es: 'Estuvimos afuera durante casi tres horas, y nadie estuvo estresado por teléfonos o fechas límite.',
+          es: 'Estuvimos afuera durante casi tres horas, y nadie estaba preocupado por el celular ni los plazos de entrega.',
         },
         {
           en: 'On Sunday morning, my desk was finally tidy because I organized my notes and backpack early.',
-          es: 'El domingo por la mañana mi escritorio por fin estaba ordenado porque organicé mis apuntes y mi mochila temprano.',
+          es: 'El domingo por la mañana mi escritorio por fin estaba ordenado porque organicé mis apuntes y mi mochila a primera hora.',
         },
         {
           en: 'The movie we watched at night was funny, though the ending was a little predictable.',
-          es: 'La película que vimos por la noche estuvo graciosa, aunque el final fue un poco predecible.',
+          es: 'La película que vimos por la noche fue divertida, aunque el final fue un poco predecible.',
         },
         {
           en: 'By Monday morning, my energy was back, and I was ready for a new month of learning.',
-          es: 'Para el lunes por la mañana mi energía había vuelto y yo estaba listo para un nuevo mes de aprendizaje.',
+          es: 'El lunes por la mañana ya había recuperado la energía y yo estaba listo para un nuevo mes de aprendizaje.',
         },
       ],
       glossary: [
@@ -91,27 +91,27 @@ export const week6Lessons: DayLesson[] = [
     shadowing: [
       {
         en: 'Last weekend was surprisingly peaceful, and I really needed that break.',
-        es: 'El fin de semana pasado fue sorprendentemente tranquilo, y de verdad necesitaba ese descanso.',
+        es: 'El fin de semana pasado fue más tranquilo de lo que esperaba, y de verdad necesitaba ese descanso.',
         pronunciationTip: 'En "was", la "s" vibra suave como /z/ (uóz) y en "peaceful" alarga la "i": PÍS-ful.',
       },
       {
         en: 'My parents were in town for two days, and we were all happy.',
-        es: 'Mis padres estuvieron en la ciudad durante dos días, y todos estuvimos felices.',
+        es: 'Mis padres estuvieron en la ciudad durante dos días, y todos estábamos contentos.',
         pronunciationTip: 'Pronuncia "were" como "uér" corto, sin abrir demasiado la boca; enlaza "were in" como "ué-rin".',
       },
       {
         en: 'The central park was crowded with families, runners, and musicians.',
-        es: 'El parque central estuvo lleno de familias, corredores y músicos.',
+        es: 'El parque central estaba lleno de familias, corredores y músicos.',
         pronunciationTip: 'En "crowded" marca las dos sílabas (KRÁU-ded) porque la raíz termina en sonido /d/.',
       },
       {
         en: 'Nobody was stressed about phones or deadlines.',
-        es: 'Nadie estuvo estresado por teléfonos o fechas límite.',
+        es: 'Nadie estaba preocupado por el celular ni los plazos de entrega.',
         pronunciationTip: 'En "stressed" la terminación "-ed" suena como /t/ (strést); enlázala con "about": "strés-ta-báut".',
       },
       {
         en: 'By Monday morning, my energy was back, and I was ready for a new month.',
-        es: 'Para el lunes por la mañana mi energía había vuelto y yo estaba listo para un nuevo mes.',
+        es: 'El lunes por la mañana ya había recuperado la energía y yo estaba listo para un nuevo mes.',
         pronunciationTip: 'Mantén ritmo fluido en "was ready" reduciendo "was" a un sonido suave "uəz RÉ-di".',
       },
     ],
@@ -120,17 +120,17 @@ export const week6Lessons: DayLesson[] = [
         id: 'q1',
         question: 'Why did the speaker really need a peaceful weekend?',
         questionEs: '¿Por qué necesitaba de verdad el hablante un fin de semana tranquilo?',
-        hintEs: 'Revisa la primera oración para ver cómo estuvo la semana anterior.',
+        hintEs: 'Fíjate en la primera oración: ¿qué cuenta sobre la semana de clases?',
         sampleAnswer: 'The speaker really needed a break after a busy week of classes.',
-        sampleAnswerEs: 'El hablante de verdad necesitaba un descanso después de una semana de muchas clases.',
+        sampleAnswerEs: 'El hablante de verdad necesitaba un descanso después de una semana llena de clases.',
       },
       {
         id: 'q2',
         question: 'Who visited the speaker on Saturday, and what did they eat for breakfast?',
-        questionEs: '¿Quién visitó al hablante el sábado y qué comieron en el desayuno?',
+        questionEs: '¿Quién visitó al hablante el sábado y qué desayunaron?',
         hintEs: 'Mira las oraciones tres y cuatro sobre su familia y el desayuno.',
         sampleAnswer: 'The speaker’s parents were in town, and they had fresh fruit, homemade pancakes, and strong coffee.',
-        sampleAnswerEs: 'Los padres del hablante estuvieron en la ciudad, y comieron fruta fresca, panqueques caseros y café fuerte.',
+        sampleAnswerEs: 'Los padres del hablante estuvieron en la ciudad, y desayunaron fruta fresca y panqueques caseros con café fuerte.',
       },
       {
         id: 'q3',
@@ -138,7 +138,7 @@ export const week6Lessons: DayLesson[] = [
         questionEs: '¿Cómo estuvo el parque central por la tarde?',
         hintEs: 'Busca la palabra que describe cuánta gente había y quiénes estaban ahí.',
         sampleAnswer: 'The central park was crowded with families, runners, and musicians playing acoustic guitars.',
-        sampleAnswerEs: 'El parque central estuvo lleno de familias, corredores y músicos tocando guitarras acústicas.',
+        sampleAnswerEs: 'El parque central estaba lleno de familias, corredores y músicos tocando guitarras acústicas.',
       },
       {
         id: 'q4',
@@ -146,7 +146,7 @@ export const week6Lessons: DayLesson[] = [
         questionEs: '¿Por qué estaba ordenado el escritorio del hablante el domingo por la mañana?',
         hintEs: 'Lee la séptima oración donde menciona sus apuntes y mochila.',
         sampleAnswer: 'The desk was tidy because the speaker organized their notes and backpack early.',
-        sampleAnswerEs: 'El escritorio estaba ordenado porque el hablante organizó sus apuntes y su mochila temprano.',
+        sampleAnswerEs: 'El escritorio estaba ordenado porque el hablante organizó sus apuntes y su mochila a primera hora.',
       },
     ],
     personalization: [
@@ -162,7 +162,7 @@ export const week6Lessons: DayLesson[] = [
         template: 'On Saturday, I was at ___ with ___, and the weather was ___.',
         instructionEs: 'Cuenta dónde estuviste el sábado, con quién y cómo estuvo el clima.',
         example: 'On Saturday, I was at a coffee shop with two coding friends, and the weather was sunny.',
-        exampleEs: 'El sábado estuve en una cafetería con dos amigos de programación, y el clima estuvo soleado.',
+        exampleEs: 'El sábado estuve en una cafetería con dos amigos con los que programo, y hacía sol.',
       },
       {
         id: 'p3',
@@ -175,7 +175,7 @@ export const week6Lessons: DayLesson[] = [
     speaking: {
       title: 'Recapping My Last Weekend',
       promptEs:
-        "Habla durante 90 segundos sobre cómo te fue el fin de semana pasado usando \"was\" y \"were\". Describe el tiempo que hacía, los lugares que visitaste, las personas con quienes estuviste y cómo te sentías al llegar la noche del domingo.",
+        "Habla durante 90 segundos sobre cómo te fue el fin de semana pasado usando \"was\" y \"were\". Describe el clima, los lugares que visitaste, las personas con quienes estuviste y cómo te sentías el domingo por la noche.",
       promptEn:
         'Speak for 90 seconds about how your last weekend went using "was" and "were". Describe the weather, the places you visited, the people you were with, and how you felt by Sunday night.',
       durationSeconds: 90,
@@ -186,10 +186,10 @@ export const week6Lessons: DayLesson[] = [
         'How ready you were on Sunday night for Monday',
       ],
       guidingPointsEs: [
-        'Ambiente general del fin de semana (fue tranquilo / ocupado)',
+        'Ambiente general del fin de semana (fue tranquilo / movido)',
         'Clima y lugares del sábado',
         'Personas con las que estuviste y comida que disfrutaste',
-        'Qué tan listo estabas el domingo por la noche para el lunes',
+        'Qué tan preparado estabas para el lunes al terminar el domingo',
       ],
     },
     grammar: {
@@ -199,7 +199,7 @@ export const week6Lessons: DayLesson[] = [
       examples: [
         {
           en: 'Last weekend was surprisingly peaceful.',
-          es: 'El fin de semana pasado fue sorprendentemente tranquilo.',
+          es: 'El fin de semana pasado fue más tranquilo de lo que esperaba.',
         },
         {
           en: 'My parents were in town for two days.',
@@ -207,7 +207,7 @@ export const week6Lessons: DayLesson[] = [
         },
         {
           en: 'Nobody was stressed about phones or deadlines.',
-          es: 'Nadie estuvo estresado por teléfonos o fechas límite.',
+          es: 'Nadie estaba preocupado por el celular ni los plazos de entrega.',
         },
       ],
       exercise: {
@@ -229,12 +229,12 @@ export const week6Lessons: DayLesson[] = [
     level: 'A2',
     category: 'software',
     title: 'My First Daily Standup Update',
-    topicEs: 'Dar tu reporte diario en un Daily Standup',
+    topicEs: 'Contar tus avances en la reunión diaria del equipo',
     reading: {
       sentences: [
         {
           en: 'Yesterday morning, I joined my first real daily standup meeting with our student web team.',
-          es: 'Ayer por la mañana me uní a mi primera reunión diaria de seguimiento con nuestro equipo estudiantil web.',
+          es: 'Ayer por la mañana participé en mi primera reunión diaria de verdad con nuestro equipo universitario de desarrollo web.',
         },
         {
           en: 'Before the call started, I checked my commit history and prepared three short bullet points.',
@@ -242,7 +242,7 @@ export const week6Lessons: DayLesson[] = [
         },
         {
           en: 'When my turn arrived, I smiled at the camera and shared my progress clearly.',
-          es: 'Cuando llegó mi turno, sonreí a la cámara y compartí mi avance con claridad.',
+          es: 'Cuando llegó mi turno, sonreí a la cámara y conté claramente cómo iba mi trabajo.',
         },
         {
           en: 'I explained that I finished the login form layout and updated two CSS files on Monday.',
@@ -250,11 +250,11 @@ export const week6Lessons: DayLesson[] = [
         },
         {
           en: 'I also tested the password validation on mobile screens and fixed a small alignment issue.',
-          es: 'También probé la validación de contraseñas en pantallas móviles y corregí un pequeño problema de alineación.',
+          es: 'También probé la validación de contraseñas en pantallas de celular y corregí un pequeño problema de alineación.',
         },
         {
           en: 'Then I mentioned my main blocker: the staging API returned a timeout error during my tests.',
-          es: 'Luego mencioné mi principal obstáculo: la API de pruebas devolvió un error de tiempo de espera durante mis pruebas.',
+          es: 'Luego mencioné lo que más me frenaba: la API de staging dio un error porque se agotó el tiempo de espera durante mis pruebas.',
         },
         {
           en: 'Our backend teammate listened carefully and offered to review the server logs right after the call.',
@@ -262,11 +262,11 @@ export const week6Lessons: DayLesson[] = [
         },
         {
           en: 'The entire meeting lasted only twelve minutes, and everyone stayed focused on real tasks.',
-          es: 'Toda la reunión duró solo doce minutos, y todos se mantuvieron enfocados en tareas reales.',
+          es: 'Toda la reunión duró solo doce minutos, y todos se mantuvieron enfocados en las tareas concretas.',
         },
         {
           en: 'After we ended the call, I felt proud because my first update sounded organized and professional.',
-          es: 'Después de terminar la llamada, me sentí orgulloso porque mi primer reporte sonó organizado y profesional.',
+          es: 'Después de terminar la llamada, me sentí orgulloso porque mi primer informe de avances estuvo bien organizado y sonó profesional.',
         },
       ],
       glossary: [
@@ -280,13 +280,13 @@ export const week6Lessons: DayLesson[] = [
           term: 'bullet points',
           translation: 'viñetas / puntos clave',
           pronunciation: 'BÚ-let póints',
-          usage: 'Lista corta de ideas que te ayuda a hablar con estructura en una reunión.',
+          usage: 'Son puntos breves que te ayudan a ordenar lo que vas a decir en una reunión.',
         },
         {
           term: 'alignment',
           translation: 'alineación',
           pronunciation: 'a-LÁIN-ment',
-          usage: 'Posición visual ordenada de botones, textos o columnas en una interfaz.',
+          usage: 'Cómo quedan colocados unos respecto a otros los botones, textos o columnas de una interfaz.',
         },
         {
           term: 'blocker',
@@ -321,12 +321,12 @@ export const week6Lessons: DayLesson[] = [
       },
       {
         en: 'I tested the password validation on mobile screens and fixed a small alignment issue.',
-        es: 'Probé la validación de contraseñas en pantallas móviles y corregí un pequeño problema de alineación.',
+        es: 'Probé la validación de contraseñas en pantallas de celular y corregí un pequeño problema de alineación.',
         pronunciationTip: '"Tested" suena TÉS-ted (/id/), mientras "fixed" suena en una sola sílaba: fíkst (/t/).',
       },
       {
         en: 'Then I mentioned my main blocker: the staging API returned a timeout error.',
-        es: 'Luego mencioné mi principal obstáculo: la API de pruebas devolvió un error de tiempo de espera.',
+        es: 'Luego mencioné lo que más me frenaba: la API de staging dio un error porque se agotó el tiempo de espera.',
         pronunciationTip: 'En "mentioned" y "returned" el final "-ed" suena como /d/ suave, nunca como sílaba extra "-ed".',
       },
       {
@@ -350,15 +350,15 @@ export const week6Lessons: DayLesson[] = [
         questionEs: '¿Qué tareas de frontend completó el hablante antes de la reunión?',
         hintEs: 'Mira las oraciones cuatro y cinco sobre el formulario, CSS y pruebas móviles.',
         sampleAnswer: 'They finished the login form layout, updated two CSS files, tested password validation on mobile screens, and fixed a small alignment issue.',
-        sampleAnswerEs: 'Terminó el diseño del formulario de inicio de sesión, actualizó dos archivos CSS, probó la validación de contraseñas en pantallas móviles y corrigió un pequeño problema de alineación.',
+        sampleAnswerEs: 'Terminó el diseño del formulario de inicio de sesión, actualizó dos archivos CSS, probó la validación de contraseñas en pantallas de celular y corrigió un pequeño problema de alineación.',
       },
       {
         id: 'q3',
         question: 'What blocker did the speaker share with the team?',
-        questionEs: '¿Qué bloqueo compartió el hablante con el equipo?',
+        questionEs: '¿Qué problema le comentó al equipo?',
         hintEs: 'Busca la palabra "blocker" en la sexta oración.',
         sampleAnswer: 'The staging API returned a timeout error during their tests.',
-        sampleAnswerEs: 'La API de pruebas devolvió un error de tiempo de espera durante sus pruebas.',
+        sampleAnswerEs: 'La API de staging dio un error porque se agotó el tiempo de espera durante sus pruebas.',
       },
       {
         id: 'q4',
@@ -382,14 +382,14 @@ export const week6Lessons: DayLesson[] = [
         template: 'During my tests, I fixed ___ and checked ___.',
         instructionEs: 'Cuenta un error que corregiste y algo que verificaste recientemente en código.',
         example: 'During my tests, I fixed a broken button style and checked the console warnings.',
-        exampleEs: 'Durante mis pruebas, corregí un estilo de botón roto y revisé las advertencias de la consola.',
+        exampleEs: 'Durante mis pruebas, corregí un problema con el estilo de un botón y revisé las advertencias de la consola.',
       },
       {
         id: 'p3',
         template: 'My main blocker was that ___ returned ___.',
         instructionEs: 'Practica cómo reportar un bloqueo técnico de manera breve y directa.',
         example: 'My main blocker was that the local database returned a connection error.',
-        exampleEs: 'Mi bloqueo principal fue que la base de datos local devolvió un error de conexión.',
+        exampleEs: 'Lo que más me frenó fue que la base de datos local devolvió un error de conexión.',
       },
     ],
     speaking: {
@@ -409,7 +409,7 @@ export const week6Lessons: DayLesson[] = [
         'Saludo y breve resumen del trabajo de ayer',
         'Archivos o funciones específicas que terminaste y probaste',
         'Un bloqueo o pregunta técnica para el equipo',
-        'Tu enfoque principal justo después del standup',
+        'En qué te vas a concentrar al terminar la reunión',
       ],
     },
     grammar: {
@@ -449,7 +449,7 @@ export const week6Lessons: DayLesson[] = [
     level: 'A2',
     category: 'everyday',
     title: 'An Unexpected Rainstorm',
-    topicEs: 'Contar una anécdota inesperada del día',
+    topicEs: 'Contar una anécdota sobre algo inesperado',
     reading: {
       sentences: [
         {
@@ -462,11 +462,11 @@ export const week6Lessons: DayLesson[] = [
         },
         {
           en: 'Two hours later, I came out of the building and saw dark gray clouds covering the entire campus.',
-          es: 'Dos horas después salí del edificio y vi nubes gris oscuro cubriendo todo el campus.',
+          es: 'Dos horas después salí del edificio y vi nubes de color gris oscuro que cubrían todo el campus.',
         },
         {
           en: 'Suddenly, heavy rain started falling, and strong wind blew cold water across the sidewalk.',
-          es: 'De repente empezó a caer una lluvia fuerte, y el viento fuerte arrastró agua fría por la acera.',
+          es: 'De repente empezó a llover muy fuerte y el viento arrastró con fuerza el agua fría por la acera.',
         },
         {
           en: 'I ran toward the nearest bus stop, but my sneakers got completely soaked within seconds.',
@@ -482,7 +482,7 @@ export const week6Lessons: DayLesson[] = [
         },
         {
           en: 'We sat near the window, dried our jackets, and had a great conversation about our side projects.',
-          es: 'Nos sentamos cerca de la ventana, secamos nuestras chaquetas y tuvimos una gran conversación sobre nuestros proyectos personales.',
+          es: 'Nos sentamos cerca de la ventana, secamos nuestras chaquetas y tuvimos una muy buena charla sobre nuestros proyectos personales.',
         },
         {
           en: 'The storm delayed my trip home, yet it turned an ordinary Tuesday into a funny memory.',
@@ -500,7 +500,7 @@ export const week6Lessons: DayLesson[] = [
           term: 'sneakers',
           translation: 'tenis / zapatillas deportivas',
           pronunciation: 'SNÍ-kers',
-          usage: 'Calzado deportivo cómodo de uso diario; siempre se usa en plural.',
+          usage: 'Calzado deportivo de uso diario. En inglés, usa el plural cuando hables del par.',
         },
         {
           term: 'soaked',
@@ -536,7 +536,7 @@ export const week6Lessons: DayLesson[] = [
       },
       {
         en: 'Two hours later, I came out of the building and saw dark gray clouds.',
-        es: 'Dos horas después salí del edificio y vi nubes gris oscuro.',
+        es: 'Dos horas después salí del edificio y vi nubes de color gris oscuro.',
         pronunciationTip: 'En "saw" haz una vocal abierta /ɔː/ (só), sin pronunciar la "w".',
       },
       {
@@ -595,14 +595,14 @@ export const week6Lessons: DayLesson[] = [
         template: 'Last week, I went to ___ and saw ___.',
         instructionEs: 'Usa los irregulares "went" y "saw" para contar un lugar que visitaste y algo que viste.',
         example: 'Last week, I went to the computer lab and saw a student demo of a mobile app.',
-        exampleEs: 'La semana pasada fui al laboratorio de computación y vi una demostración estudiantil de una aplicación móvil.',
+        exampleEs: 'La semana pasada fui al laboratorio de computación y vi a unos estudiantes presentar una app móvil.',
       },
       {
         id: 'p2',
         template: 'When the weather changed suddenly, I got ___ because I had ___.',
-        instructionEs: 'Usa "got" y "had" para narrar una pequeña anécdota real.',
+        instructionEs: 'Usa "got" y "had" para narrar algo breve que te pasó de verdad.',
         example: 'When the weather changed suddenly, I got stuck at campus because I had no umbrella.',
-        exampleEs: 'Cuando el clima cambió de repente, me quedé atrapado en el campus porque no tenía paraguas.',
+        exampleEs: 'Cuando el tiempo cambió de golpe, me quedé atrapado en el campus porque no tenía paraguas.',
       },
       {
         id: 'p3',
@@ -615,7 +615,7 @@ export const week6Lessons: DayLesson[] = [
     speaking: {
       title: 'Telling an Unexpected Story',
       promptEs:
-        "Cuenta en 90 segundos una historia sobre un suceso inesperado que viviste hace poco (el tiempo, el transporte o un encuentro sorpresa). Asegúrate de usar \"went\", \"had\", \"saw\" y \"got\".",
+        "Cuenta en 90 segundos una historia sobre un suceso inesperado que viviste hace poco (el clima, el transporte o un encuentro sorpresa). Asegúrate de usar \"went\", \"had\", \"saw\" y \"got\".",
       promptEn:
         'Tell a 90-second story about an unexpected event that happened to you recently (weather, transport, or a surprise meeting). Make sure to use "went", "had", "saw", and "got".',
       durationSeconds: 90,
@@ -627,9 +627,9 @@ export const week6Lessons: DayLesson[] = [
       ],
       guidingPointsEs: [
         'Adónde fuiste y qué esperabas',
-        'Qué cosa inesperada viste o viviste',
-        'Cómo resolviste el momento o quién te ayudó',
-        'Cómo terminó el día y qué obtuviste o aprendiste',
+        'Qué viste o viviste que no esperabas',
+        'Cómo resolviste el problema o quién te ayudó',
+        'Cómo terminó el día y con qué te quedaste o qué aprendiste',
       ],
     },
     grammar: {
@@ -647,13 +647,13 @@ export const week6Lessons: DayLesson[] = [
         },
         {
           en: 'We got two cups of hot chocolate and had a great conversation.',
-          es: 'Compramos dos tazas de chocolate caliente y tuvimos una gran conversación.',
+          es: 'Compramos dos tazas de chocolate caliente y tuvimos una muy buena charla.',
         },
       ],
       exercise: {
         type: 'choice',
         prompt: 'Elige la combinación correcta en pasado simple: "Yesterday we ___ to a small cafe and ___ a great talk."',
-        promptEs: 'Elige la combinación correcta en pasado simple: "Ayer ___ a una pequeña cafetería y ___ una gran charla."',
+        promptEs: 'Elige la combinación correcta en pasado simple: "Ayer ___ a una pequeña cafetería y ___ una buena charla."',
         options: ['goed / haved', 'went / had', 'went / have', 'go / had'],
         answer: 'went / had',
         feedbackEs:
@@ -669,12 +669,12 @@ export const week6Lessons: DayLesson[] = [
     level: 'A2',
     category: 'software',
     title: 'The Bug That Took Three Hours',
-    topicEs: 'Explicar un error difícil que no funcionaba',
+    topicEs: 'Explicar un error difícil de encontrar',
     reading: {
       sentences: [
         {
           en: 'Yesterday evening, I spent three frustrating hours chasing a strange bug in my Node API.',
-          es: 'Ayer por la tarde pasé tres horas frustrantes intentando encontrar un error extraño en mi API de Node.',
+          es: 'Ayer por la tarde me frustré bastante: pasé tres horas buscando un error raro en mi API de Node.',
         },
         {
           en: 'The registration endpoint worked fine in my unit tests, but the frontend form did not receive any response.',
@@ -682,7 +682,7 @@ export const week6Lessons: DayLesson[] = [
         },
         {
           en: 'At first, I thought the database crashed, yet the terminal did not show a single red error.',
-          es: 'Al principio pensé que la base de datos se había caído, pero la terminal no mostraba ni un solo error rojo.',
+          es: 'Al principio pensé que la base de datos se había caído, pero la terminal no mostraba ni un solo error en rojo.',
         },
         {
           en: 'I restarted the server twice, but that did not fix the problem.',
@@ -690,23 +690,23 @@ export const week6Lessons: DayLesson[] = [
         },
         {
           en: 'Then I opened the browser developer tools and noticed that the request stayed pending forever.',
-          es: 'Luego abrí las herramientas de desarrollo del navegador y noté que la solicitud quedaba pendiente para siempre.',
+          es: 'Luego abrí las herramientas de desarrollo del navegador y noté que la solicitud se quedaba pendiente sin llegar a completarse.',
         },
         {
           en: 'I checked my environment file, and I realized my script did not load the updated port number.',
-          es: 'Revisé mi archivo de entorno y me di cuenta de que mi script no cargaba el número de puerto actualizado.',
+          es: 'Revisé mi archivo de variables de entorno y me di cuenta de que mi script no cargaba el número de puerto actualizado.',
         },
         {
           en: 'Even worse, I didn’t save one tiny change in my router file before running the build.',
-          es: 'Peor aún, no guardé un cambio diminuto en mi archivo de rutas antes de ejecutar la compilación.',
+          es: 'Peor aún, no guardé un pequeño cambio en mi archivo de rutas antes de compilar el proyecto.',
         },
         {
           en: 'Once I saved the file and fixed the port, the JSON payload came back in forty milliseconds.',
-          es: 'Una vez que guardé el archivo y corregí el puerto, el payload JSON regresó en cuarenta milisegundos.',
+          es: 'Una vez que guardé el archivo y corregí el puerto, recibí los datos en formato JSON en cuarenta milisegundos.',
         },
         {
           en: 'I didn’t sleep early last night, but I finally understood why reading network tabs saves hours.',
-          es: 'No dormí temprano anoche, pero por fin entendí por qué revisar la pestaña de red ahorra horas.',
+          es: 'Anoche no me acosté temprano, pero por fin entendí por qué revisar la pestaña Red ahorra horas.',
         },
       ],
       glossary: [
@@ -714,7 +714,7 @@ export const week6Lessons: DayLesson[] = [
           term: 'endpoint',
           translation: 'punto de acceso / ruta de API',
           pronunciation: 'ÉND-point',
-          usage: 'URL específica de un backend donde el frontend envía o pide datos.',
+          usage: 'Dirección de la API a la que el frontend envía datos o desde la que los solicita.',
         },
         {
           term: 'unit tests',
@@ -742,7 +742,7 @@ export const week6Lessons: DayLesson[] = [
         },
         {
           term: 'payload',
-          translation: 'carga útil / cuerpo de datos',
+          translation: 'datos que se envían o se reciben',
           pronunciation: 'PÉI-loud',
           usage: 'Los datos reales (normalmente JSON) enviados o recibidos en una petición API.',
         },
@@ -756,7 +756,7 @@ export const week6Lessons: DayLesson[] = [
       },
       {
         en: 'The terminal did not show a single red error.',
-        es: 'La terminal no mostraba ni un solo error rojo.',
+        es: 'La terminal no mostraba ni un solo error en rojo.',
         pronunciationTip: 'Observa que tras "did not", el verbo "show" queda en forma base (shóu), nunca "showed".',
       },
       {
@@ -771,7 +771,7 @@ export const week6Lessons: DayLesson[] = [
       },
       {
         en: 'I didn’t save one tiny change in my router file before running the build.',
-        es: 'No guardé un cambio diminuto en mi archivo de rutas antes de ejecutar la compilación.',
+        es: 'No guardé un pequeño cambio en mi archivo de rutas antes de compilar el proyecto.',
         pronunciationTip: 'En habla natural, "didn’t" suena rápido como "DÍ-dnt" antes de "save".',
       },
     ],
@@ -787,10 +787,10 @@ export const week6Lessons: DayLesson[] = [
       {
         id: 'q2',
         question: 'Why was the bug confusing when the speaker looked at the terminal?',
-        questionEs: '¿Por qué fue confuso el error cuando el hablante miró la terminal?',
+        questionEs: '¿Por qué le costó entender el error al revisar la terminal?',
         hintEs: 'Revisa la tercera oración sobre lo que no mostraba la terminal.',
         sampleAnswer: 'Because the terminal did not show a single red error.',
-        sampleAnswerEs: 'Porque la terminal no mostraba ni un solo error rojo.',
+        sampleAnswerEs: 'Porque la terminal no mostraba ni un solo error en rojo.',
       },
       {
         id: 'q3',
@@ -798,7 +798,7 @@ export const week6Lessons: DayLesson[] = [
         questionEs: '¿Qué dos errores causaron el fallo al final?',
         hintEs: 'Revisa las oraciones seis y siete sobre el puerto y el archivo de rutas.',
         sampleAnswer: 'The script did not load the updated port number, and the speaker didn’t save a tiny change in the router file.',
-        sampleAnswerEs: 'El script no cargó el número de puerto actualizado y el hablante no guardó un cambio diminuto en el archivo de rutas.',
+        sampleAnswerEs: 'El script no cargó el número de puerto actualizado y el hablante no guardó un pequeño cambio en el archivo de rutas.',
       },
       {
         id: 'q4',
@@ -806,7 +806,7 @@ export const week6Lessons: DayLesson[] = [
         questionEs: '¿Qué lección aprendió el hablante de esta sesión de depuración?',
         hintEs: 'Lee la última oración del texto.',
         sampleAnswer: 'The speaker learned that reading browser network tabs saves hours of debugging.',
-        sampleAnswerEs: 'El hablante aprendió que revisar la pestaña de red del navegador ahorra horas de depuración.',
+        sampleAnswerEs: 'El hablante aprendió que revisar la pestaña Red del navegador ahorra horas de depuración.',
       },
     ],
     personalization: [
@@ -829,7 +829,7 @@ export const week6Lessons: DayLesson[] = [
         template: 'I didn’t notice ___ until I ___.',
         instructionEs: 'Cuenta un detalle pequeño que no notaste hasta revisar con calma.',
         example: 'I didn’t notice the missing semicolon until I read line forty carefully.',
-        exampleEs: 'No noté el punto y coma faltante hasta que leí la línea cuarenta con cuidado.',
+        exampleEs: 'No me di cuenta de que faltaba un punto y coma hasta que leí la línea cuarenta con cuidado.',
       },
     ],
     speaking: {
@@ -849,13 +849,13 @@ export const week6Lessons: DayLesson[] = [
         'Qué funcionalidad estabas probando y qué no funcionó',
         'Qué no mostraba la terminal o el navegador',
         'Dos cosas que intentaste y no resolvieron el error',
-        'La verdadera causa raíz y lo que aprendiste',
+        'La causa del problema y lo que aprendiste',
       ],
     },
     grammar: {
       title: 'Past Simple negativo (didn’t + verbo base)',
       explanationEs:
-        'Para negar cualquier verbo en Past Simple (excepto "was/were"), usamos "did not" o la contracción "didn\'t" seguido SIEMPRE del verbo en forma base (sin "-ed" y sin forma irregular). El pasado ya está marcado en "didn\'t", así que decir "didn\'t worked" o "didn\'t saw" es un error muy común que debes evitar.',
+        'Para negar un verbo en Past Simple, salvo "be" (was/were), usamos "did not" o la contracción "didn\'t" seguido SIEMPRE del verbo en forma base (sin "-ed" y sin forma irregular). El pasado ya está marcado en "didn\'t", así que decir "didn\'t worked" o "didn\'t saw" es un error muy común que debes evitar.',
       examples: [
         {
           en: 'The frontend form did not receive any response.',
@@ -863,11 +863,11 @@ export const week6Lessons: DayLesson[] = [
         },
         {
           en: 'I didn’t save one tiny change in my router file.',
-          es: 'No guardé un cambio diminuto en mi archivo de rutas.',
+          es: 'No guardé un pequeño cambio en mi archivo de rutas.',
         },
         {
           en: 'The terminal didn’t show a single red error.',
-          es: 'La terminal no mostraba ni un solo error rojo.',
+          es: 'La terminal no mostraba ni un solo error en rojo.',
         },
       ],
       exercise: {
@@ -898,11 +898,11 @@ export const week6Lessons: DayLesson[] = [
         },
         {
           en: 'The place had warm wooden tables, soft lighting, and a friendly waiter who explained every dish.',
-          es: 'El lugar tenía mesas cálidas de madera, iluminación suave y un mesero amable que explicó cada plato.',
+          es: 'El lugar tenía mesas de madera de tonos cálidos, iluminación suave y un mesero amable que explicó cada plato.',
         },
         {
           en: 'When my sister called me on Saturday morning, she was super curious about the experience.',
-          es: 'Cuando mi hermana me llamó el sábado por la mañana, tenía muchísima curiosidad por la experiencia.',
+          es: 'Cuando mi hermana me llamó el sábado por la mañana, quería saber cómo nos había ido.',
         },
         {
           en: '“Did you make a reservation before going?” she asked right away.',
@@ -918,15 +918,15 @@ export const week6Lessons: DayLesson[] = [
         },
         {
           en: 'I told her that we shared crispy dumplings, vegetable rice bowls, and spicy noodles with sesame sauce.',
-          es: 'Le conté que compartimos dumplings crujientes, tazones de arroz con vegetales y fideos picantes con salsa de sésamo.',
+          es: 'Le conté que compartimos dumplings crujientes, tazones de arroz con verduras y fideos picantes con salsa de sésamo.',
         },
         {
           en: '“Did the bill cost a lot?” she asked, because students are always on a tight budget.',
           es: '«¿La cuenta costó mucho?», preguntó, porque los estudiantes siempre tienen un presupuesto ajustado.',
         },
         {
-          en: 'I laughed and said it was very reasonable, so we decided to go back next weekend with her.',
-          es: 'Me reí y le dije que fue muy razonable, así que decidimos volver el próximo fin de semana con ella.',
+          en: 'I laughed and said it was very reasonable, so my sister and I decided to go back together next weekend.',
+          es: 'Me reí y le dije que el precio estaba muy bien, así que mi hermana y yo decidimos volver juntos el próximo fin de semana.',
         },
       ],
       glossary: [
@@ -952,7 +952,7 @@ export const week6Lessons: DayLesson[] = [
           term: 'crispy',
           translation: 'crujiente',
           pronunciation: 'KRÍS-pi',
-          usage: 'Textura crocante y agradable en papas, empanadillas o pan tostado.',
+          usage: 'Para describir la textura de unas papas fritas, unas empanaditas o un pan tostado.',
         },
         {
           term: 'bill',
@@ -963,7 +963,7 @@ export const week6Lessons: DayLesson[] = [
         {
           term: 'budget',
           translation: 'presupuesto',
-          pronunciation: '/ˈbʌdʒɪt/',
+          pronunciation: 'BÁ-yet',
           usage: 'Cantidad de dinero planeada para gastar en comida, viajes o proyectos.',
         },
       ],
@@ -986,7 +986,7 @@ export const week6Lessons: DayLesson[] = [
       },
       {
         en: 'We shared crispy dumplings, vegetable rice bowls, and spicy noodles.',
-        es: 'Compartimos dumplings crujientes, tazones de arroz con vegetales y fideos picantes.',
+        es: 'Compartimos dumplings crujientes, tazones de arroz con verduras y fideos picantes.',
         pronunciationTip: 'Pronuncia "vegetable" en tres sílabas rápidas: VÉY-ta-bol, no "ve-ge-ta-ble".',
       },
       {
@@ -1018,7 +1018,7 @@ export const week6Lessons: DayLesson[] = [
         questionEs: '¿Qué platos compartió el grupo en la cena?',
         hintEs: 'Busca los tres platos mencionados en la séptima oración.',
         sampleAnswer: 'They shared crispy dumplings, vegetable rice bowls, and spicy noodles with sesame sauce.',
-        sampleAnswerEs: 'Compartieron dumplings crujientes, tazones de arroz con vegetales y fideos picantes con salsa de sésamo.',
+        sampleAnswerEs: 'Compartieron dumplings crujientes, tazones de arroz con verduras y fideos picantes con salsa de sésamo.',
       },
       {
         id: 'q4',
@@ -1033,7 +1033,7 @@ export const week6Lessons: DayLesson[] = [
       {
         id: 'p1',
         template: 'Did you ___ last weekend? / Yes, I ___ with ___.',
-        instructionEs: 'Escribe una mini pregunta con "Did you...?" y respóndela con tu experiencia real.',
+        instructionEs: 'Escribe una pregunta corta con "Did you...?" y respóndela con tu experiencia real.',
         example: 'Did you eat out last weekend? Yes, I had ramen with my older brother.',
         exampleEs: '¿Comiste fuera el fin de semana pasado? Sí, comí ramen con mi hermano mayor.',
       },
@@ -1047,9 +1047,9 @@ export const week6Lessons: DayLesson[] = [
       {
         id: 'p3',
         template: 'Did the ___ cost ___? Actually, it was ___.',
-        instructionEs: 'Practica preguntar y opinar sobre el precio o la calidad de un lugar o compra.',
-        example: 'Did the coffee shop cost a lot? Actually, it was affordable and had fast Wi-Fi.',
-        exampleEs: '¿Costó mucho la cafetería? En realidad, fue económica y tenía Wi-Fi rápido.',
+        instructionEs: 'Practica preguntar y opinar sobre el precio o la calidad de algo que compraste o de un lugar al que fuiste.',
+        example: 'Did the meal at the coffee shop cost a lot? Actually, it was affordable and delicious.',
+        exampleEs: '¿Costó mucho la comida en la cafetería? La verdad, estaba rica y no salió cara.',
       },
     ],
     speaking: {
@@ -1066,9 +1066,9 @@ export const week6Lessons: DayLesson[] = [
         'Say whether you would go back and why',
       ],
       guidingPointsEs: [
-        'Pregunta sobre reservación, comida y precio (Did you...?)',
+        'Pregunta por la reservación, la comida y el precio (Did you...?)',
         'Nombra un restaurante o lugar que visitaste recientemente',
-        'Describe qué pediste y qué tal supo',
+        'Describe qué pediste y qué tal estaba',
         'Di si volverías y por qué',
       ],
     },
@@ -1119,19 +1119,19 @@ export const week6Lessons: DayLesson[] = [
       sentences: [
         {
           en: 'Last month, I took a short weekend trip to a mountain city three hours away by bus.',
-          es: 'El mes pasado hice un viaje corto de fin de semana a una ciudad de montaña a tres horas en autobús.',
+          es: 'El mes pasado hice una escapada de fin de semana a una ciudad en las montañas a tres horas en autobús.',
         },
         {
           en: 'I left early on Saturday morning and took a window seat so I could watch the green valleys.',
-          es: 'Salí temprano el sábado por la mañana y tomé un asiento junto a la ventana para poder ver los valles verdes.',
+          es: 'Salí temprano el sábado por la mañana y me senté junto a la ventana para poder ver los valles verdes.',
         },
         {
           en: 'Before leaving, I made a simple checklist with my charger, sweater, notebook, and student ID.',
-          es: 'Antes de salir, hice una lista sencilla con mi cargador, suéter, cuaderno y credencial de estudiante.',
+          es: 'Antes de salir, hice una lista sencilla de lo que debía llevar: mi cargador, suéter, cuaderno y credencial de estudiante.',
         },
         {
           en: 'When I arrived downtown, I walked through narrow cobblestone streets and found a cozy family hostel.',
-          es: 'Cuando llegué al centro, caminé por calles estrechas empedradas y encontré un hostal familiar acogedor.',
+          es: 'Cuando llegué al centro, caminé por calles angostas y empedradas y encontré un hostal acogedor atendido por una familia.',
         },
         {
           en: 'In the afternoon, I found a quiet bookstore with second-hand technology and history books.',
@@ -1139,11 +1139,11 @@ export const week6Lessons: DayLesson[] = [
         },
         {
           en: 'At a local street market, I made friends with a graphic designer who also loved indie games.',
-          es: 'En un mercado callejero local me hice amigo de una diseñadora gráfica a quien también le encantaban los juegos indie.',
+          es: 'En un mercado callejero de la zona me hice amigo de una diseñadora gráfica a quien también le encantaban los juegos indie.',
         },
         {
           en: 'We tried fresh roasted corn and took plenty of photos near the old stone bridge.',
-          es: 'Probamos maíz asado fresco y tomamos muchísimas fotos cerca del viejo puente de piedra.',
+          es: 'Probamos maíz recién asado y tomamos muchísimas fotos cerca del viejo puente de piedra.',
         },
         {
           en: 'On Sunday morning, I sat in the main plaza and wrote two pages in my travel journal.',
@@ -1196,22 +1196,22 @@ export const week6Lessons: DayLesson[] = [
     shadowing: [
       {
         en: 'Last month, I took a short weekend trip to a mountain city.',
-        es: 'El mes pasado hice un viaje corto de fin de semana a una ciudad de montaña.',
+        es: 'El mes pasado hice una escapada de fin de semana a una ciudad en las montañas.',
         pronunciationTip: 'En "took" usa una "u" corta y relajada (/ʊ/, tuk), no alargada como en "food".',
       },
       {
         en: 'Before leaving, I made a simple checklist with my charger and sweater.',
-        es: 'Antes de salir, hice una lista sencilla con mi cargador y suéter.',
+        es: 'Antes de salir, hice una lista sencilla de lo que debía llevar: mi cargador y suéter.',
         pronunciationTip: 'Pronuncia "made" con diptongo claro (méid) y evita decir "su-é-ter" en tres sílabas: es SUÉ-der.',
       },
       {
         en: 'I walked through narrow cobblestone streets and found a cozy family hostel.',
-        es: 'Caminé por calles estrechas empedradas y encontré un hostal familiar acogedor.',
+        es: 'Caminé por calles angostas y empedradas y encontré un hostal acogedor atendido por una familia.',
         pronunciationTip: '"Walked" suena como uókt (sin pronunciar la "l"), y "found" termina en /nd/ claro (fáund).',
       },
       {
         en: 'At a local street market, I made friends with a graphic designer.',
-        es: 'En un mercado callejero local me hice amigo de una diseñadora gráfica.',
+        es: 'En un mercado callejero de la zona me hice amigo de una diseñadora gráfica.',
         pronunciationTip: 'La expresión fija "made friends with" se pronuncia en un bloque fluido: "méid fréndz uid".',
       },
       {
@@ -1224,10 +1224,10 @@ export const week6Lessons: DayLesson[] = [
       {
         id: 'q1',
         question: 'How did the speaker travel to the mountain city, and why did they choose a window seat?',
-        questionEs: '¿Cómo viajó el hablante a la ciudad de montaña y por qué eligió un asiento junto a la ventana?',
+        questionEs: '¿Cómo viajó el hablante a la ciudad en las montañas y por qué eligió un asiento junto a la ventana?',
         hintEs: 'Mira las dos primeras oraciones sobre el transporte y el paisaje.',
         sampleAnswer: 'The speaker traveled by bus and took a window seat so they could watch the green valleys.',
-        sampleAnswerEs: 'El hablante viajó en autobús y tomó un asiento junto a la ventana para poder ver los valles verdes.',
+        sampleAnswerEs: 'El hablante viajó en autobús y se sentó junto a la ventana para poder ver los valles verdes.',
       },
       {
         id: 'q2',
@@ -1235,20 +1235,20 @@ export const week6Lessons: DayLesson[] = [
         questionEs: '¿Qué dos lugares encontró el hablante en la ciudad el sábado?',
         hintEs: 'Busca el verbo "found" en las oraciones cuatro y cinco.',
         sampleAnswer: 'They found a cozy family hostel downtown and a quiet bookstore with second-hand books.',
-        sampleAnswerEs: 'Encontró un hostal familiar acogedor en el centro y una librería tranquila con libros usados.',
+        sampleAnswerEs: 'Encontró un hostal acogedor atendido por una familia en el centro y una librería tranquila con libros usados.',
       },
       {
         id: 'q3',
         question: 'Who did the speaker meet at the local street market?',
-        questionEs: '¿A quién conoció el hablante en el mercado callejero local?',
+        questionEs: '¿A quién conoció el hablante en el mercado callejero de la zona?',
         hintEs: 'Lee la sexta oración para ver su profesión y gusto en común.',
         sampleAnswer: 'The speaker made friends with a graphic designer who also loved indie games.',
         sampleAnswerEs: 'El hablante se hizo amigo de una diseñadora gráfica a quien también le encantaban los juegos indie.',
       },
       {
         id: 'q4',
-        question: 'What two things did the speaker write on Sunday morning?',
-        questionEs: '¿Qué dos cosas escribió el hablante el domingo por la mañana?',
+        question: 'What two things did the speaker write before heading home on Sunday?',
+        questionEs: '¿Qué dos cosas escribió el hablante el domingo antes de volver a casa?',
         hintEs: 'Busca el verbo "wrote" en las dos últimas oraciones.',
         sampleAnswer: 'They wrote two pages in their travel journal and a short message to their parents.',
         sampleAnswerEs: 'Escribió dos páginas en su diario de viaje y un mensaje corto a sus padres.',
@@ -1258,7 +1258,7 @@ export const week6Lessons: DayLesson[] = [
       {
         id: 'p1',
         template: 'Last year, I took a trip to ___ and took photos of ___.',
-        instructionEs: 'Usa "took" para hablar de un viaje y fotos o transporte.',
+        instructionEs: 'Usa "took" para hablar de un viaje, de las fotos que tomaste o de cómo te trasladaste.',
         example: 'Last year, I took a trip to the coast and took photos of the sunset from the pier.',
         exampleEs: 'El año pasado hice un viaje a la costa y tomé fotos del atardecer desde el muelle.',
       },
@@ -1274,7 +1274,7 @@ export const week6Lessons: DayLesson[] = [
         template: 'During the weekend, I wrote ___ about ___.',
         instructionEs: 'Usa "wrote" para contar algo que escribiste (notas, mensajes, código o reseñas).',
         example: 'During the weekend, I wrote a short blog post about my favorite local coffee shops.',
-        exampleEs: 'Durante el fin de semana escribí una entrada corta de blog sobre mis cafeterías locales favoritas.',
+        exampleEs: 'Durante el fin de semana escribí una entrada corta de blog sobre mis cafeterías favoritas de la zona.',
       },
     ],
     speaking: {
@@ -1291,9 +1291,9 @@ export const week6Lessons: DayLesson[] = [
         'Something you wrote or shared before returning home',
       ],
       guidingPointsEs: [
-        'Adónde fuiste y cómo viajaste (tomaste autobús/tren/auto)',
-        'Qué preparaste o a quién conociste (hiciste una lista / hiciste amigos)',
-        'Un lugar genial, comida o tienda que encontraste',
+        'Adónde fuiste y cómo viajaste (fuiste en autobús, tren o auto)',
+        'Qué preparaste o a quién conociste (hiciste una lista / te hiciste amigo de alguien)',
+        'Un buen lugar, una comida rica o una tienda interesante que descubriste',
         'Algo que escribiste o compartiste antes de volver a casa',
       ],
     },
@@ -1304,11 +1304,11 @@ export const week6Lessons: DayLesson[] = [
       examples: [
         {
           en: 'I took a short weekend trip to a mountain city.',
-          es: 'Hice un viaje corto de fin de semana a una ciudad de montaña.',
+          es: 'Hice una escapada de fin de semana a una ciudad en las montañas.',
         },
         {
           en: 'I made a simple checklist and found a cozy family hostel.',
-          es: 'Hice una lista sencilla y encontré un hostal familiar acogedor.',
+          es: 'Hice una lista sencilla y encontré un hostal acogedor atendido por una familia.',
         },
         {
           en: 'On Sunday morning, I wrote two pages in my travel journal.',
@@ -1318,7 +1318,7 @@ export const week6Lessons: DayLesson[] = [
       exercise: {
         type: 'fill',
         prompt: 'Completa con el pasado irregular de "write": "Before taking the bus home, I ___ a short message to my parents."',
-        promptEs: 'Completa con el pasado irregular de "write": "Antes de tomar el autobús a casa, ___ un mensaje corto a mis padres."',
+        promptEs: 'Completa con el pasado irregular de "write": "Antes de tomar el autobús de regreso a casa, ___ un mensaje corto a mis padres."',
         answer: 'wrote',
         acceptedAnswers: ['wrote'],
         feedbackEs:
@@ -1343,7 +1343,7 @@ export const week6Lessons: DayLesson[] = [
         },
         {
           en: 'The program still ran and produced the right CSV output, but the code looked messy and hard to follow.',
-          es: 'El programa todavía se ejecutaba y producía la salida CSV correcta, pero el código se veía desordenado y difícil de seguir.',
+          es: 'El programa todavía funcionaba y generaba el CSV correctamente, pero el código estaba desordenado y costaba seguirlo.',
         },
         {
           en: 'Almost everything lived inside one giant function, and most variable names were just single letters like x or d.',
@@ -1351,7 +1351,7 @@ export const week6Lessons: DayLesson[] = [
         },
         {
           en: 'I decided to refactor the script because I wanted to reuse its logic in a new portfolio project.',
-          es: 'Decidí refactorizar el script porque quería reutilizar su lógica en un nuevo proyecto de portafolio.',
+          es: 'Decidí refactorizar el script porque quería reutilizar su lógica en un proyecto nuevo para mi portafolio.',
         },
         {
           en: 'I split the file into three small functions and gave each variable a clear, descriptive name.',
@@ -1363,7 +1363,7 @@ export const week6Lessons: DayLesson[] = [
         },
         {
           en: 'I also added brief docstrings because future teammates need to understand what each helper expects.',
-          es: 'También agregué breves docstrings porque los futuros compañeros necesitan entender qué espera cada función auxiliar.',
+          es: 'También agregué docstrings breves porque quienes se sumen al equipo necesitan entender qué espera cada función auxiliar.',
         },
         {
           en: 'One test failed at first because I forgot to handle empty rows in the input file.',
@@ -1371,7 +1371,7 @@ export const week6Lessons: DayLesson[] = [
         },
         {
           en: 'I fixed that edge case quickly, and now the script is cleaner, shorter, and much easier to maintain.',
-          es: 'Corregí ese caso límite rápido, y ahora el script es más limpio, más corto y mucho más fácil de mantener.',
+          es: 'Resolví rápidamente ese caso límite, y ahora el script es más limpio, más corto y mucho más fácil de mantener.',
         },
       ],
       glossary: [
@@ -1403,20 +1403,20 @@ export const week6Lessons: DayLesson[] = [
           term: 'edge case',
           translation: 'caso límite / caso extremo',
           pronunciation: 'edy kéis',
-          usage: 'Escenario inusual (como filas vacías o valores nulos) que suele provocar errores.',
+          usage: 'Situación poco común, como una fila vacía o un valor nulo, que puede causar un error si el código no la contempla.',
         },
         {
           term: 'maintain',
           translation: 'mantener / dar mantenimiento',
           pronunciation: 'mein-TÉIN',
-          usage: 'Capacidad de actualizar y corregir un sistema sin romperlo con el tiempo.',
+          usage: 'Actualizar y corregir un sistema a lo largo del tiempo sin dejar de hacerlo funcionar.',
         },
       ],
     },
     shadowing: [
       {
         en: 'The program still ran, but the code looked messy and hard to follow.',
-        es: 'El programa todavía se ejecutaba, pero el código se veía desordenado y difícil de seguir.',
+        es: 'El programa todavía funcionaba, pero el código estaba desordenado y costaba seguirlo.',
         pronunciationTip: 'Haz una micro-pausa antes de "but" para resaltar el contraste y pronuncia "looked" como lukt.',
       },
       {
@@ -1436,7 +1436,7 @@ export const week6Lessons: DayLesson[] = [
       },
       {
         en: 'I fixed that edge case quickly, and now the script is much easier to maintain.',
-        es: 'Corregí ese caso límite rápido, y ahora el script es mucho más fácil de mantener.',
+        es: 'Resolví rápidamente ese caso límite, y ahora el script es mucho más fácil de mantener.',
         pronunciationTip: 'Pronuncia "edge" con sonido suave final como en "page" (edy) y acentúa "maintain" al final: mein-TÉIN.',
       },
     ],
@@ -1444,10 +1444,10 @@ export const week6Lessons: DayLesson[] = [
       {
         id: 'q1',
         question: 'What was wrong with the old Python script even though it still ran?',
-        questionEs: '¿Qué tenía de malo el viejo script de Python aunque todavía funcionara?',
+        questionEs: '¿Qué tenía de malo el script anterior de Python aunque todavía funcionara?',
         hintEs: 'Revisa las oraciones dos y tres sobre la función y los nombres de variables.',
         sampleAnswer: 'The code looked messy, almost everything lived inside one giant function, and variable names were single letters.',
-        sampleAnswerEs: 'El código se veía desordenado, casi todo vivía dentro de una sola función gigante y los nombres de las variables eran letras sueltas.',
+        sampleAnswerEs: 'El código se veía desordenado, casi todo estaba dentro de una sola función gigante y los nombres de las variables eran letras sueltas.',
       },
       {
         id: 'q2',
@@ -1455,7 +1455,7 @@ export const week6Lessons: DayLesson[] = [
         questionEs: '¿Por qué decidió el hablante refactorizar el script?',
         hintEs: 'Busca la palabra "because" en la cuarta oración.',
         sampleAnswer: 'Because they wanted to reuse its logic in a new portfolio project.',
-        sampleAnswerEs: 'Porque quería reutilizar su lógica en un nuevo proyecto de portafolio.',
+        sampleAnswerEs: 'Porque quería reutilizar su lógica en un proyecto nuevo para mi portafolio.',
       },
       {
         id: 'q3',
@@ -1487,20 +1487,20 @@ export const week6Lessons: DayLesson[] = [
         template: 'I renamed ___ and split ___ into smaller functions.',
         instructionEs: 'Usa "and" para sumar dos mejoras concretas de refactorización.',
         example: 'I renamed three confusing variables and split the validation file into smaller functions.',
-        exampleEs: 'Renombré tres variables confusas y dividí el archivo de validación en funciones más pequeñas.',
+        exampleEs: 'Cambié el nombre de tres variables que no se entendían y dividí el archivo de validación en funciones más pequeñas.',
       },
       {
         id: 'p3',
         template: 'I added ___ because future teammates need to ___.',
         instructionEs: 'Explica la razón técnica de un cambio usando "because".',
         example: 'I added clear TypeScript interfaces because future teammates need to understand the API shape.',
-        exampleEs: 'Agregué interfaces claras de TypeScript porque los futuros compañeros necesitan entender la estructura de la API.',
+        exampleEs: 'Agregué interfaces claras de TypeScript porque quienes se sumen al equipo necesitan entender la estructura de la API.',
       },
     ],
     speaking: {
       title: 'Explaining a Code Refactor',
       promptEs:
-        "Explica en 90 segundos cómo refactorizaste (o refactorizarías) un script antiguo o un archivo de proyecto. Conecta tus ideas con claridad usando \"and\", \"but\" y \"because\".",
+        "Explica en 90 segundos cómo refactorizaste (o refactorizarías) un script antiguo o un archivo de un proyecto. Conecta tus ideas con claridad usando \"and\", \"but\" y \"because\".",
       promptEn:
         'Explain for 90 seconds how you refactored (or would refactor) an old script or project file. Connect your ideas clearly with "and", "but", and "because".',
       durationSeconds: 90,
@@ -1511,10 +1511,10 @@ export const week6Lessons: DayLesson[] = [
         'An edge case or test check at the end',
       ],
       guidingPointsEs: [
-        'Qué hacía el viejo script y por qué se sentía desordenado',
+        'Qué hacía el script anterior y por qué se veía desordenado',
         'Por qué decidiste refactorizarlo (because...)',
-        'Dos cambios limpios que hiciste (and...) manteniendo el comportamiento (but...)',
-        'Un caso límite o verificación de pruebas al final',
+        'Dos mejoras que hiciste (and...) sin cambiar el comportamiento (but...)',
+        'Un caso límite o una prueba que revisaste al final',
       ],
     },
     grammar: {
@@ -1538,7 +1538,7 @@ export const week6Lessons: DayLesson[] = [
       exercise: {
         type: 'choice',
         prompt: 'Elige el conector que introduce la causa: "I added brief docstrings ___ future teammates need to understand each function."',
-        promptEs: 'Elige el conector que introduce la causa: "Agregué breves docstrings ___ los futuros compañeros necesitan entender cada función."',
+        promptEs: 'Elige el conector que introduce la causa: "Agregué docstrings breves ___ quienes se sumen al equipo necesitan entender cada función."',
         options: ['but', 'because', 'and', 'or'],
         answer: 'because',
         feedbackEs:

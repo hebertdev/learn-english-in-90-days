@@ -9,7 +9,7 @@ export const week1Lessons: DayLesson[] = [
     level: 'A1',
     category: 'diagnostic',
     title: 'My Starting Point in English',
-    topicEs: 'Diagnóstico inicial y grabación inicial (60 s)',
+    topicEs: 'Diagnóstico y grabación inicial (60 s)',
     reading: {
       sentences: [
         {
@@ -18,7 +18,7 @@ export const week1Lessons: DayLesson[] = [
         },
         {
           en: 'My name is Alex, and I am a software engineering student.',
-          es: 'Mi nombre es Alex y soy estudiante de ingeniería de software.',
+          es: 'Me llamo Alex y soy estudiante de ingeniería de software.',
         },
         {
           en: 'English is very important for my future career in technology.',
@@ -26,7 +26,7 @@ export const week1Lessons: DayLesson[] = [
         },
         {
           en: 'Right now, my English is basic, and speaking is sometimes difficult for me.',
-          es: 'Ahora mismo mi inglés es básico y hablar a veces es difícil para mí.',
+          es: 'Por ahora mi inglés es básico y a veces me cuesta hablar.',
         },
         {
           en: 'That is completely normal because this is Day Zero of my ninety-day plan.',
@@ -38,11 +38,11 @@ export const week1Lessons: DayLesson[] = [
         },
         {
           en: 'I record my voice today so I can compare it with my recording on Day Ninety.',
-          es: 'Hoy grabo mi voz para poder compararla con mi grabación del día noventa.',
+          es: 'Hoy grabo mi voz para poder compararla con mi grabación del Día Noventa.',
         },
         {
           en: 'Small daily habits are powerful, and I am excited to track my progress.',
-          es: 'Los pequeños hábitos diarios son poderosos y estoy emocionado por registrar mi progreso.',
+          es: 'Los pequeños hábitos diarios marcan la diferencia y me entusiasma ver cómo voy avanzando.',
         },
       ],
       glossary: [
@@ -56,7 +56,7 @@ export const week1Lessons: DayLesson[] = [
           term: 'career',
           translation: 'carrera profesional',
           pronunciation: '/kəˈrɪər/',
-          usage: 'She wants to build a successful career in software. (Ella quiere forjarse una carrera exitosa en el sector del software.)',
+          usage: 'She wants to build a successful career in software. (Quiere hacer una buena carrera en el mundo del software.)',
         },
         {
           term: 'confidence',
@@ -107,7 +107,7 @@ export const week1Lessons: DayLesson[] = [
       },
       {
         en: 'Small daily habits are powerful.',
-        es: 'Los pequeños hábitos diarios son poderosos.',
+        es: 'Los pequeños hábitos diarios marcan la diferencia.',
         pronunciationTip: 'Empieza "small" directo en /s/ (sin "e") y pronuncia la "h" de "habits" como una exhalación suave.',
       },
     ],
@@ -116,7 +116,7 @@ export const week1Lessons: DayLesson[] = [
         id: 'q1',
         question: 'What does Alex study?',
         questionEs: '¿Qué estudia Alex?',
-        hintEs: 'Busca la segunda oración para ver su carrera.',
+        hintEs: 'Busca en la segunda oración qué estudia Alex.',
         sampleAnswer: 'Alex is a software engineering student.',
         sampleAnswerEs: 'Alex es estudiante de ingeniería de software.',
       },
@@ -131,10 +131,10 @@ export const week1Lessons: DayLesson[] = [
       {
         id: 'q3',
         question: 'How is Alex’s English right now?',
-        questionEs: '¿Cómo es el inglés de Alex ahora mismo?',
-        hintEs: 'Observa cómo describe su nivel actual y el acto de hablar.',
+        questionEs: '¿Cuál es el nivel de inglés de Alex ahora mismo?',
+        hintEs: 'Fíjate en cómo describe su nivel de inglés y qué le cuesta al hablar.',
         sampleAnswer: 'Right now, Alex’s English is basic, and speaking is sometimes difficult.',
-        sampleAnswerEs: 'Ahora mismo el inglés de Alex es básico y hablar a veces es difícil.',
+        sampleAnswerEs: 'Por ahora el inglés de Alex es básico y a veces le cuesta hablar.',
       },
       {
         id: 'q4',
@@ -151,21 +151,21 @@ export const week1Lessons: DayLesson[] = [
         template: 'My name is ___, and I am a ___ student.',
         instructionEs: 'Preséntate con tu nombre y di qué estudias. Si trabajas, puedes cambiar «a ___ student» por tu profesión.',
         example: 'My name is Carlos, and I am a software engineering student.',
-        exampleEs: 'Mi nombre es Carlos y soy estudiante de ingeniería de software.',
+        exampleEs: 'Me llamo Carlos y soy estudiante de ingeniería de software.',
       },
       {
         id: 'p2',
         template: 'Right now, my English is ___, and ___ is difficult for me.',
         instructionEs: 'Describe tu nivel actual y qué habilidad te cuesta más (speaking, listening, reading).',
         example: 'Right now, my English is basic, and speaking in meetings is difficult for me.',
-        exampleEs: 'Ahora mismo mi inglés es básico y hablar en reuniones es difícil para mí.',
+        exampleEs: 'Por ahora mi inglés es básico y me cuesta hablar en las reuniones.',
       },
       {
         id: 'p3',
         template: 'My main goal for these 90 days is to ___.',
         instructionEs: 'Escribe tu objetivo principal para estos 90 días de práctica.',
-        example: 'My main goal for these 90 days is to explain my code projects in English.',
-        exampleEs: 'Mi meta principal en estos 90 días es explicar mis proyectos de código en inglés.',
+        example: 'My main goal for these 90 days is to explain my coding projects in English.',
+        exampleEs: 'Mi meta principal en estos 90 días es explicar mis proyectos de programación en inglés.',
       },
     ],
     speaking: {
@@ -203,7 +203,7 @@ export const week1Lessons: DayLesson[] = [
         },
         {
           en: 'Small daily habits are powerful.',
-          es: 'Los pequeños hábitos diarios son poderosos.',
+          es: 'Los pequeños hábitos diarios marcan la diferencia.',
         },
       ],
       exercise: {
@@ -238,7 +238,7 @@ export const week1Lessons: DayLesson[] = [
         },
         {
           en: 'The morning air is cool, and the sky is bright and clear.',
-          es: 'El aire de la mañana está fresco y el cielo está luminoso y despejado.',
+          es: 'El aire de la mañana está fresco y el cielo se ve claro y despejado.',
         },
         {
           en: 'I am not busy at university today, so I have free time.',
@@ -246,7 +246,7 @@ export const week1Lessons: DayLesson[] = [
         },
         {
           en: 'Are my goals for this year too big? No, they are simple and clear.',
-          es: '¿Son demasiado grandes mis metas para este año? No, son simples y claras.',
+          es: '¿Mis metas para este año son demasiado ambiciosas? No, son simples y claras.',
         },
         {
           en: 'First, I want to study English for twenty minutes every morning.',
@@ -278,7 +278,7 @@ export const week1Lessons: DayLesson[] = [
           term: 'busy',
           translation: 'ocupado / agitado',
           pronunciation: '/ˈbɪzi/',
-          usage: 'Monday is always a busy day for me. (El lunes siempre es un día ocupado para mí.)',
+          usage: 'Monday is always a busy day for me. (Los lunes siempre tengo mucho que hacer.)',
         },
         {
           term: 'consistent',
@@ -290,7 +290,7 @@ export const week1Lessons: DayLesson[] = [
           term: 'fresh start',
           translation: 'nuevo comienzo',
           pronunciation: '/freʃ stɑːrt/',
-          usage: 'January is a great time for a fresh start. (Enero es un gran momento para un nuevo comienzo.)',
+          usage: 'January is a great time for a fresh start. (Enero es un buen momento para empezar de nuevo.)',
         },
         {
           term: 'proud',
@@ -313,7 +313,7 @@ export const week1Lessons: DayLesson[] = [
       },
       {
         en: 'Are my goals for this year too big?',
-        es: '¿Son demasiado grandes mis metas para este año?',
+        es: '¿Mis metas para este año son demasiado ambiciosas?',
         pronunciationTip: 'Sube ligeramente la entonación al final porque es una pregunta de sí o no.',
       },
       {
@@ -337,7 +337,7 @@ export const week1Lessons: DayLesson[] = [
         questionEs: '¿Está cansado el hablante esta mañana?',
         hintEs: 'Revisa la segunda oración para responder con "to be" en negativo.',
         sampleAnswer: 'No, the speaker is not tired at all.',
-        sampleAnswerEs: 'No, el hablante no está cansado en absoluto.',
+        sampleAnswerEs: 'No, el hablante no está nada cansado.',
       },
       {
         id: 'q3',
@@ -393,8 +393,8 @@ export const week1Lessons: DayLesson[] = [
         'Share one coding or study goal for this year',
       ],
       guidingPointsEs: [
-        'Di cómo está tu día ahora mismo (tranquilo, ocupado, calmado)',
-        "Di cómo te sientes y usa «I am not…» para expresar cómo no te sientes",
+        'Cuenta cómo va tu día hasta ahora (tranquilo, ajetreado, relajado)',
+        "Di cómo te sientes y luego usa «I am not…» para decir cómo no te sientes",
         "Comparte una meta de inglés para este año",
         'Comparte una meta de programación o estudio para este año',
       ],
@@ -406,7 +406,7 @@ export const week1Lessons: DayLesson[] = [
       examples: [
         {
           en: 'I am not tired at all.',
-          es: 'No estoy cansado en absoluto.',
+          es: 'No estoy nada cansado.',
         },
         {
           en: 'I am not busy at university today.',
@@ -414,7 +414,7 @@ export const week1Lessons: DayLesson[] = [
         },
         {
           en: 'Are my goals for this year too big?',
-          es: '¿Son demasiado grandes mis metas para este año?',
+          es: '¿Mis metas para este año son demasiado ambiciosas?',
         },
       ],
       exercise: {
@@ -441,11 +441,11 @@ export const week1Lessons: DayLesson[] = [
       sentences: [
         {
           en: 'My programming desk is my favorite place in the house.',
-          es: 'Mi escritorio de programación es mi lugar favorito en la casa.',
+          es: 'El escritorio donde programo es mi lugar favorito de la casa.',
         },
         {
           en: 'There is a wooden table next to a big window with natural light.',
-          es: 'Hay una mesa de madera junto a una gran ventana con luz natural.',
+          es: 'Hay una mesa de madera junto a una ventana grande por la que entra luz natural.',
         },
         {
           en: 'In the center, there is a laptop on a metal stand. Next to it, there is an external monitor.',
@@ -461,7 +461,7 @@ export const week1Lessons: DayLesson[] = [
         },
         {
           en: 'There are no messy cables on the desk because I organize them every week.',
-          es: 'No hay cables desordenados en el escritorio porque los organizo cada semana.',
+          es: 'No hay cables enredados en el escritorio porque los organizo cada semana.',
         },
         {
           en: 'A clean workspace helps me focus on my code and learn faster.',
@@ -510,7 +510,7 @@ export const week1Lessons: DayLesson[] = [
     shadowing: [
       {
         en: 'My programming desk is my favorite place in the house.',
-        es: 'Mi escritorio de programación es mi lugar favorito en la casa.',
+        es: 'El escritorio donde programo es mi lugar favorito de la casa.',
         pronunciationTip: 'En "favorite" di solo dos o tres sílabas suaves: FEI-vrit (/ˈfeɪvrɪt/).',
       },
       {
@@ -533,10 +533,10 @@ export const week1Lessons: DayLesson[] = [
       {
         id: 'q1',
         question: 'Where is the wooden table located?',
-        questionEs: '¿Dónde está ubicada la mesa de madera?',
+        questionEs: '¿Dónde está la mesa de madera?',
         hintEs: 'Revisa la segunda oración para ver qué hay al lado de la mesa.',
         sampleAnswer: 'The wooden table is next to a big window with natural light.',
-        sampleAnswerEs: 'La mesa de madera está junto a una gran ventana con luz natural.',
+        sampleAnswerEs: 'La mesa de madera está junto a una ventana grande por la que entra luz natural.',
       },
       {
         id: 'q2',
@@ -549,7 +549,7 @@ export const week1Lessons: DayLesson[] = [
       {
         id: 'q3',
         question: 'Why are there no messy cables on the desk?',
-        questionEs: '¿Por qué no hay cables desordenados en el escritorio?',
+        questionEs: '¿Por qué no hay cables enredados en el escritorio?',
         hintEs: 'Busca la palabra "because" en la sexta oración.',
         sampleAnswer: 'Because the narrator organizes the cables every week.',
         sampleAnswerEs: 'Porque el narrador organiza los cables cada semana.',
@@ -589,7 +589,7 @@ export const week1Lessons: DayLesson[] = [
     speaking: {
       title: 'Tour of My Desk Setup (45s)',
       promptEs:
-        "Haz un recorrido de 45 segundos por tu escritorio de estudio o programación usando \"There is\" y \"There are\".",
+        'Muestra en 45 segundos tu escritorio de estudio o programación. Usa "There is" y "There are".',
       promptEn:
         'Give a 45-second tour of your study or coding desk using "There is" and "There are".',
       durationSeconds: 45,
@@ -621,7 +621,7 @@ export const week1Lessons: DayLesson[] = [
         },
         {
           en: 'There are no messy cables on the desk.',
-          es: 'No hay cables desordenados en el escritorio.',
+          es: 'No hay cables enredados en el escritorio.',
         },
       ],
       exercise: {
@@ -648,31 +648,31 @@ export const week1Lessons: DayLesson[] = [
       sentences: [
         {
           en: 'Every morning, I wake up at six thirty and open my curtains.',
-          es: 'Cada mañana me despierto a las seis y media y abro mis cortinas.',
+          es: 'Cada mañana me despierto a las seis y media y abro las cortinas.',
         },
         {
-          en: 'First, I drink a tall glass of cold water to wake myself up.',
-          es: 'Primero tomo un vaso alto de agua fría para despejarme.',
+          en: 'First, I drink a tall glass of cold water to feel refreshed.',
+          es: 'Primero tomo un vaso grande de agua fría para refrescarme.',
         },
         {
           en: 'Then I walk to the kitchen and make a cup of freshly brewed black coffee.',
-          es: 'Luego camino a la cocina y preparo una taza de café negro recién hecho.',
+          es: 'Luego voy a la cocina y preparo una taza de café negro recién hecho.',
         },
         {
           en: 'I love the comforting smell of coffee while the house is still peaceful.',
-          es: 'Me encanta el aroma reconfortante del café mientras la casa todavía está en paz.',
+          es: 'Me encanta el olor a café, que me relaja mientras la casa sigue tranquila.',
         },
         {
           en: 'My friends and I often talk about our morning routines at university.',
-          es: 'Mis amigos y yo a menudo hablamos sobre nuestras rutinas de la mañana en la universidad.',
+          es: 'En la universidad, mis amigos y yo solemos hablar de lo que hacemos por la mañana.',
         },
         {
           en: 'We do not check social media right away because it wastes time.',
-          es: 'No revisamos las redes sociales de inmediato porque hace perder tiempo.',
+          es: 'No revisamos las redes sociales de inmediato porque nos hace perder tiempo.',
         },
         {
           en: 'Instead, I sit at my desk, drink my coffee, and review my English notes.',
-          es: 'En cambio, me siento en mi escritorio, tomo mi café y repaso mis apuntes de inglés.',
+          es: 'En vez de eso, me siento frente a mi escritorio, tomo mi café y repaso mis apuntes de inglés.',
         },
       ],
       glossary: [
@@ -692,19 +692,19 @@ export const week1Lessons: DayLesson[] = [
           term: 'smell',
           translation: 'olor / aroma',
           pronunciation: '/smel/',
-          usage: 'The smell of fresh bread is amazing. (El olor del pan fresco es increíble.)',
+          usage: 'The smell of fresh bread is amazing. (El pan recién hecho huele increíble.)',
         },
         {
           term: 'peaceful',
           translation: 'tranquilo / en paz',
           pronunciation: '/ˈpiːsfəl/',
-          usage: 'Early mornings feel calm and peaceful. (Las mañanas tempranas se sienten tranquilas y en paz.)',
+          usage: 'Early mornings feel calm and peaceful. (A primera hora de la mañana todo está tranquilo, en calma.)',
         },
         {
           term: 'wastes time',
-          translation: 'pierde tiempo / desperdicia tiempo',
+          translation: 'hace perder tiempo / desperdicia tiempo',
           pronunciation: '/weɪsts taɪm/',
-          usage: 'Scrolling all morning wastes time. (Hacer scroll toda la mañana desperdicia tiempo.)',
+          usage: 'Scrolling all morning wastes time. (Hacer scroll toda la mañana te hace perder tiempo.)',
         },
         {
           term: 'review',
@@ -722,17 +722,17 @@ export const week1Lessons: DayLesson[] = [
       },
       {
         en: 'I drink a tall glass of cold water.',
-        es: 'Tomo un vaso alto de agua fría.',
+        es: 'Tomo un vaso grande de agua fría.',
         pronunciationTip: 'En "water", la "t" en inglés americano suena como una "r" suave del español: /ˈwɔːɾər/.',
       },
       {
         en: 'Then I walk to the kitchen and make a cup of freshly brewed black coffee.',
-        es: 'Luego camino a la cocina y preparo una taza de café negro recién hecho.',
+        es: 'Luego voy a la cocina y preparo una taza de café negro recién hecho.',
         pronunciationTip: 'La "l" de "walk" es muda (/wɔːk/); no la pronuncies.',
       },
       {
         en: 'I sit at my desk and review my English notes.',
-        es: 'Me siento en mi escritorio y repaso mis apuntes de inglés.',
+        es: 'Me siento frente a mi escritorio y repaso mis apuntes de inglés.',
         pronunciationTip: 'Pronuncia "review" con acento en la segunda sílaba: ri-VIU (/rɪˈvjuː/).',
       },
     ],
@@ -751,7 +751,7 @@ export const week1Lessons: DayLesson[] = [
         questionEs: '¿Qué toma el hablante antes del café?',
         hintEs: 'Fíjate en la palabra "First" en la segunda oración.',
         sampleAnswer: 'First, the speaker drinks a tall glass of cold water.',
-        sampleAnswerEs: 'Primero, el hablante toma un vaso alto de agua fría.',
+        sampleAnswerEs: 'Primero, el hablante toma un vaso grande de agua fría.',
       },
       {
         id: 'q3',
@@ -759,44 +759,44 @@ export const week1Lessons: DayLesson[] = [
         questionEs: '¿Por qué el hablante y sus amigos evitan las redes sociales de inmediato?',
         hintEs: 'Mira la sexta oración después de "because".',
         sampleAnswer: 'Because checking social media right away wastes time.',
-        sampleAnswerEs: 'Porque revisar las redes sociales de inmediato hace perder tiempo.',
+        sampleAnswerEs: 'Porque mirar las redes sociales al levantarse hace perder tiempo.',
       },
       {
         id: 'q4',
         question: 'What does the speaker do while drinking coffee at the desk?',
-        questionEs: '¿Qué hace el hablante mientras toma café en el escritorio?',
+        questionEs: '¿Qué hace el hablante mientras toma café frente a su escritorio?',
         hintEs: 'Lee el final de la última oración.',
         sampleAnswer: 'The speaker reviews English notes at the desk.',
-        sampleAnswerEs: 'El hablante repasa sus apuntes de inglés en el escritorio.',
+        sampleAnswerEs: 'El hablante repasa sus apuntes de inglés frente a su escritorio.',
       },
     ],
     personalization: [
       {
         id: 'p1',
         template: 'Every morning, I wake up at ___ and ___.',
-        instructionEs: 'Cuenta a qué hora te despiertas y la primera acción que haces.',
+        instructionEs: 'Cuenta a qué hora te despiertas y qué haces primero.',
         example: 'Every morning, I wake up at seven and brush my teeth.',
         exampleEs: 'Cada mañana me despierto a las siete y me cepillo los dientes.',
       },
       {
         id: 'p2',
         template: 'First, I drink ___, and then I ___.',
-        instructionEs: 'Describe tu bebida matutina y el siguiente paso de tu rutina.',
+        instructionEs: 'Di qué tomas por la mañana y qué haces después.',
         example: 'First, I drink water, and then I make tea.',
         exampleEs: 'Primero tomo agua y luego preparo té.',
       },
       {
         id: 'p3',
-        template: 'Before I study code, I review ___.',
+        template: 'Before I start coding, I review ___.',
         instructionEs: 'Escribe qué revisas antes de sentarte a programar o estudiar.',
-        example: 'Before I study code, I review my task list and my English notes.',
-        exampleEs: 'Antes de estudiar código, repaso mi lista de tareas y mis apuntes de inglés.',
+        example: 'Before I start coding, I review my task list and my English notes.',
+        exampleEs: 'Antes de empezar a programar, repaso mi lista de tareas y mis apuntes de inglés.',
       },
     ],
     speaking: {
       title: 'My Morning Routine (45s)',
       promptEs:
-        "Describe tu rutina matutina paso a paso durante 45 segundos usando verbos en presente simple.",
+        "Describe tu rutina de la mañana paso a paso durante 45 segundos usando verbos en presente simple.",
       promptEn:
         'Describe your morning routine step by step for 45 seconds using Present Simple verbs.',
       durationSeconds: 45,
@@ -824,7 +824,7 @@ export const week1Lessons: DayLesson[] = [
         },
         {
           en: 'My friends and I often talk about our routines.',
-          es: 'Mis amigos y yo a menudo hablamos sobre nuestras rutinas.',
+          es: 'Mis amigos y yo solemos hablar de nuestras rutinas.',
         },
         {
           en: 'We review our notes before class.',
@@ -850,7 +850,7 @@ export const week1Lessons: DayLesson[] = [
     level: 'A1',
     category: 'software',
     title: 'A Day with VS Code and Terminal',
-    topicEs: 'Herramientas diarias de código',
+    topicEs: 'Herramientas que uso para programar',
     reading: {
       sentences: [
         {
@@ -859,7 +859,7 @@ export const week1Lessons: DayLesson[] = [
         },
         {
           en: 'She opens VS Code first and checks her project folder carefully.',
-          es: 'Ella abre VS Code primero y revisa cuidadosamente su carpeta de proyecto.',
+          es: 'Primero abre VS Code y revisa con cuidado la carpeta del proyecto.',
         },
         {
           en: 'Her code editor highlights errors in red and suggests corrections.',
@@ -871,19 +871,19 @@ export const week1Lessons: DayLesson[] = [
         },
         {
           en: 'The terminal prints short messages and shows if the build passes.',
-          es: 'La terminal muestra mensajes breves y muestra si la compilación se realiza correctamente.',
+          es: 'La terminal muestra mensajes cortos y te dice si la compilación sale bien.',
         },
         {
           en: 'When a bug appears, she reads the error line and fixes the problem.',
-          es: 'Cuando aparece un error, ella lee la línea del error y corrige el problema.',
+          es: 'Cuando aparece un error, lee el mensaje de error y corrige el problema.',
         },
         {
-          en: 'After that, she refreshes the page in the browser and checks the updated page carefully.',
-          es: 'Después de eso, recarga la página en el navegador y revisa cuidadosamente la página actualizada.',
+          en: 'After that, she refreshes the page in the browser and checks the changes carefully.',
+          es: 'Después, recarga la página en el navegador y revisa los cambios con cuidado.',
         },
         {
           en: 'At the end of the session, she saves every file and closes her laptop.',
-          es: 'Al final de la sesión, guarda cada archivo y cierra su laptop.',
+          es: 'Al final de la sesión, guarda todos los archivos y cierra su laptop.',
         },
       ],
       glossary: [
@@ -928,7 +928,7 @@ export const week1Lessons: DayLesson[] = [
     shadowing: [
       {
         en: 'She opens VS Code first and checks her project folder.',
-        es: 'Ella abre VS Code primero y revisa su carpeta de proyecto.',
+        es: 'Primero abre VS Code y revisa la carpeta del proyecto.',
         pronunciationTip: 'Pronuncia claramente la "-s" final en "opens" (/z/) y "checks" (/s/).',
       },
       {
@@ -943,7 +943,7 @@ export const week1Lessons: DayLesson[] = [
       },
       {
         en: 'She reads the error line and fixes the problem.',
-        es: 'Ella lee la línea del error y corrige el problema.',
+        es: 'Lee el mensaje de error y corrige el problema.',
         pronunciationTip: 'En "fixes", la terminación "-es" agrega una sílaba extra: FIK-siz (/ˈfɪksɪz/).',
       },
     ],
@@ -960,7 +960,7 @@ export const week1Lessons: DayLesson[] = [
         id: 'q2',
         question: 'How does her code editor help her?',
         questionEs: '¿Cómo la ayuda su editor de código?',
-        hintEs: 'Revisa la tercera oración sobre colores y sintaxis.',
+        hintEs: 'Revisa la tercera oración sobre colores y correcciones.',
         sampleAnswer: 'Her code editor highlights errors in red and suggests corrections.',
         sampleAnswerEs: 'Su editor de código resalta los errores en rojo y sugiere correcciones.',
       },
@@ -970,7 +970,7 @@ export const week1Lessons: DayLesson[] = [
         questionEs: '¿Qué ejecuta Sofía en la terminal?',
         hintEs: 'Mira la cuarta oración de la lectura.',
         sampleAnswer: 'She runs the local development server in the terminal.',
-        sampleAnswerEs: 'Ella ejecuta el servidor local de desarrollo en la terminal.',
+        sampleAnswerEs: 'Ejecuta el servidor local de desarrollo en la terminal.',
       },
       {
         id: 'q4',
@@ -978,7 +978,7 @@ export const week1Lessons: DayLesson[] = [
         questionEs: '¿Qué hace Sofía cuando aparece un error?',
         hintEs: 'Observa la sexta oración.',
         sampleAnswer: 'When a bug appears, she reads the error line and fixes the problem.',
-        sampleAnswerEs: 'Cuando aparece un error, ella lee la línea del error y corrige el problema.',
+        sampleAnswerEs: 'Cuando aparece un error, lee el mensaje de error y corrige el problema.',
       },
     ],
     personalization: [
@@ -987,14 +987,14 @@ export const week1Lessons: DayLesson[] = [
         template: 'My favorite tool is ___, and it ___ my work.',
         instructionEs: 'Habla en tercera persona ("it") sobre una herramienta de desarrollo que usas.',
         example: 'My favorite tool is VS Code, and it speeds up my work.',
-        exampleEs: 'Mi herramienta favorita es VS Code y acelera mi trabajo.',
+        exampleEs: 'Mi herramienta favorita es VS Code y me ayuda a trabajar más rápido.',
       },
       {
         id: 'p2',
         template: 'My terminal shows ___ when I run ___.',
-        instructionEs: 'Describe qué muestra tu terminal cuando corres un comando.',
+        instructionEs: 'Describe qué aparece en la terminal cuando ejecutas un comando.',
         example: 'My terminal shows green checkmarks when I run my unit tests.',
-        exampleEs: 'Mi terminal muestra marcas de verificación verdes cuando ejecuto mis pruebas unitarias.',
+        exampleEs: 'Mi terminal muestra marcas de verificación en verde cuando ejecuto las pruebas unitarias.',
       },
       {
         id: 'p3',
@@ -1018,7 +1018,7 @@ export const week1Lessons: DayLesson[] = [
         'Explain how a developer fixes a bug',
       ],
       guidingPointsEs: [
-        'Nombra el editor de código que tú o un amigo usan',
+        'Di qué editor de código usas o cuál usa un amigo',
         'Di qué resalta o sugiere el editor',
         'Di qué ejecuta o muestra la terminal',
         'Explica cómo un desarrollador corrige un error',
@@ -1035,11 +1035,11 @@ export const week1Lessons: DayLesson[] = [
         },
         {
           en: 'The terminal shows if the build passes.',
-          es: 'La terminal muestra si la compilación se realiza correctamente.',
+          es: 'La terminal muestra si la compilación sale bien.',
         },
         {
           en: 'She reads the error line and fixes the problem.',
-          es: 'Ella lee la línea del error y corrige el problema.',
+          es: 'Lee el mensaje de error y corrige el problema.',
         },
       ],
       exercise: {
@@ -1086,7 +1086,7 @@ export const week1Lessons: DayLesson[] = [
         },
         {
           en: 'In the evening, our family eats dinner together and shares stories from the day.',
-          es: 'Por la noche, nuestra familia cena junta y comparte historias del día.',
+          es: 'Por la noche, cenamos juntos en familia y nos contamos cómo nos fue en el día.',
         },
         {
           en: 'Their support means everything to me while I study software engineering.',
@@ -1122,13 +1122,13 @@ export const week1Lessons: DayLesson[] = [
           term: 'together',
           translation: 'juntos',
           pronunciation: '/təˈɡeðər/',
-          usage: 'We cook dinner together on Fridays. (Cocinamos la cena juntos los viernes.)',
+          usage: 'We cook dinner together on Fridays. (Preparamos la cena juntos los viernes.)',
         },
         {
           term: 'support',
           translation: 'apoyo / respaldo',
           pronunciation: '/səˈpɔːrt/',
-          usage: 'Thank you for your constant support. (Gracias por tu apoyo constante.)',
+          usage: 'Thank you for your constant support. (Gracias por apoyarme siempre.)',
         },
       ],
     },
@@ -1150,7 +1150,7 @@ export const week1Lessons: DayLesson[] = [
       },
       {
         en: 'Our family eats dinner together and shares stories.',
-        es: 'Nuestra familia cena junta y comparte historias.',
+        es: 'Cenamos juntos en familia y nos contamos anécdotas.',
         pronunciationTip: 'En "together", la "th" vibra suave (/ð/), y en "stories" empieza en /s/ sin "e".',
       },
       {
@@ -1171,7 +1171,7 @@ export const week1Lessons: DayLesson[] = [
       {
         id: 'q2',
         question: 'What are the parents’ jobs?',
-        questionEs: '¿Cuáles son los trabajos de los padres?',
+        questionEs: '¿A qué se dedican los padres?',
         hintEs: 'Revisa las oraciones dos y tres.',
         sampleAnswer: 'The mother is a nurse, and the father works as an electrician.',
         sampleAnswerEs: 'La madre es enfermera y el padre trabaja como electricista.',
@@ -1190,7 +1190,7 @@ export const week1Lessons: DayLesson[] = [
         questionEs: '¿Qué hace la familia por la noche?',
         hintEs: 'Lee la sexta oración.',
         sampleAnswer: 'In the evening, the family eats dinner together and shares stories from the day.',
-        sampleAnswerEs: 'Por la noche, la familia cena junta y comparte historias del día.',
+        sampleAnswerEs: 'Por la noche, cenan juntos en familia y se cuentan cómo les fue en el día.',
       },
     ],
     personalization: [
@@ -1233,7 +1233,7 @@ export const week1Lessons: DayLesson[] = [
         'Di dónde vives y quién vive contigo',
         'Describe a un miembro de tu familia usando "his" o "her"',
         'Describe a otra persona o una mascota en casa',
-        'Comparte una actividad que tu familia hace junta',
+        'Cuenta qué actividad haces en familia',
       ],
     },
     grammar: {
@@ -1251,7 +1251,7 @@ export const week1Lessons: DayLesson[] = [
         },
         {
           en: 'Our family eats dinner together every evening.',
-          es: 'Nuestra familia cena junta cada tarde-noche.',
+          es: 'Cenamos juntos en familia todas las noches.',
         },
       ],
       exercise: {
@@ -1278,11 +1278,11 @@ export const week1Lessons: DayLesson[] = [
       sentences: [
         {
           en: 'On weekdays, I try to eat simple and healthy meals.',
-          es: 'Entre semana trato de comer platos sencillos y saludables.',
+          es: 'Entre semana trato de comer cosas sencillas y saludables.',
         },
         {
           en: 'For breakfast, I usually have an egg, a slice of toast, and an orange.',
-          es: 'Para el desayuno normalmente como un huevo, una rebanada de pan tostado y una naranja.',
+          es: 'Normalmente desayuno un huevo, una tostada y una naranja.',
         },
         {
           en: 'At noon, I eat lunch in the university cafeteria with my study group.',
@@ -1298,11 +1298,11 @@ export const week1Lessons: DayLesson[] = [
         },
         {
           en: 'That small snack keeps my energy steady during long programming labs.',
-          es: 'Ese pequeño bocadillo mantiene mi energía estable durante largas sesiones de laboratorio de programación.',
+          es: 'Esa merienda ligera me ayuda a mantener la energía durante las prácticas largas de programación.',
         },
         {
           en: 'For dinner at home, I cook a quick pasta dish or an omelet with vegetables.',
-          es: 'Para la cena en casa preparo un plato rápido de pasta o una tortilla de huevo con verduras.',
+          es: 'Para cenar en casa preparo pasta en pocos minutos o una tortilla de huevo con verduras.',
         },
       ],
       glossary: [
@@ -1316,7 +1316,7 @@ export const week1Lessons: DayLesson[] = [
           term: 'healthy',
           translation: 'saludable',
           pronunciation: '/ˈhelθi/',
-          usage: 'Fruit is a healthy snack for students. (La fruta es un bocadillo saludable para estudiantes.)',
+          usage: 'Fruit is a healthy snack for students. (Para los estudiantes, la fruta es una opción saludable entre comidas.)',
         },
         {
           term: 'slice',
@@ -1332,27 +1332,27 @@ export const week1Lessons: DayLesson[] = [
         },
         {
           term: 'snack',
-          translation: 'bocadillo / merienda',
+          translation: 'algo de comer entre comidas / merienda',
           pronunciation: '/snæk/',
-          usage: 'I eat a light snack at four o’clock. (Como una merienda ligera a las cuatro.)',
+          usage: 'I eat a light snack at four o’clock. (A las cuatro meriendo algo ligero.)',
         },
         {
           term: 'steady',
           translation: 'estable / constante',
           pronunciation: '/ˈstedi/',
-          usage: 'Good food keeps my focus steady. (La buena comida mantiene mi enfoque estable.)',
+          usage: 'Good food keeps my focus steady. (Comer bien me ayuda a no perder la concentración.)',
         },
       ],
     },
     shadowing: [
       {
         en: 'On weekdays, I try to eat simple and healthy meals.',
-        es: 'Entre semana trato de comer platos sencillos y saludables.',
+        es: 'Entre semana trato de comer cosas sencillas y saludables.',
         pronunciationTip: 'En "healthy", pronuncia la "th" soplada sin vibración (/θ/): HEL-thi.',
       },
       {
         en: 'For breakfast, I usually have an egg and an orange.',
-        es: 'Para el desayuno normalmente como un huevo y una naranja.',
+        es: 'Normalmente desayuno un huevo y una naranja.',
         pronunciationTip: 'Enlaza "an egg" como "a-neg" y "an orange" como "a-no-rindʒ".',
       },
       {
@@ -1362,7 +1362,7 @@ export const week1Lessons: DayLesson[] = [
       },
       {
         en: 'That small snack keeps my energy steady.',
-        es: 'Ese pequeño bocadillo mantiene mi energía estable.',
+        es: 'Esa merienda ligera me ayuda a mantener la energía.',
         pronunciationTip: 'Evita agregar una "e" antes de "small", "snack" y "steady": todas arrancan en /s/.',
       },
     ],
@@ -1373,7 +1373,7 @@ export const week1Lessons: DayLesson[] = [
         questionEs: '¿Qué desayuna normalmente el hablante?',
         hintEs: 'Mira la segunda oración de la lectura.',
         sampleAnswer: 'For breakfast, the speaker usually has an egg, a slice of toast, and an orange.',
-        sampleAnswerEs: 'Para el desayuno, el hablante normalmente come un huevo, una rebanada de pan tostado y una naranja.',
+        sampleAnswerEs: 'El hablante normalmente desayuna un huevo, una tostada y una naranja.',
       },
       {
         id: 'q2',
@@ -1386,7 +1386,7 @@ export const week1Lessons: DayLesson[] = [
       {
         id: 'q3',
         question: 'What afternoon snack does the speaker carry in their backpack?',
-        questionEs: '¿Qué merienda de la tarde lleva el hablante en su mochila?',
+        questionEs: '¿Qué lleva el hablante en su mochila para merendar por la tarde?',
         hintEs: 'Busca la quinta oración sobre la mochila.',
         sampleAnswer: 'The speaker carries an apple or a handful of almonds.',
         sampleAnswerEs: 'El hablante lleva una manzana o un puñado de almendras.',
@@ -1394,33 +1394,33 @@ export const week1Lessons: DayLesson[] = [
       {
         id: 'q4',
         question: 'What does the speaker cook for dinner at home?',
-        questionEs: '¿Qué cocina el hablante para la cena en casa?',
+        questionEs: '¿Qué prepara el hablante para cenar en casa?',
         hintEs: 'Lee la última oración del texto.',
         sampleAnswer: 'For dinner, the speaker cooks a quick pasta dish or an omelet with vegetables.',
-        sampleAnswerEs: 'Para la cena, el hablante cocina un plato rápido de pasta o una tortilla de huevo con verduras.',
+        sampleAnswerEs: 'Para cenar, el hablante prepara pasta en pocos minutos o una tortilla de huevo con verduras.',
       },
     ],
     personalization: [
       {
         id: 'p1',
         template: 'For breakfast on weekdays, I usually eat a ___ and an ___.',
-        instructionEs: 'Usa "a" antes de sonido consonante y "an" antes de sonido vocal.',
+        instructionEs: 'Usa "a" antes de un sonido de consonante y "an" antes de un sonido de vocal.',
         example: 'For breakfast on weekdays, I usually eat a banana and an egg.',
-        exampleEs: 'Para el desayuno entre semana, normalmente como un plátano y un huevo.',
+        exampleEs: 'Entre semana, normalmente desayuno un plátano y un huevo.',
       },
       {
         id: 'p2',
         template: 'At lunch, I eat ___ in the ___.',
         instructionEs: 'Cuenta qué almuerzas y en qué lugar específico (usando "the").',
         example: 'At lunch, I eat rice and chicken in the kitchen at home.',
-        exampleEs: 'En el almuerzo, como arroz y pollo en la cocina de casa.',
+        exampleEs: 'Almuerzo arroz y pollo en la cocina de casa.',
       },
       {
         id: 'p3',
         template: 'During long coding sessions, my favorite snack is ___.',
-        instructionEs: 'Comparte tu bocadillo favorito cuando programas o estudias.',
+        instructionEs: 'Di qué te gusta picar cuando programas o estudias.',
         example: 'During long coding sessions, my favorite snack is an apple with peanut butter.',
-        exampleEs: 'Durante sesiones largas de programación, mi bocadillo favorito es una manzana con mantequilla de maní.',
+        exampleEs: 'Cuando paso mucho rato programando, lo que más me gusta para picar es una manzana con mantequilla de maní.',
       },
     ],
     speaking: {
@@ -1439,7 +1439,7 @@ export const week1Lessons: DayLesson[] = [
       guidingPointsEs: [
         'Di qué desayunas (usa "a" o "an")',
         'Di dónde y qué almuerzas (usa "the")',
-        'Menciona un bocadillo que te guste mientras estudias',
+        'Di qué te gusta picar mientras estudias',
         'Di qué cenas normalmente',
       ],
     },
@@ -1450,7 +1450,7 @@ export const week1Lessons: DayLesson[] = [
       examples: [
         {
           en: 'I have an egg, a slice of toast, and an orange.',
-          es: 'Como un huevo, una rebanada de pan tostado y una naranja.',
+          es: 'Como un huevo, una tostada y una naranja.',
         },
         {
           en: 'I carry an apple in my backpack.',
@@ -1464,7 +1464,7 @@ export const week1Lessons: DayLesson[] = [
       exercise: {
         type: 'choice',
         prompt: "Elige el artículo indefinido correcto: \"For dinner, I want to cook ___ omelet with spinach.\"",
-        promptEs: "Elige el artículo indefinido correcto: \"Para la cena, quiero cocinar ___ tortilla de huevo con espinaca.\"",
+        promptEs: 'Elige el artículo indefinido correcto: "Para cenar, quiero preparar ___ tortilla de huevo con espinaca."',
         options: ['a', 'an', 'the', 'are'],
         answer: 'an',
         feedbackEs:
@@ -1485,7 +1485,7 @@ export const week1Lessons: DayLesson[] = [
       sentences: [
         {
           en: 'I have a small group of apps that organize my student life.',
-          es: 'Tengo un pequeño grupo de aplicaciones que organizan mi vida estudiantil.',
+          es: 'Tengo unas cuantas aplicaciones que me ayudan a organizar mis estudios.',
         },
         {
           en: 'On my phone, I have a calendar app, a dictionary, and a podcast player.',
@@ -1501,7 +1501,7 @@ export const week1Lessons: DayLesson[] = [
         },
         {
           en: 'It also has a focus timer that blocks distracting websites for twenty-five minutes.',
-          es: 'También tiene un temporizador para concentrarme que bloquea sitios web que me distraen durante veinticinco minutos.',
+          es: 'También tiene un temporizador para concentrarme que bloquea las páginas que me distraen durante veinticinco minutos.',
         },
         {
           en: 'My study partner Diego has almost the same setup on his computer.',
@@ -1535,13 +1535,13 @@ export const week1Lessons: DayLesson[] = [
           term: 'setup',
           translation: 'configuración / equipo',
           pronunciation: '/ˈsetʌp/',
-          usage: 'Your developer setup looks very clean. (Tu configuración de desarrollador se ve muy limpia.)',
+          usage: 'Your developer setup looks very clean. (Tu equipo para programar se ve muy ordenado.)',
         },
         {
           term: 'cloud backups',
           translation: 'respaldos en la nube',
           pronunciation: '/klaʊd ˈbækʌps/',
-          usage: 'Cloud backups protect your code from accidents. (Los respaldos en la nube protegen tu código de accidentes.)',
+          usage: 'Cloud backups protect your code from accidents. (Con un respaldo en la nube puedes recuperar tu código si algo sale mal.)',
         },
         {
           term: 'safe',
@@ -1554,7 +1554,7 @@ export const week1Lessons: DayLesson[] = [
     shadowing: [
       {
         en: 'I have a small group of apps that organize my student life.',
-        es: 'Tengo un pequeño grupo de aplicaciones que organizan mi vida estudiantil.',
+        es: 'Tengo unas cuantas aplicaciones que me ayudan a organizar mis estudios.',
         pronunciationTip: 'Enlaza "group of apps" suavemente y pronuncia "apps" con /æ/ abierta: /æps/.',
       },
       {
@@ -1564,7 +1564,7 @@ export const week1Lessons: DayLesson[] = [
       },
       {
         en: 'It also has a focus timer that blocks distracting websites.',
-        es: 'También tiene un temporizador para concentrarme que bloquea sitios web que me distraen.',
+        es: 'También tiene un temporizador para concentrarme que bloquea las páginas que me distraen.',
         pronunciationTip: 'Marca el diptongo /aɪ/ en "timer" (TAI-mer) y la "-s" final en "blocks".',
       },
       {
@@ -1585,10 +1585,10 @@ export const week1Lessons: DayLesson[] = [
       {
         id: 'q2',
         question: 'What does the focus timer on the laptop do?',
-        questionEs: '¿Qué hace el temporizador para concentrarse de la laptop?',
+        questionEs: '¿Qué hace el temporizador de la laptop?',
         hintEs: 'Revisa la quinta oración.',
         sampleAnswer: 'For twenty-five minutes, it blocks distracting websites.',
-        sampleAnswerEs: 'Durante veinticinco minutos, bloquea los sitios web que podrían distraer al hablante.',
+        sampleAnswerEs: 'Durante veinticinco minutos bloquea las páginas que lo distraen.',
       },
       {
         id: 'q3',
@@ -1627,13 +1627,13 @@ export const week1Lessons: DayLesson[] = [
         template: 'My favorite app is ___ because it has ___.',
         instructionEs: 'Explica qué aplicación te gusta más y una función que tiene.',
         example: 'My favorite app is Notion because it has clean templates for study notes.',
-        exampleEs: 'Mi aplicación favorita es Notion porque tiene plantillas limpias para apuntes de estudio.',
+        exampleEs: 'Mi aplicación favorita es Notion porque tiene plantillas sencillas para tomar apuntes.',
       },
     ],
     speaking: {
       title: 'My Essential Daily Apps (45s)',
       promptEs:
-        "Habla durante 45 segundos sobre las aplicaciones esenciales de tu teléfono y tu portátil usando \"have\" y \"has\".",
+        "Habla durante 45 segundos sobre las aplicaciones esenciales de tu teléfono y tu laptop usando \"have\" y \"has\".",
       promptEn:
         'Talk for 45 seconds about the essential apps on your phone and laptop using "have" and "has".',
       durationSeconds: 45,
@@ -1671,7 +1671,7 @@ export const week1Lessons: DayLesson[] = [
       exercise: {
         type: 'choice',
         prompt: 'Completa la oración: "My phone ___ a very useful English dictionary app."',
-        promptEs: 'Completa la oración: "Mi teléfono ___ una aplicación de diccionario de inglés muy útil."',
+        promptEs: 'Completa la oración: "Mi teléfono ___ una app muy útil con un diccionario de inglés."',
         options: ['have', 'has', 'is have', 'having'],
         answer: 'has',
         feedbackEs:

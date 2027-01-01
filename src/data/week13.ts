@@ -14,27 +14,27 @@ export const week13Lessons: DayLesson[] = [
       sentences: [
         {
           en: 'Learning to say what you truly prefer without sounding rude is one of the most useful adult skills you can build.',
-          es: 'Aprender a decir lo que realmente prefieres sin sonar grosero es una de las habilidades adultas más útiles que puedes desarrollar.',
+          es: 'Aprender a decir lo que realmente prefieres sin sonar grosero es una de las habilidades más útiles que puedes desarrollar en la vida adulta.',
         },
         {
           en: 'For a long time, I agreed to every weekend plan and extra study favor even when I desperately needed rest.',
-          es: 'Durante mucho tiempo acepté cada plan de fin de semana y cada favor extra de estudio incluso cuando necesitaba descansar desesperadamente.',
+          es: 'Durante mucho tiempo decía que sí a todos los planes del fin de semana y a cada favor que me pedían para estudiar, aunque me hiciera mucha falta descansar.',
         },
         {
           en: 'Last Saturday, my friends invited me to a noisy downtown dinner right before a busy exam week.',
-          es: 'El sábado pasado mis amigos me invitaron a una cena ruidosa en el centro justo antes de una semana cargada de exámenes.',
+          es: 'El sábado pasado mis amigos me invitaron a cenar a un lugar ruidoso en el centro justo antes de una semana cargada de exámenes.',
         },
         {
           en: 'Normally I would have forced myself to go, yet this time I spoke honestly and warmly.',
-          es: 'Normalmente me habría obligado a ir, pero esta vez hablé con honestidad y calidez.',
+          es: 'Normalmente me habría obligado a ir, pero esta vez les dije con sinceridad y buen tono lo que pensaba.',
         },
         {
           en: 'I told them, "I would love to catch up, but I would rather meet for quiet coffee on Sunday afternoon than stay out late tonight."',
-          es: 'Les dije: "Me encantaría ponernos al día, pero preferiría vernos para un café tranquilo el domingo por la tarde en lugar de quedarme hasta tarde hoy".',
+          es: 'Les dije: "Me encantaría que nos pusiéramos al día, pero preferiría vernos para tomar un café con calma el domingo por la tarde en lugar de quedarme fuera hasta tarde esta noche".',
         },
         {
           en: 'To my relief, two of them immediately agreed because they were exhausted as well.',
-          es: 'Para mi alivio, dos de ellos aceptaron de inmediato porque también estaban agotados.',
+          es: 'Me dio alivio que dos de ellos aceptaran de inmediato porque también estaban agotados.',
         },
         {
           en: 'The same principle works when negotiating schedules with roommates, family members, or project teammates.',
@@ -46,15 +46,15 @@ export const week13Lessons: DayLesson[] = [
         },
         {
           en: 'Instead of arguing over whose habit is better, we split our shared work cleanly and respect each other’s peak hours.',
-          es: 'En lugar de discutir sobre qué hábito es mejor, dividimos nuestro trabajo compartido con claridad y respetamos las horas pico de cada uno.',
+          es: 'En lugar de discutir sobre qué hábito es mejor, nos repartimos bien el trabajo y respetamos las horas en que cada uno rinde mejor.',
         },
         {
           en: 'When both sides express their needs early, compromises feel fair rather than forced.',
-          es: 'Cuando ambas partes expresan sus necesidades temprano, es más fácil que los acuerdos parezcan justos y no impuestos.',
+          es: 'Cuando ambas partes expresan sus necesidades a tiempo, es más fácil que los acuerdos parezcan justos y no impuestos.',
         },
         {
           en: 'Clear, respectful boundaries do not push people away; they make every relationship lighter and more honest.',
-          es: 'Los límites claros y respetuosos no alejan a las personas; hacen que cada relación sea más ligera y honesta.',
+          es: 'Poner límites claros y con respeto no aleja a la gente: hace que sea más fácil llevarse bien y hablar con sinceridad.',
         },
       ],
       glossary: [
@@ -74,19 +74,19 @@ export const week13Lessons: DayLesson[] = [
           term: 'tackle',
           translation: 'abordar / enfrentar una tarea difícil',
           pronunciation: 'TÁ-kol',
-          usage: 'Verbo muy idiomático para empezar a resolver un reto o problema complejo con determinación.',
+          usage: 'Se usa cuando alguien se pone a resolver una tarea o un problema que exige esfuerzo.',
         },
         {
           term: 'whereas',
           translation: 'mientras que (para contrastar)',
           pronunciation: 'uer-ÁZ',
-          usage: 'Conector elegante para comparar dos preferencias o situaciones opuestas en la misma oración.',
+          usage: 'Conector que sirve para comparar dos preferencias o situaciones opuestas en la misma oración.',
         },
         {
           term: 'peak hours',
-          translation: 'horas pico / momentos de mayor energía',
+          translation: 'horas en que rindes mejor / horas pico (de tráfico o demanda)',
           pronunciation: 'pik ÁU-ers',
-          usage: 'Horas del día en las que una persona rinde mejor mentalmente (o en tráfico/sistemas, mayor demanda).',
+          usage: 'Horas del día en que una persona rinde mejor. Si hablas de tráfico o de un sistema, se refiere a las horas de mayor demanda.',
         },
         {
           term: 'boundaries',
@@ -99,12 +99,12 @@ export const week13Lessons: DayLesson[] = [
     shadowing: [
       {
         en: 'I would rather meet for quiet coffee on Sunday afternoon than stay out late tonight.',
-        es: 'Preferiría vernos para un café tranquilo el domingo por la tarde en lugar de quedarme hasta tarde hoy.',
+        es: 'Preferiría vernos para tomar un café con calma el domingo por la tarde en lugar de quedarme fuera hasta tarde esta noche.',
         pronunciationTip: 'Practica la contracción "I\'d rather" (aid RÁ-der) y recuerda que "rather" va seguido del verbo base sin "to".',
       },
       {
         en: 'To my relief, two of them immediately agreed because they were exhausted as well.',
-        es: 'Para mi alivio, dos de ellos aceptaron de inmediato porque también estaban agotados.',
+        es: 'Me dio alivio que dos de ellos aceptaran de inmediato porque también estaban agotados.',
         pronunciationTip: 'En "exhausted" la "h" es muda (ig-ZÓS-tid) y "relief" acentúa la segunda sílaba (ri-LÍF).',
       },
       {
@@ -114,12 +114,12 @@ export const week13Lessons: DayLesson[] = [
       },
       {
         en: 'We split our shared work cleanly and respect each other’s peak hours.',
-        es: 'Dividimos nuestro trabajo compartido con claridad y respetamos las horas pico de cada uno.',
+        es: 'Nos repartimos bien el trabajo y respetamos las horas en que cada uno rinde mejor.',
         pronunciationTip: 'La "h" de "hours" es muda (ÁU-ers); marca "peak" con vocal larga /iː/ para no confundirlo con "pick".',
       },
       {
         en: 'Clear, respectful boundaries make every relationship lighter and more honest.',
-        es: 'Los límites claros y respetuosos hacen que cada relación sea más ligera y honesta.',
+        es: 'Los límites claros y respetuosos hacen que sea más fácil llevarse bien y hablar con sinceridad.',
         pronunciationTip: 'En "honest" la "h" es muda (Ó-nist) y "boundaries" suena BÁUN-dris.',
       },
     ],
@@ -130,15 +130,15 @@ export const week13Lessons: DayLesson[] = [
         questionEs: '¿Qué hábito tuvo el hablante durante mucho tiempo antes de aprender a establecer límites?',
         hintEs: 'Mira la segunda oración sobre planes de fin de semana y favores.',
         sampleAnswer: 'The speaker agreed to every weekend plan and extra study favor even when they desperately needed rest.',
-        sampleAnswerEs: 'El hablante aceptaba cada plan de fin de semana y cada favor extra de estudio incluso cuando necesitaba descansar desesperadamente.',
+        sampleAnswerEs: 'El hablante decía que sí a todos los planes del fin de semana y a cada favor que le pedían para estudiar, aunque le hiciera mucha falta descansar.',
       },
       {
         id: 'q2',
         question: 'What alternative did the speaker propose instead of going to the noisy Saturday dinner?',
-        questionEs: '¿Qué alternativa propuso el hablante en lugar de ir a la cena ruidosa del sábado?',
+        questionEs: '¿Qué alternativa propuso el hablante en lugar de ir a cenar el sábado a ese lugar ruidoso?',
         hintEs: 'Revisa la quinta oración entre comillas con "would rather".',
         sampleAnswer: 'They suggested meeting for quiet coffee on Sunday afternoon instead of staying out late on Saturday night.',
-        sampleAnswerEs: 'Sugirió verse para un café tranquilo el domingo por la tarde en lugar de quedarse hasta tarde el sábado por la noche.',
+        sampleAnswerEs: 'Sugirió verse para tomar un café con calma el domingo por la tarde en lugar de quedarse fuera hasta tarde el sábado por la noche.',
       },
       {
         id: 'q3',
@@ -154,7 +154,7 @@ export const week13Lessons: DayLesson[] = [
         questionEs: 'Según la última oración, ¿qué efecto tienen los límites claros y respetuosos en las relaciones?',
         hintEs: 'Lee la última oración del texto.',
         sampleAnswer: 'They do not push people away; instead, they make relationships lighter and more honest.',
-        sampleAnswerEs: 'No alejan a las personas; al contrario, hacen que las relaciones sean más ligeras y honestas.',
+        sampleAnswerEs: 'No alejan a las personas; al contrario, hacen que sea más fácil llevarse bien y hablar con sinceridad.',
       },
     ],
     personalization: [
@@ -163,7 +163,7 @@ export const week13Lessons: DayLesson[] = [
         template: 'Tonight I would rather ___ than ___ because ___.',
         instructionEs: 'Usa "would rather + verbo base ... than + verbo base" para una preferencia específica de hoy.',
         example: 'Tonight I would rather review my system design notes than watch another series episode because I have a mock interview tomorrow.',
-        exampleEs: 'Esta noche preferiría repasar mis apuntes de diseño de sistemas en lugar de ver otro episodio de una serie porque mañana tengo un simulacro de entrevista.',
+        exampleEs: 'Esta noche preferiría repasar mis apuntes de diseño de sistemas en lugar de ver otro episodio de una serie porque mañana tengo una entrevista de práctica.',
       },
       {
         id: 'p2',
@@ -177,7 +177,7 @@ export const week13Lessons: DayLesson[] = [
         template: 'I prefer to work ___, whereas some of my classmates prefer to ___.',
         instructionEs: 'Contrasta tu estilo de trabajo con el de otros usando "whereas".',
         example: 'I prefer to work in short focused blocks without music, whereas some of my classmates prefer to code with lo-fi playlists for hours.',
-        exampleEs: 'Prefiero trabajar en bloques cortos y enfocados sin música, mientras que algunos de mis compañeros prefieren programar con listas lo-fi durante horas.',
+        exampleEs: 'Prefiero trabajar por ratos cortos, con concentración y sin música, mientras que algunos de mis compañeros prefieren programar escuchando listas de música lo-fi durante horas.',
       },
     ],
     speaking: {
@@ -195,9 +195,9 @@ export const week13Lessons: DayLesson[] = [
       ],
       guidingPointsEs: [
         'Describe un momento en el que decir que sí a todo perjudicó tu concentración o tu descanso',
-        'Da dos ejemplos de límites corteses usando "I would rather ... than ..."',
+        'Da dos ejemplos de cómo poner límites con respeto usando "I would rather ... than ..."',
         'Explica tus preferencias generales de estudio o trabajo usando "I prefer to ..."',
-        'Comparte cómo propones alternativas en las que todos ganan para que las personas se sigan sintiendo valoradas',
+        'Comparte cómo propones alternativas que les sirvan a todos para que las personas se sigan sintiendo valoradas',
       ],
     },
     grammar: {
@@ -207,15 +207,15 @@ export const week13Lessons: DayLesson[] = [
       examples: [
         {
           en: 'I would rather meet for coffee on Sunday than stay out late tonight.',
-          es: 'Preferiría vernos para un café el domingo en lugar de quedarme hasta tarde hoy.',
+          es: 'Preferiría vernos para tomar un café el domingo en lugar de quedarme fuera hasta tarde esta noche.',
         },
         {
           en: 'I prefer to tackle my hardest coding tasks early in the morning.',
-          es: 'Prefiero abordar mis tareas más difíciles de programación temprano en la mañana.',
+          es: 'Prefiero empezar por mis tareas de programación más difíciles temprano en la mañana.',
         },
         {
           en: 'Would you rather pair-program today or review the PR asynchronously?',
-          es: '¿Preferirías hacer pair programming hoy o revisar el PR de forma asíncrona?',
+          es: '¿Preferirías programar en pareja hoy o revisar el PR de forma asíncrona?',
         },
       ],
       exercise: {
@@ -242,15 +242,15 @@ export const week13Lessons: DayLesson[] = [
       sentences: [
         {
           en: 'During Monday’s sprint planning session, our team had to estimate a new analytics export feature requested by the product owner.',
-          es: 'Durante la sesión de planificación de sprint del lunes, nuestro equipo tuvo que estimar una nueva función de exportación analítica solicitada por el product owner.',
+          es: 'Durante la sesión de planificación de sprint del lunes, nuestro equipo tuvo que estimar el esfuerzo necesario para una nueva función de exportación de datos analíticos solicitada por el product owner.',
         },
         {
           en: 'At first, the ticket looked tiny, so someone joked that it could not be more than a two-hour coding task.',
-          es: 'Al principio el ticket parecía diminuto, así que alguien bromeó diciendo que no podía ser más que una tarea de programación de dos horas.',
+          es: 'Al principio el ticket parecía muy sencillo, así que alguien bromeó diciendo que no podía tomar más de dos horas de programación.',
         },
         {
           en: 'However, when we opened the legacy reporting service, we immediately spotted warning signs of hidden complexity.',
-          es: 'Sin embargo, cuando abrimos el servicio heredado de reportes, detectamos de inmediato señales de alerta de complejidad oculta.',
+          es: 'Sin embargo, cuando abrimos el servicio heredado de reportes, enseguida vimos señales de que el trabajo era más complejo de lo que parecía.',
         },
         {
           en: 'The test coverage file had not been updated in two years, so our tech lead remarked, "There must be undocumented edge cases in that parser."',
@@ -258,27 +258,27 @@ export const week13Lessons: DayLesson[] = [
         },
         {
           en: 'Another engineer looked at the CSV size limit and warned that exporting fifty thousand rows synchronously might be risky for memory usage.',
-          es: 'Otra ingeniera miró el límite de tamaño de CSV y advirtió que exportar cincuenta mil filas de forma síncrona podría ser riesgoso para el uso de memoria.',
+          es: 'Otra ingeniera revisó el tamaño máximo del archivo CSV y advirtió que exportar cincuenta mil filas de forma síncrona podría consumir demasiada memoria.',
         },
         {
           en: 'We also noticed that the external storage bucket credentials were missing in staging, which meant our first estimate could not be accurate.',
-          es: 'También notamos que faltaban las credenciales del bucket de almacenamiento externo en staging, lo que significaba que nuestra primera estimación no podía ser precisa.',
+          es: 'También notamos que faltaban las credenciales del bucket de almacenamiento externo en staging, así que nuestra primera estimación no podía ser precisa.',
         },
         {
           en: 'Instead of guessing blindly, we broke the story into smaller milestones and reserved half a day for a technical spike.',
-          es: 'En lugar de adivinar a ciegas, dividimos la historia en hitos más pequeños y reservamos medio día para una exploración técnica (spike).',
+          es: 'En lugar de dar una cifra sin tener datos, dividimos la historia de usuario en hitos más pequeños y reservamos medio día para una exploración técnica (spike).',
         },
         {
           en: 'Then we spoke transparently with the product owner about scope creep and proposed delivering basic CSV downloads in version one.',
-          es: 'Luego hablamos con transparencia con el product owner sobre el crecimiento descontrolado del alcance y propusimos entregar descargas CSV básicas en la versión uno.',
+          es: 'Luego hablamos con transparencia con el product owner sobre el riesgo de que el alcance creciera sin control y propusimos entregar descargas CSV básicas en la primera versión.',
         },
         {
           en: 'Custom PDF templates and scheduled weekly emails were moved to the next sprint without issue.',
-          es: 'Las plantillas PDF personalizadas y los correos semanales programados se reprogramaron sin problemas para el siguiente sprint.',
+          es: 'Las plantillas PDF personalizadas y los correos semanales programados se dejaron sin problemas para el siguiente sprint.',
         },
         {
           en: 'Good estimation is never about predicting the future perfectly; it is about surfacing risks early and protecting quality.',
-          es: 'Una buena estimación nunca consiste en predecir el futuro a la perfección; consiste en sacar a la luz los riesgos temprano y proteger la calidad.',
+          es: 'Una buena estimación nunca consiste en predecir el futuro a la perfección; consiste en detectar los riesgos a tiempo y proteger la calidad.',
         },
       ],
       glossary: [
@@ -298,13 +298,13 @@ export const week13Lessons: DayLesson[] = [
           term: 'test coverage',
           translation: 'cobertura de pruebas',
           pronunciation: 'test KÁ-ve-riy',
-          usage: 'Porcentaje o alcance del código que está verificado mediante pruebas automatizadas.',
+          usage: 'Mide qué partes del código se ejecutan al correr las pruebas automatizadas.',
         },
         {
           term: 'technical spike',
           translation: 'exploración técnica / prototipo de investigación',
           pronunciation: 'TÉK-ni-kol spaik',
-          usage: 'Tarea breve con tiempo limitado para investigar una incógnita técnica antes de comprometer una estimación.',
+          usage: 'Tarea breve con tiempo limitado para investigar una incógnita técnica antes de comprometerse con una estimación.',
         },
         {
           term: 'scope creep',
@@ -314,7 +314,7 @@ export const week13Lessons: DayLesson[] = [
         },
         {
           term: 'surfacing risks',
-          translation: 'sacar a la luz riesgos / visibilizar riesgos',
+          translation: 'detectar riesgos y ponerlos sobre la mesa',
           pronunciation: 'SÉR-fa-sing risks',
           usage: 'Expresión muy común en ingeniería para señalar problemas potenciales a tiempo ante el equipo.',
         },
@@ -328,7 +328,7 @@ export const week13Lessons: DayLesson[] = [
       },
       {
         en: 'Exporting fifty thousand rows synchronously might be risky for memory usage.',
-        es: 'Exportar cincuenta mil filas de forma síncrona podría ser riesgoso para el uso de memoria.',
+        es: 'Exportar cincuenta mil filas de forma síncrona podría consumir demasiada memoria.',
         pronunciationTip: 'Pronuncia "thousand" con /θ/ suave (ZÁU-zend) y "synchronously" como SÍN-kro-nas-li.',
       },
       {
@@ -338,12 +338,12 @@ export const week13Lessons: DayLesson[] = [
       },
       {
         en: 'We broke the story into smaller milestones and reserved half a day for a technical spike.',
-        es: 'Dividimos la historia en hitos más pequeños y reservamos medio día para una exploración técnica.',
+        es: 'Dividimos la historia de usuario en hitos más pequeños y reservamos medio día para una exploración técnica.',
         pronunciationTip: 'En "half" la "l" es muda (haf) y en "milestones" el acento va al principio (MÁIL-stouns).',
       },
       {
         en: 'Good estimation is about surfacing risks early and protecting quality.',
-        es: 'Una buena estimación consiste en sacar a la luz los riesgos temprano y proteger la calidad.',
+        es: 'Una buena estimación consiste en detectar los riesgos a tiempo y proteger la calidad.',
         pronunciationTip: 'Marca la "r" suave en "SÉR-fa-sing" y pronuncia "quality" como KUÓ-li-ti.',
       },
     ],
@@ -359,26 +359,26 @@ export const week13Lessons: DayLesson[] = [
       {
         id: 'q2',
         question: 'What memory risk did another engineer point out about exporting fifty thousand rows?',
-        questionEs: '¿Qué riesgo de memoria señaló otra ingeniera respecto a exportar cincuenta mil filas?',
+        questionEs: '¿Qué problema de memoria señaló otra ingeniera al hablar de exportar cincuenta mil filas?',
         hintEs: 'Revisa la quinta oración sobre el formato CSV.',
         sampleAnswer: 'She warned that exporting fifty thousand rows synchronously might be risky for memory usage.',
-        sampleAnswerEs: 'Advirtió que exportar cincuenta mil filas de forma síncrona podría ser riesgoso para el uso de memoria.',
+        sampleAnswerEs: 'Advirtió que exportar cincuenta mil filas de forma síncrona podría consumir demasiada memoria.',
       },
       {
         id: 'q3',
         question: 'What two steps did the team take instead of guessing the estimate blindly?',
-        questionEs: '¿Qué dos pasos tomó el equipo en lugar de adivinar la estimación a ciegas?',
+        questionEs: '¿Qué dos pasos tomó el equipo en vez de dar una cifra sin tener datos?',
         hintEs: 'Consulta la séptima oración sobre los hitos y el spike.',
         sampleAnswer: 'They broke the story into smaller milestones and reserved half a day for a technical spike.',
-        sampleAnswerEs: 'Dividieron la historia en hitos más pequeños y reservaron medio día para una exploración técnica (spike).',
+        sampleAnswerEs: 'Dividieron la historia de usuario en hitos más pequeños y reservaron medio día para una exploración técnica (spike).',
       },
       {
         id: 'q4',
         question: 'How did the team manage scope creep with the product owner?',
         questionEs: '¿Cómo manejó el equipo el crecimiento descontrolado del alcance con el product owner?',
-        hintEs: 'Lee las oraciones ocho y nueve sobre la versión uno y el siguiente sprint.',
+        hintEs: 'Lee las oraciones ocho y nueve sobre la primera versión y el siguiente sprint.',
         sampleAnswer: 'They proposed delivering basic CSV downloads in version one and moved custom PDF templates and scheduled emails to the next sprint.',
-        sampleAnswerEs: 'Propusieron entregar descargas CSV básicas en la versión uno y movieron las plantillas PDF personalizadas y los correos programados al siguiente sprint.',
+        sampleAnswerEs: 'Propusieron entregar descargas CSV básicas en la primera versión y dejaron las plantillas PDF personalizadas y los correos programados para el siguiente sprint.',
       },
     ],
     personalization: [
@@ -387,7 +387,7 @@ export const week13Lessons: DayLesson[] = [
         template: 'If the API takes ten seconds to respond on a small dataset, there must be ___.',
         instructionEs: 'Usa "must be" para una deducción lógica con alta certeza técnica.',
         example: 'If the API takes ten seconds to respond on a small dataset, there must be an N+1 query or a missing database index.',
-        exampleEs: 'Si la API tarda diez segundos en responder con un conjunto de datos pequeño, debe haber una consulta N+1 o un índice faltante en la base de datos.',
+        exampleEs: 'Si la API tarda diez segundos en responder con un conjunto de datos pequeño, debe haber una consulta N+1 o debe faltar un índice en la base de datos.',
       },
       {
         id: 'p2',
@@ -399,7 +399,7 @@ export const week13Lessons: DayLesson[] = [
       {
         id: 'p3',
         template: 'Adding ___ right before the release might be risky, so let’s ___.',
-        instructionEs: 'Usa "might be" para señalar un riesgo posible y proponer control de alcance.',
+        instructionEs: 'Usa "might be" para señalar un riesgo posible y proponer cómo limitar el alcance.',
         example: 'Adding role-based permissions right before the release might be risky, so let’s schedule a spike for the next sprint.',
         exampleEs: 'Agregar permisos basados en roles justo antes del lanzamiento podría ser riesgoso, así que programemos un spike para el próximo sprint.',
       },
@@ -419,9 +419,9 @@ export const week13Lessons: DayLesson[] = [
       ],
       guidingPointsEs: [
         'Describe la funcionalidad solicitada y la suposición optimista inicial',
-        'Deduce una certeza técnica sólida usando "must be"',
+        'Expón una deducción técnica de la que estés casi seguro usando "must be"',
         'Descarta una suposición poco realista usando "can\'t be" y plantea una posibilidad con "might be"',
-        'Propón un hito más pequeño (MVP) y mueve los extras deseables al siguiente sprint',
+        'Propón un hito más pequeño (MVP) y deja las funciones que no son indispensables para el siguiente sprint',
       ],
     },
     grammar: {
@@ -435,11 +435,11 @@ export const week13Lessons: DayLesson[] = [
         },
         {
           en: 'This migration can’t be a two-hour task; it touches twelve database tables.',
-          es: 'Esta migración no puede ser una tarea de dos horas; toca doce tablas de la base de datos.',
+          es: 'Esta migración no puede ser una tarea de dos horas; afecta a doce tablas de la base de datos.',
         },
         {
           en: 'Exporting fifty thousand rows synchronously might be risky for memory.',
-          es: 'Exportar cincuenta mil filas de forma síncrona podría ser riesgoso para la memoria.',
+          es: 'Exportar cincuenta mil filas de forma síncrona podría consumir demasiada memoria.',
         },
       ],
       exercise: {
@@ -466,47 +466,47 @@ export const week13Lessons: DayLesson[] = [
       sentences: [
         {
           en: 'Working with international teammates quickly reveals that polite communication does not look identical in every culture.',
-          es: 'Trabajar con compañeros internacionales revela rápidamente que la comunicación cortés no se ve idéntica en todas las culturas.',
+          es: 'Trabajar con compañeros de otros países te muestra enseguida que la cortesía no se expresa igual en todas las culturas.',
         },
         {
           en: 'In some countries, people prefer warm small talk and indirect suggestions before bringing up any disagreement.',
-          es: 'En algunos países, las personas prefieren una charla amable previa y sugerencias indirectas antes de mencionar cualquier desacuerdo.',
+          es: 'En algunos países, las personas prefieren empezar con una charla amigable y hacer sugerencias indirectas antes de mencionar cualquier desacuerdo.',
         },
         {
           en: 'In others, colleagues jump straight to blunt, efficient feedback because they view directness as a sign of respect.',
-          es: 'En otros, los colegas van directo a un feedback franco y eficiente porque ven la franqueza como una señal de respeto.',
+          es: 'En otros, los compañeros opinan sin rodeos para ahorrar tiempo porque para ellos ser directo es una señal de respeto.',
         },
         {
           en: 'Unless teams talk openly about these styles early on, small tone differences can easily turn into unnecessary tension.',
-          es: 'A menos que los equipos hablen abiertamente sobre estos estilos desde el principio, pequeñas diferencias de tono pueden convertirse fácilmente en tensión innecesaria.',
+          es: 'A menos que los equipos hablen abiertamente sobre estos estilos desde el principio, pequeñas diferencias de tono pueden generar tensión sin necesidad.',
         },
         {
           en: 'During an international hackathon last month, a teammate from Germany wrote a three-word reply to my design proposal: "Not scalable enough."',
-          es: 'Durante un hackatón internacional el mes pasado, un compañero de Alemania escribió una respuesta de tres palabras en inglés a mi propuesta de diseño: "No es suficientemente escalable".',
+          es: 'Durante un hackatón internacional el mes pasado, un compañero de Alemania respondió a mi propuesta de diseño con tres palabras en inglés: "No es suficientemente escalable".',
         },
         {
           en: 'At first I felt stung, until we hopped on a five-minute voice call and I heard how friendly and collaborative he actually sounded.',
-          es: 'Al principio me sentí herido, hasta que entramos a una llamada de voz de cinco minutos y escuché lo amable y colaborativo que realmente sonaba.',
+          es: 'Al principio me dolió el comentario, hasta que hablamos en una llamada de cinco minutos y escuché lo amable y dispuesto a colaborar que estaba.',
         },
         {
           en: 'As long as everyone assumes positive intent, direct feedback stops feeling personal and starts feeling helpful.',
-          es: 'Siempre y cuando todos asuman una intención positiva, el feedback directo deja de sentirse personal y empieza a sentirse útil.',
+          es: 'Siempre y cuando todos den por hecho que los demás actúan de buena fe, los comentarios directos dejan de sentirse como un ataque personal y empiezan a ser útiles.',
         },
         {
           en: 'We agreed that short text messages work well for quick updates, provided that complex critiques include a brief reason or example.',
-          es: 'Acordamos que los mensajes cortos de texto funcionan bien para actualizaciones rápidas, siempre que las críticas complejas incluyan una breve razón o ejemplo.',
+          es: 'Acordamos que los mensajes de texto breves funcionan bien para actualizaciones rápidas, siempre que los comentarios más complejos incluyan una explicación breve o un ejemplo.',
         },
         {
           en: 'Similarly, I learned not to say "maybe later" when I actually mean "no," since vague answers confuse people who expect explicit clarity.',
-          es: 'De igual manera, aprendí a no decir "tal vez después" cuando en realidad quiero decir "no", ya que las respuestas vagas confunden a quienes esperan claridad explícita.',
+          es: 'De igual manera, aprendí a no decir "tal vez después" cuando en realidad quiero decir "no", ya que las respuestas imprecisas confunden a quienes esperan que les hablen con claridad.',
         },
         {
           en: 'Whenever a written comment feels unexpectedly harsh, pausing to ask one calm clarifying question usually solves the misunderstanding in seconds.',
-          es: 'Cada vez que un comentario escrito se siente inesperadamente duro, hacer una pausa para hacer una pregunta aclaratoria tranquila suele resolver el malentendido en segundos.',
+          es: 'Cada vez que un comentario escrito suena más duro de lo que esperabas, tomarte un momento para pedir una aclaración con calma suele resolver el malentendido en segundos.',
         },
         {
           en: 'Cross-cultural collaboration thrives when curiosity replaces snap judgments.',
-          es: 'La colaboración intercultural prospera cuando la curiosidad reemplaza los juicios apresurados.',
+          es: 'Colaborar entre culturas es más fácil cuando tienes curiosidad en vez de sacar conclusiones apresuradas.',
         },
       ],
       glossary: [
@@ -526,11 +526,11 @@ export const week13Lessons: DayLesson[] = [
           term: 'stung',
           translation: 'herido / molesto momentáneamente',
           pronunciation: 'stang',
-          usage: 'Participio de "sting"; en sentido figurado expresa un pequeño pinchazo emocional tras una crítica.',
+          usage: 'Participio de "sting"; en sentido figurado expresa que un comentario o una crítica te dolió.',
         },
         {
           term: 'positive intent',
-          translation: 'intención positiva / buena fe',
+          translation: 'buena intención / buena fe',
           pronunciation: 'PÓ-zi-tiv in-TÉNT',
           usage: 'Principio de equipo que consiste en asumir que un colega busca ayudar y no atacar.',
         },
@@ -551,27 +551,27 @@ export const week13Lessons: DayLesson[] = [
     shadowing: [
       {
         en: 'Unless teams talk openly about these styles early on, small tone differences can turn into unnecessary tension.',
-        es: 'A menos que los equipos hablen abiertamente sobre estos estilos desde el principio, pequeñas diferencias de tono pueden convertirse en tensión innecesaria.',
+        es: 'A menos que los equipos hablen abiertamente sobre estos estilos desde el principio, pequeñas diferencias de tono pueden generar tensión sin necesidad.',
         pronunciationTip: 'Pronuncia "Unless" con acento en la segunda sílaba (an-LÉS) y cuida las cinco sílabas de "un-NE-ce-ssa-ry".',
       },
       {
         en: 'As long as everyone assumes positive intent, direct feedback starts feeling helpful.',
-        es: 'Siempre y cuando todos asuman una intención positiva, el feedback directo empieza a sentirse útil.',
+        es: 'Siempre y cuando todos den por hecho que los demás actúan de buena fe, los comentarios directos empiezan a resultar útiles.',
         pronunciationTip: 'Enlaza "As long as" como un bloque natural ("az-long-az") y acentúa "in-TÉNT".',
       },
       {
         en: 'Short messages work well, provided that complex critiques include a brief reason or example.',
-        es: 'Los mensajes cortos funcionan bien, siempre que las críticas complejas incluyan una breve razón o ejemplo.',
+        es: 'Los mensajes cortos funcionan bien, siempre que los comentarios más complejos incluyan una explicación breve o un ejemplo.',
         pronunciationTip: 'Pronuncia "critiques" como kri-TÍKS (con "k" al final) y haz pausa breve antes de "provided that".',
       },
       {
         en: 'Vague answers confuse people who expect explicit clarity.',
-        es: 'Las respuestas vagas confunden a quienes esperan claridad explícita.',
+        es: 'Las respuestas imprecisas confunden a quienes esperan que les hablen con claridad.',
         pronunciationTip: 'Pronuncia "vague" en una sola sílaba (veig) y "clarity" como KLÁ-ri-ti.',
       },
       {
         en: 'Cross-cultural collaboration thrives when curiosity replaces snap judgments.',
-        es: 'La colaboración intercultural prospera cuando la curiosidad reemplaza los juicios apresurados.',
+        es: 'Colaborar entre culturas es más fácil cuando tienes curiosidad en vez de sacar conclusiones apresuradas.',
         pronunciationTip: 'En "thrives" pronuncia el sonido /θ/ inicial seguido de "r" (zraivz).',
       },
     ],
@@ -582,7 +582,7 @@ export const week13Lessons: DayLesson[] = [
         questionEs: '¿En qué se diferencian los estilos de comunicación laboral directos e indirectos entre culturas?',
         hintEs: 'Mira las oraciones dos y tres del texto.',
         sampleAnswer: 'Indirect cultures prefer warm small talk and soft suggestions before disagreeing, while direct cultures give blunt, efficient feedback as a sign of respect.',
-        sampleAnswerEs: 'Las culturas indirectas prefieren una charla ligera cordial y sugerencias suaves antes de discrepar, mientras que las culturas directas dan feedback franco y eficiente como señal de respeto.',
+        sampleAnswerEs: 'En las culturas donde se habla de forma indirecta, la gente prefiere empezar con una charla amigable y sugerir las cosas con tacto antes de expresar un desacuerdo. En las culturas donde se habla de forma directa, la gente opina sin rodeos para ahorrar tiempo, como señal de respeto.',
       },
       {
         id: 'q2',
@@ -590,23 +590,23 @@ export const week13Lessons: DayLesson[] = [
         questionEs: '¿Qué ocurrió durante el hackatón internacional cuando el compañero alemán envió una respuesta de tres palabras?',
         hintEs: 'Revisa las oraciones cinco y seis sobre el mensaje y la llamada.',
         sampleAnswer: 'The speaker felt stung at first, but after a five-minute voice call realized the teammate was actually friendly and collaborative.',
-        sampleAnswerEs: 'El hablante se sintió herido al principio, pero tras una llamada de voz de cinco minutos se dio cuenta de que el compañero era realmente amable y colaborativo.',
+        sampleAnswerEs: 'Al principio le dolió el comentario, pero tras una llamada de voz de cinco minutos se dio cuenta de que el compañero era amable y estaba dispuesto a colaborar.',
       },
       {
         id: 'q3',
         question: 'What condition did the team agree on for using short text messages?',
-        questionEs: '¿Qué condición acordó el equipo para usar mensajes cortos de texto?',
+        questionEs: '¿Qué condición acordó el equipo para usar mensajes de texto breves?',
         hintEs: 'Consulta la octava oración con "provided that".',
         sampleAnswer: 'Short messages work well for quick updates, provided that complex critiques include a brief reason or example.',
-        sampleAnswerEs: 'Los mensajes cortos funcionan bien para actualizaciones rápidas, siempre que las críticas complejas incluyan una breve razón o ejemplo.',
+        sampleAnswerEs: 'Los mensajes cortos funcionan bien para actualizaciones rápidas, siempre que los comentarios más complejos incluyan una explicación breve o un ejemplo.',
       },
       {
         id: 'q4',
         question: 'Why did the speaker decide to stop saying "maybe later" when they really mean "no"?',
         questionEs: '¿Por qué decidió el hablante dejar de decir "tal vez después" cuando en realidad quiere decir "no"?',
-        hintEs: 'Lee la novena oración sobre las respuestas vagas.',
+        hintEs: 'Lee la novena oración sobre las respuestas imprecisas.',
         sampleAnswer: 'Because vague answers confuse colleagues who expect explicit clarity.',
-        sampleAnswerEs: 'Porque las respuestas vagas confunden a los colegas que esperan claridad explícita.',
+        sampleAnswerEs: 'Porque las respuestas imprecisas confunden a los colegas que esperan que les hablen con claridad.',
       },
     ],
     personalization: [
@@ -615,21 +615,21 @@ export const week13Lessons: DayLesson[] = [
         template: 'Unless we clarify ___ in writing, remote teammates might misunderstand ___.',
         instructionEs: 'Usa "Unless" (= si no / a menos que) con verbo en afirmativo para prevenir un malentendido.',
         example: 'Unless we clarify deadlines in UTC in writing, remote teammates might misunderstand the release time.',
-        exampleEs: 'A menos que aclaremos las fechas límite en UTC por escrito, los compañeros remotos podrían malinterpretar la hora del lanzamiento.',
+        exampleEs: 'A menos que dejemos por escrito los plazos con la hora en UTC, quienes trabajan a distancia podrían entender mal la hora del lanzamiento.',
       },
       {
         id: 'p2',
         template: 'I don’t mind receiving very direct feedback as long as ___.',
         instructionEs: 'Usa "as long as" para establecer una condición sana de comunicación.',
         example: 'I don’t mind receiving very direct feedback as long as it focuses on the code rather than my personality.',
-        exampleEs: 'No me importa recibir feedback muy directo siempre y cuando se enfoque en el código y no en mi personalidad.',
+        exampleEs: 'No me molesta recibir comentarios muy directos siempre y cuando se centren en el código y no en mi personalidad.',
       },
       {
         id: 'p3',
         template: 'Asynchronous chat works great for our team, provided that ___.',
         instructionEs: 'Usa "provided that" en un registro profesional para fijar una norma de equipo.',
         example: 'Asynchronous chat works great for our team, provided that urgent blockers are escalated to a quick call.',
-        exampleEs: 'El chat asíncrono funciona muy bien para nuestro equipo, siempre que los bloqueos urgentes se escalen a una llamada rápida.',
+        exampleEs: 'El chat asíncrono funciona muy bien para nuestro equipo, siempre que pasemos a una llamada breve si hay un bloqueo urgente.',
       },
     ],
     speaking: {
@@ -646,10 +646,10 @@ export const week13Lessons: DayLesson[] = [
         'Explain when to switch from text chat to a quick voice or video call',
       ],
       guidingPointsEs: [
-        'Compara los estilos de feedback directo e indirecto en equipos internacionales',
-        'Usa "unless" para explicar un error que cometen los equipos cuando omiten aclarar expectativas',
+        'Compara cómo se dan comentarios de forma directa e indirecta en equipos internacionales',
+        'Usa "unless" para explicar un error que cometen los equipos cuando no aclaran qué esperan unos de otros',
         'Usa "as long as" y "provided that" para establecer dos normas claras de equipo',
-        'Explica cuándo conviene pasar del chat de texto a una llamada rápida de voz o video',
+        'Explica cuándo conviene pasar del chat de texto a una llamada breve de voz o video',
       ],
     },
     grammar: {
@@ -663,11 +663,11 @@ export const week13Lessons: DayLesson[] = [
         },
         {
           en: 'Direct feedback feels helpful as long as everyone assumes positive intent.',
-          es: 'El feedback directo se siente útil siempre y cuando todos asuman buena fe.',
+          es: 'Un comentario directo resulta útil siempre y cuando todos den por hecho que se hizo con buena intención.',
         },
         {
           en: 'We can keep meetings minimal, provided that decisions are documented clearly.',
-          es: 'Podemos mantener las reuniones al mínimo, siempre que las decisiones queden documentadas con claridad.',
+          es: 'Podemos hacer solo las reuniones necesarias, siempre que las decisiones queden documentadas con claridad.',
         },
       ],
       exercise: {
@@ -694,7 +694,7 @@ export const week13Lessons: DayLesson[] = [
       sentences: [
         {
           en: 'When an application grows from fifty test users to fifty thousand daily visitors, a single server and database quickly run out of breathing room.',
-          es: 'Cuando una aplicación crece de cincuenta usuarios de prueba a cincuenta mil visitantes diarios, un solo servidor y una base de datos se quedan rápidamente sin margen de respiro.',
+          es: 'Cuando una aplicación crece de cincuenta usuarios de prueba a cincuenta mil visitantes diarios, un solo servidor y una base de datos pronto se quedan cortos.',
         },
         {
           en: 'In system design interviews, engineers start by identifying read-heavy bottlenecks before choosing scaling strategies.',
@@ -706,27 +706,27 @@ export const week13Lessons: DayLesson[] = [
         },
         {
           en: 'In order to avoid repeating identical database queries, you can introduce an in-memory cache like Redis right in front of your database.',
-          es: 'Con el fin de evitar repetir consultas idénticas a la base de datos, puedes introducir una caché en memoria como Redis justo delante de tu base de datos.',
+          es: 'Para evitar repetir consultas idénticas a la base de datos, puedes poner una caché en memoria como Redis entre tu aplicación y la base de datos.',
         },
         {
           en: 'Each cached response carries a short expiration timer so that users still see fresh course updates within a few minutes.',
-          es: 'Cada respuesta en caché lleva un temporizador corto de expiración para que los usuarios sigan viendo actualizaciones frescas de los cursos en pocos minutos.',
+          es: 'Cada respuesta en caché se guarda solo por un rato para que los usuarios puedan ver los cambios en los cursos al cabo de unos minutos.',
         },
         {
           en: 'Caching alone reduces repeated reads, yet your application servers can still become overloaded during peak exam seasons.',
-          es: 'La caché por sí sola reduce las lecturas repetidas, pero tus servidores de aplicación aún pueden sobrecargarse durante las temporadas pico de exámenes.',
+          es: 'La caché por sí sola reduce las lecturas repetidas, pero los servidores de tu aplicación aún pueden sobrecargarse en las semanas de más exámenes.',
         },
         {
           en: 'In order to scale horizontally, teams run multiple stateless server instances behind a load balancer.',
-          es: 'Para escalar horizontalmente, los equipos ejecutan múltiples instancias de servidor sin estado detrás de un balanceador de carga.',
+          es: 'Para escalar horizontalmente, los equipos ponen en marcha varias instancias del servidor sin estado detrás de un balanceador de carga.',
         },
         {
           en: 'The load balancer distributes incoming requests evenly so that no single machine crashes under sudden traffic spikes.',
-          es: 'El balanceador de carga distribuye las solicitudes entrantes de manera uniforme para que ninguna máquina individual falle bajo picos repentinos de tráfico.',
+          es: 'El balanceador de carga distribuye las solicitudes entrantes de forma pareja para que ninguna máquina se caiga cuando sube de golpe el tráfico.',
         },
         {
           en: 'If one instance goes down for maintenance, the remaining nodes keep serving traffic smoothly without interrupting students.',
-          es: 'Si una instancia se apaga por mantenimiento, los nodos restantes siguen atendiendo el tráfico sin interrumpir a los estudiantes.',
+          es: 'Si una instancia se apaga por mantenimiento, los demás nodos siguen atendiendo las solicitudes sin que se interrumpa el servicio para los estudiantes.',
         },
         {
           en: 'To verify that every layer works under pressure, engineers also monitor cache hit rates and response latency after each major release.',
@@ -734,13 +734,13 @@ export const week13Lessons: DayLesson[] = [
         },
         {
           en: 'Explaining why each component exists—not just naming buzzwords—is what turns a diagram into real engineering design.',
-          es: 'Explicar por qué existe cada componente —no solo nombrar palabras de moda— es lo que convierte un diagrama en verdadero diseño de ingeniería.',
+          es: 'Explicar por qué existe cada componente —en vez de limitarse a repetir términos de moda— es lo que hace que un diagrama se convierta en un diseño técnico de verdad.',
         },
       ],
       glossary: [
         {
           term: 'read-heavy',
-          translation: 'intensivo en lecturas',
+          translation: 'con muchas más lecturas que escrituras',
           pronunciation: 'rid-HÉ-vi',
           usage: 'Sistema donde las consultas de lectura superan ampliamente a las escrituras (como catálogos, blogs o feeds).',
         },
@@ -748,13 +748,13 @@ export const week13Lessons: DayLesson[] = [
           term: 'in-memory cache',
           translation: 'caché en memoria (RAM)',
           pronunciation: 'in-MÉ-mo-ri kash',
-          usage: 'Capa ultrarrápida de almacenamiento en RAM (como Redis o Memcached) para responder sin ir al disco.',
+          usage: 'Guarda en RAM datos de uso frecuente para responder rápido sin tener que consultar el disco (por ejemplo, con Redis o Memcached).',
         },
         {
           term: 'scale horizontally',
           translation: 'escalar horizontalmente',
           pronunciation: 'skéil ho-ri-ZÓN-ta-li',
-          usage: 'Aumentar capacidad agregando más servidores en paralelo en lugar de comprar una sola máquina gigante.',
+          usage: 'Aumentar la capacidad agregando más servidores en paralelo en lugar de comprar una sola máquina gigante.',
         },
         {
           term: 'stateless',
@@ -772,34 +772,34 @@ export const week13Lessons: DayLesson[] = [
           term: 'traffic spikes',
           translation: 'picos de tráfico',
           pronunciation: 'TRÁ-fik spaiks',
-          usage: 'Aumentos bruscos y repentinos en el número de usuarios conectados al mismo tiempo.',
+          usage: 'Aumentos repentinos de tráfico, por ejemplo, cuando se conectan muchos usuarios de golpe.',
         },
       ],
     },
     shadowing: [
       {
         en: 'In order to avoid repeating identical database queries, you can introduce an in-memory cache.',
-        es: 'Con el fin de evitar repetir consultas idénticas a la base de datos, puedes introducir una caché en memoria.',
+        es: 'Para evitar repetir consultas idénticas a la base de datos, puedes agregar una caché en memoria.',
         pronunciationTip: 'Pronuncia "cache" exactamente como "cash" (kash) y enlaza "In order to" fluidamente.',
       },
       {
         en: 'Each cached response carries a short expiration timer so that users still see fresh updates.',
-        es: 'Cada respuesta en caché lleva un temporizador corto de expiración para que los usuarios sigan viendo actualizaciones frescas.',
-        pronunciationTip: 'La "-ed" de "cached" suena como /t/ (kasht); marca el acento en "ex-pi-RÁI-shon" / "ex-pi-RÉI-shon".',
+        es: 'Cada respuesta en caché se guarda solo por un rato para que los usuarios puedan ver los cambios pronto.',
+        pronunciationTip: 'La "-ed" de "cached" suena como /t/ (kasht); marca el acento en "ex-pi-RÉI-shon".',
       },
       {
         en: 'In order to scale horizontally, teams run multiple stateless server instances behind a load balancer.',
-        es: 'Para escalar horizontalmente, los equipos ejecutan múltiples instancias de servidor sin estado detrás de un balanceador de carga.',
+        es: 'Para escalar horizontalmente, los equipos ponen en marcha varias instancias del servidor sin estado detrás de un balanceador de carga.',
         pronunciationTip: 'Acentúa "ho-ri-ZÓN-ta-li" y pronuncia "stateless" con claridad (STÉIT-les).',
       },
       {
         en: 'The load balancer distributes incoming requests evenly so that no single machine crashes.',
-        es: 'El balanceador de carga distribuye las solicitudes entrantes de manera uniforme para que ninguna máquina falle.',
+        es: 'El balanceador de carga distribuye las solicitudes entrantes de forma pareja para que ninguna máquina se caiga.',
         pronunciationTip: 'Acentúa la segunda sílaba en "dis-TRÍ-biuts" y pronuncia "evenly" como Í-ven-li.',
       },
       {
         en: 'Explaining why each component exists is what turns a diagram into real engineering design.',
-        es: 'Explicar por qué existe cada componente es lo que convierte un diagrama en verdadero diseño de ingeniería.',
+        es: 'Explicar por qué existe cada componente es lo que hace que un diagrama se convierta en un diseño técnico de verdad.',
         pronunciationTip: 'En "design" la "g" es muda (di-ZÁIN); haz una breve pausa para enfatizar "real engineering design".',
       },
     ],
@@ -810,31 +810,31 @@ export const week13Lessons: DayLesson[] = [
         questionEs: '¿Qué deberían identificar primero los ingenieros en una entrevista de diseño de sistemas antes de elegir herramientas de escalado?',
         hintEs: 'Mira la segunda oración sobre el primer paso.',
         sampleAnswer: 'They should identify read-heavy bottlenecks before choosing scaling strategies.',
-        sampleAnswerEs: 'Deberían identificar cuellos de botella intensivos en lecturas antes de elegir estrategias de escalado.',
+        sampleAnswerEs: 'Deberían identificar cuellos de botella por exceso de consultas de lectura antes de elegir estrategias de escalado.',
       },
       {
         id: 'q2',
         question: 'Why does each cached response include a short expiration timer?',
-        questionEs: '¿Por qué cada respuesta en caché incluye un temporizador corto de expiración?',
+        questionEs: '¿Por qué cada respuesta en caché se guarda solo por un rato?',
         hintEs: 'Revisa la quinta oración con "so that".',
         sampleAnswer: 'So that users still see fresh course updates within a few minutes instead of outdated data.',
-        sampleAnswerEs: 'Para que los usuarios sigan viendo actualizaciones frescas de los cursos en pocos minutos en lugar de datos desactualizados.',
+        sampleAnswerEs: 'Para que los usuarios puedan ver los cambios en los cursos al cabo de unos minutos en lugar de datos desactualizados.',
       },
       {
         id: 'q3',
         question: 'How do teams scale horizontally when application servers become overloaded?',
-        questionEs: '¿Cómo escalan horizontalmente los equipos cuando los servidores de aplicación se sobrecargan?',
+        questionEs: '¿Cómo escalan horizontalmente los equipos cuando los servidores de la aplicación se sobrecargan?',
         hintEs: 'Consulta la séptima oración sobre instancias y balanceo.',
         sampleAnswer: 'They run multiple stateless server instances behind a load balancer.',
-        sampleAnswerEs: 'Ejecutan múltiples instancias de servidor sin estado detrás de un balanceador de carga.',
+        sampleAnswerEs: 'Ponen en marcha varias instancias del servidor sin estado detrás de un balanceador de carga.',
       },
       {
         id: 'q4',
         question: 'What happens when one server instance goes down for maintenance in a load-balanced setup?',
-        questionEs: '¿Qué sucede cuando una instancia de servidor se apaga por mantenimiento en una configuración con balanceador de carga?',
+        questionEs: '¿Qué sucede cuando una instancia de servidor se apaga por mantenimiento en un sistema con balanceador de carga?',
         hintEs: 'Lee la novena oración sobre los nodos restantes.',
         sampleAnswer: 'The remaining nodes keep serving traffic smoothly without interrupting users.',
-        sampleAnswerEs: 'Los nodos restantes siguen atendiendo el tráfico sin problemas y sin interrumpir a los usuarios.',
+        sampleAnswerEs: 'Los demás nodos siguen atendiendo las solicitudes sin problemas, sin que se interrumpa el servicio para los usuarios.',
       },
     ],
     personalization: [
@@ -843,27 +843,27 @@ export const week13Lessons: DayLesson[] = [
         template: 'In order to reduce latency on our ___, we could add ___.',
         instructionEs: 'Usa "In order to + verbo base" para justificar una optimización de arquitectura.',
         example: 'In order to reduce latency on our product search page, we could add a Redis cache with a five-minute expiration.',
-        exampleEs: 'Con el fin de reducir la latencia en nuestra página de búsqueda de productos, podríamos agregar una caché de Redis con una expiración de cinco minutos.',
+        exampleEs: 'Para reducir la latencia en nuestra página de búsqueda de productos, podríamos agregar una caché de Redis que solo guarde las respuestas durante cinco minutos.',
       },
       {
         id: 'p2',
         template: 'We keep our backend servers stateless so that ___.',
         instructionEs: 'Usa "so that + sujeto + verbo" para explicar el beneficio de una decisión de diseño.',
         example: 'We keep our backend servers stateless so that we can spin up extra instances during traffic spikes.',
-        exampleEs: 'Mantenemos nuestros servidores backend sin estado para que podamos levantar instancias adicionales durante picos de tráfico.',
+        exampleEs: 'Mantenemos nuestros servidores de backend sin estado para poder levantar instancias adicionales durante picos de tráfico.',
       },
       {
         id: 'p3',
         template: 'We serve static images through a CDN so that users ___.',
         instructionEs: 'Practica explicar propósito técnico combinando infraestructura con experiencia de usuario.',
         example: 'We serve static images through a CDN so that users in different countries load pages much faster.',
-        exampleEs: 'Servimos imágenes estáticas a través de una CDN para que los usuarios en distintos países carguen las páginas mucho más rápido.',
+        exampleEs: 'Entregamos las imágenes estáticas a través de una CDN para que las páginas carguen mucho más rápido para los usuarios de distintos países.',
       },
     ],
     speaking: {
       title: 'Mini System Design Pitch: Scaling a Popular App',
       promptEs:
-        "Habla durante 270 segundos para explicar cómo aumentarías la capacidad de una aplicación web que acaba de hacerse viral (como un catálogo de cursos o una tienda de entradas). Explica la finalidad de cada componente (caché, temporizador de caducidad, servidores sin estado y balanceador de carga) usando \"in order to\" y \"so that\".",
+        "Habla durante 270 segundos para explicar cómo aumentarías la capacidad de una aplicación web que acaba de hacerse viral (como un catálogo de cursos o una tienda de entradas). Explica la finalidad de cada componente (caché, tiempo de expiración de la caché, servidores sin estado y balanceador de carga) usando \"in order to\" y \"so that\".",
       promptEn:
         'Speak for 270 seconds explaining how you would scale a web application that just went viral (such as a course catalog or ticket store). Explain the purpose of each component (cache, expiration timer, stateless servers, load balancer) using "in order to" and "so that".',
       durationSeconds: 270,
@@ -874,10 +874,10 @@ export const week13Lessons: DayLesson[] = [
         'Mention one reliability benefit during maintenance or traffic spikes',
       ],
       guidingPointsEs: [
-        'Describe el cuello de botella cuando el tráfico salta de 50 a 50 000 usuarios',
-        'Explica la caché y los temporizadores de expiración usando "in order to" y "so that"',
+        'Describe el cuello de botella cuando el tráfico sube de golpe de 50 a 50 000 usuarios',
+        'Explica la caché y cómo se decide cuánto tiempo guardar los datos usando "in order to" y "so that"',
         'Explica el escalado horizontal con instancias sin estado y un balanceador de carga',
-        'Menciona un beneficio de confiabilidad durante mantenimientos o picos de tráfico',
+        'Menciona una ventaja para mantener el servicio disponible durante el mantenimiento o los picos de tráfico',
       ],
     },
     grammar: {
@@ -887,21 +887,21 @@ export const week13Lessons: DayLesson[] = [
       examples: [
         {
           en: 'In order to avoid repeated queries, we introduced an in-memory cache.',
-          es: 'Con el fin de evitar consultas repetidas, introdujimos una caché en memoria.',
+          es: 'Para evitar consultas repetidas, agregamos una caché en memoria.',
         },
         {
           en: 'We add an expiration timer so that users always see fresh data.',
-          es: 'Agregamos un temporizador de expiración para que los usuarios siempre vean datos frescos.',
+          es: 'Limitamos el tiempo que se guardan los datos en caché para que los usuarios siempre vean datos actualizados.',
         },
         {
           en: 'We replicate the database so that read traffic does not block writes.',
-          es: 'Replicamos la base de datos para que el tráfico de lectura no bloquee las escrituras.',
+          es: 'Replicamos la base de datos para que las consultas de lectura no bloqueen las escrituras.',
         },
       ],
       exercise: {
         type: 'choice',
         prompt: 'Elige la estructura correcta de propósito: "We placed a load balancer in front of the API ___ incoming traffic is distributed evenly."',
-        promptEs: 'Elige la estructura correcta de propósito: "Colocamos un balanceador de carga delante de la API ___ el tráfico entrante se distribuya de manera uniforme."',
+        promptEs: 'Elige la estructura que expresa correctamente la finalidad: "Colocamos un balanceador de carga delante de la API ___ el tráfico entrante se reparta de forma pareja."',
         options: ['in order to', 'so that', 'for to', 'due to'],
         answer: 'so that',
         feedbackEs:
@@ -922,43 +922,43 @@ export const week13Lessons: DayLesson[] = [
       sentences: [
         {
           en: 'With only two days left in this ninety-day challenge, I opened my very first audio recording from Day 0 to hear how far I had come.',
-          es: 'Con solo dos días restantes en este reto de noventa días, abrí mi primera grabación, la del día 0 para escuchar cuánto había avanzado.',
+          es: 'Cuando solo quedaban dos días para terminar este reto de noventa días, abrí mi primera grabación, la del Día 0, para escuchar cuánto había avanzado.',
         },
         {
           en: 'Before I started this routine, I had studied English grammar passively for years without ever speaking aloud for five minutes straight.',
-          es: 'Antes de empezar esta rutina, había estudiado gramática inglesa de forma pasiva durante años sin haber hablado jamás en voz alta cinco minutos seguidos.',
+          es: 'Antes de empezar esta rutina, había estudiado gramática del inglés de forma pasiva durante años sin haber hablado jamás en voz alta cinco minutos seguidos.',
         },
         {
           en: 'Back then, I had convinced myself that fluency belonged only to people who lived abroad or had natural talent.',
-          es: 'En aquel entonces, me había convencido de que la fluidez pertenecía solo a personas que vivían en el extranjero o tenían talento natural.',
+          es: 'En aquel entonces, me había convencido de que solo se podía hablar con fluidez si vivías en el extranjero o tenías un talento natural.',
         },
         {
           en: 'Hearing my Day 0 voice made me smile because I paused after every third word and translated every sentence from Spanish in my head.',
-          es: 'Escuchar mi voz del Día 0 me hizo sonreír porque me detenía cada tres palabras y traducía cada oración del español en mi cabeza.',
+          es: 'Escuchar cómo hablaba en el Día 0 me hizo sonreír porque me detenía cada tres palabras y traducía cada oración mentalmente desde el español.',
         },
         {
           en: 'By the end of Month 1, however, I had built the habit of reading and shadowing out loud even on tiring university days.',
-          es: 'Sin embargo, para el final del Mes 1, había adquirido el hábito de leer y hacer shadowing en voz alta incluso en días universitarios agotadores.',
+          es: 'Sin embargo, al terminar el Mes 1, había adquirido el hábito de leer en voz alta y repetir lo que escuchaba incluso después de días agotadores en la universidad.',
         },
         {
           en: 'There were definitely evenings when I felt exhausted and used survival mode instead of skipping the day altogether.',
-          es: 'Definitivamente hubo noches en las que me sentí agotado y usé el modo supervivencia en lugar de saltarme el día por completo.',
+          es: 'Sí hubo noches en las que me sentí agotado y recurrí al modo supervivencia en lugar de saltarme el día por completo.',
         },
         {
           en: 'Looking back, those imperfect twenty-five-minute sessions mattered even more than the energetic ones because they kept the chain unbroken.',
-          es: 'Mirando atrás, esas sesiones imperfectas de veinticinco minutos importaron incluso más que las llenas de energía porque mantuvieron la cadena intacta.',
+          es: 'Ahora que miro hacia atrás, esas sesiones imperfectas de veinticinco minutos fueron aún más valiosas que las de los días en que tenía mucha energía porque me ayudaron a mantener la racha.',
         },
         {
           en: 'By the time Month 3 arrived, I had already practiced explaining architectures, negotiating deadlines, and telling structured stories in English.',
-          es: 'Para cuando llegó el Mes 3, ya había practicado explicar arquitecturas, negociar plazos y contar historias estructuradas en inglés.',
+          es: 'Para cuando llegó el Mes 3, ya había practicado cómo explicar arquitecturas, negociar plazos y contar historias bien organizadas en inglés.',
         },
         {
           en: 'Discipline stopped feeling like punishment once I noticed that my mouth could finally keep up with my thoughts.',
-          es: 'La disciplina dejó de sentirse como castigo en cuanto noté que mi boca por fin podía seguir el ritmo de mis pensamientos.',
+          es: 'La disciplina dejó de parecerme un castigo en cuanto noté que por fin podía hablar al ritmo de mis ideas.',
         },
         {
           en: 'Consistency quietly transformed something I had feared for years into a daily skill I truly own.',
-          es: 'La constancia transformó silenciosamente algo que había temido durante años en una habilidad diaria que realmente poseo.',
+          es: 'La constancia fue transformando sin que me diera cuenta algo que había temido durante años en una habilidad que domino y uso a diario.',
         },
       ],
       glossary: [
@@ -966,7 +966,7 @@ export const week13Lessons: DayLesson[] = [
           term: 'passively',
           translation: 'de forma pasiva',
           pronunciation: 'PÁ-siv-li',
-          usage: 'Aprender solo leyendo o mirando videos sin producir activamente voz ni escritura.',
+          usage: 'Aprender solo leyendo o mirando videos sin practicar el habla ni la escritura.',
         },
         {
           term: 'abroad',
@@ -982,9 +982,9 @@ export const week13Lessons: DayLesson[] = [
         },
         {
           term: 'unbroken',
-          translation: 'intacta / sin romperse',
+          translation: 'sin interrupciones',
           pronunciation: 'an-BRÓU-ken',
-          usage: 'Describe una racha o cadena de hábitos que se mantuvo viva sin cortes.',
+          usage: 'Describe una racha que se mantuvo sin pausas.',
         },
         {
           term: 'keep up with',
@@ -1003,27 +1003,27 @@ export const week13Lessons: DayLesson[] = [
     shadowing: [
       {
         en: 'Before I started this routine, I had studied English grammar passively for years.',
-        es: 'Antes de empezar esta rutina, había estudiado gramática inglesa de forma pasiva durante años.',
+        es: 'Antes de empezar esta rutina, había estudiado gramática del inglés de forma pasiva durante años.',
         pronunciationTip: 'Reduce "I had" a "I\'d" (aid) si hablas rápido, y pronuncia "routine" con acento al final (ru-TÍN).',
       },
       {
         en: 'I had convinced myself that fluency belonged only to people who lived abroad.',
-        es: 'Me había convencido de que la fluidez pertenecía solo a personas que vivían en el extranjero.',
+        es: 'Me había convencido de que solo se podía hablar con fluidez si vivías en el extranjero.',
         pronunciationTip: 'La "-ed" de "convinced" suena /t/ (kon-VÍNST) y "abroad" lleva vocal abierta /ɔː/ (a-BRÓD).',
       },
       {
         en: 'Those imperfect twenty-five-minute sessions mattered even more because they kept the chain unbroken.',
-        es: 'Esas sesiones imperfectas de veinticinco minutos importaron incluso más porque mantuvieron la cadena intacta.',
+        es: 'Esas sesiones imperfectas de veinticinco minutos fueron aún más valiosas porque me ayudaron a mantener la racha.',
         pronunciationTip: 'Acentúa "im-PÉR-fekt" y "un-BRÓU-ken" para dar fuerza emotiva a la reflexión.',
       },
       {
         en: 'By the time Month 3 arrived, I had already practiced explaining architectures in English.',
-        es: 'Para cuando llegó el Mes 3, ya había practicado explicar arquitecturas en inglés.',
+        es: 'Para cuando llegó el Mes 3, ya había practicado cómo explicar arquitecturas en inglés.',
         pronunciationTip: 'Enlaza "had already" suavemente ("ha-dol-RÉ-di") y marca "ÁR-ki-tek-chers".',
       },
       {
         en: 'Consistency quietly transformed something I had feared for years into a daily skill I truly own.',
-        es: 'La constancia transformó silenciosamente algo que había temido durante años en una habilidad diaria que realmente poseo.',
+        es: 'La constancia fue transformando sin que me diera cuenta algo que había temido durante años en una habilidad que domino y uso a diario.',
         pronunciationTip: 'Pronuncia "quietly" en tres sílabas (KUÁI-et-li) y cierra con firmeza en "truly own".',
       },
     ],
@@ -1034,31 +1034,31 @@ export const week13Lessons: DayLesson[] = [
         questionEs: '¿Cómo había estudiado inglés el hablante antes de empezar la rutina de noventa días?',
         hintEs: 'Mira la segunda oración usando Past Perfect.',
         sampleAnswer: 'They had studied English grammar passively for years without ever speaking aloud for five minutes straight.',
-        sampleAnswerEs: 'Había estudiado gramática inglesa de forma pasiva durante años sin haber hablado jamás en voz alta durante cinco minutos seguidos.',
+        sampleAnswerEs: 'Había estudiado gramática del inglés de forma pasiva durante años sin haber hablado jamás en voz alta durante cinco minutos seguidos.',
       },
       {
         id: 'q2',
         question: 'What false belief about fluency had the speaker held in the past?',
-        questionEs: '¿Qué falsa creencia sobre la fluidez había mantenido el hablante en el pasado?',
+        questionEs: '¿Qué idea equivocada tenía sobre hablar inglés con fluidez?',
         hintEs: 'Revisa la tercera oración sobre vivir en el extranjero y el talento.',
         sampleAnswer: 'They had convinced themselves that fluency belonged only to people who lived abroad or had natural talent.',
-        sampleAnswerEs: 'Se había convencido de que la fluidez pertenecía solo a las personas que vivían en el extranjero o tenían talento natural.',
+        sampleAnswerEs: 'Se había convencido de que solo se podía hablar con fluidez si vivías en el extranjero o tenías un talento natural.',
       },
       {
         id: 'q3',
         question: 'Why did the imperfect twenty-five-minute survival-mode sessions matter so much?',
-        questionEs: '¿Por qué importaron tanto las sesiones imperfectas de veinticinco minutos en modo supervivencia?',
-        hintEs: 'Consulta la séptima oración sobre la cadena.',
+        questionEs: '¿Por qué fueron tan valiosas las sesiones imperfectas de veinticinco minutos en modo supervivencia?',
+        hintEs: 'Consulta la séptima oración sobre cómo mantuvo la racha.',
         sampleAnswer: 'Because they kept the habit chain unbroken even on exhausting days.',
-        sampleAnswerEs: 'Porque mantuvieron la cadena del hábito intacta incluso en los días agotadores.',
+        sampleAnswerEs: 'Porque ayudaron a mantener la racha incluso en los días agotadores.',
       },
       {
         id: 'q4',
         question: 'When did discipline stop feeling like a punishment for the speaker?',
-        questionEs: '¿Cuándo dejó la disciplina de sentirse como un castigo para el hablante?',
-        hintEs: 'Lee la novena oración sobre su boca y sus pensamientos.',
+        questionEs: '¿Cuándo dejó de parecerle un castigo la disciplina?',
+        hintEs: 'Lee la novena oración sobre cómo pudo hablar al ritmo de sus ideas.',
         sampleAnswer: 'Once they noticed that their mouth could finally keep up with their thoughts.',
-        sampleAnswerEs: 'En cuanto notó que su boca por fin podía seguir el ritmo de sus pensamientos.',
+        sampleAnswerEs: 'En cuanto notó que por fin podía hablar al ritmo de sus ideas.',
       },
     ],
     personalization: [
@@ -1074,7 +1074,7 @@ export const week13Lessons: DayLesson[] = [
         template: 'By the end of the second month, I had already noticed that ___.',
         instructionEs: 'Usa "By the end of... I had already..." para destacar un punto de quiebre en tu proceso.',
         example: 'By the end of the second month, I had already noticed that I was no longer translating simple phrases word for word.',
-        exampleEs: 'Para el final del segundo mes, ya había notado que ya no traducía frases sencillas palabra por palabra.',
+        exampleEs: 'Al terminar el segundo mes, me había dado cuenta de que ya no traducía frases sencillas palabra por palabra.',
       },
       {
         id: 'p3',
@@ -1099,9 +1099,9 @@ export const week13Lessons: DayLesson[] = [
       ],
       guidingPointsEs: [
         'Describe tus hábitos y miedos con el inglés antes de empezar el Día 1 (Past Perfect)',
-        'Recuerda un momento del Mes 1 o 2 en el que el modo supervivencia te mantuvo en marcha',
-        'Destaca dos habilidades concretas que ya habías construido para el Mes 3',
-        'Explica qué te enseñó esta disciplina sobre aprender habilidades difíciles de ingeniería también',
+        'Recuerda un momento del Mes 1 o 2 en el que el modo supervivencia te ayudó a seguir con la rutina',
+        'Destaca dos habilidades concretas que ya habías desarrollado para el Mes 3',
+        'Explica qué aprendiste con esta disciplina que también te sirva para aprender habilidades difíciles de ingeniería',
       ],
     },
     grammar: {
@@ -1119,7 +1119,7 @@ export const week13Lessons: DayLesson[] = [
         },
         {
           en: 'By the end of Month 1, she had built a rock-solid shadowing habit.',
-          es: 'Para el final del Mes 1, ella había adquirido el hábito de repetir en voz alta lo que escuchaba en inglés.',
+          es: 'Al terminar el Mes 1, ella había afianzado el hábito de repetir en voz alta lo que escuchaba en inglés.',
         },
       ],
       exercise: {
@@ -1150,39 +1150,39 @@ export const week13Lessons: DayLesson[] = [
         },
         {
           en: 'She opened with behavioral questions about my capstone project and then moved smoothly into a practical backend design problem.',
-          es: 'Ella comenzó con preguntas conductuales sobre mi proyecto final y luego pasó con fluidez a un problema práctico de diseño backend.',
+          es: 'Ella comenzó con preguntas por competencias sobre mi proyecto final y luego pasó con naturalidad a un problema práctico de diseño backend.',
         },
         {
           en: 'Halfway through, she asked an unexpected question about handling failed background jobs when an external email API goes offline.',
-          es: 'A mitad de camino, hizo una pregunta inesperada sobre cómo manejar tareas en segundo plano fallidas cuando una API externa de correo se cae.',
+          es: 'A mitad de la entrevista, hizo una pregunta inesperada sobre cómo manejar tareas en segundo plano que fallan cuando una API externa de correo se cae.',
         },
         {
           en: 'Instead of panicking in awkward silence, I bought myself a few seconds naturally by saying, "That is a great question; let me think through the failure path for a moment."',
-          es: 'En lugar de entrar en pánico en un silencio incómodo, gané unos segundos con naturalidad diciendo: "Esa es una gran pregunta; déjame pensar un momento en la ruta de fallo".',
+          es: 'En lugar de quedarme en silencio por los nervios, gané unos segundos con naturalidad diciendo: "Buena pregunta; déjame pensar un momento en qué pasaría si algo falla".',
         },
         {
           en: 'Next, I confirmed the constraints so I would not solve the wrong problem: "If I understand correctly, we want automatic retries without sending duplicate emails, right?"',
-          es: 'A continuación, confirmé las restricciones para no resolver el problema equivocado: "Si entiendo correctamente, queremos reintentos automáticos sin enviar correos duplicados, ¿cierto?".',
+          es: 'A continuación, confirmé las restricciones para no resolver algo distinto de lo que me pedían: "Si entiendo correctamente, queremos reintentos automáticos sin enviar correos duplicados, ¿cierto?".',
         },
         {
           en: 'She nodded appreciatively and told me that clarifying requirements before coding is exactly what real teams look for.',
-          es: 'Ella asintió con aprecio y me dijo que aclarar los requisitos antes de programar es exactamente lo que buscan los equipos reales.',
+          es: 'Asintió y me dijo que aclarar los requisitos antes de programar es exactamente lo que buscan los equipos de trabajo.',
         },
         {
           en: 'I walked her through a job queue with exponential backoff, a dead-letter queue for persistent errors, and basic alerting metrics.',
-          es: 'Le expliqué paso a paso una cola de trabajos con retroceso exponencial, una cola de mensajes fallidos para errores persistentes y métricas básicas de alerta.',
+          es: 'Le expliqué paso a paso una cola de tareas con esperas cada vez más largas entre reintentos, una cola de mensajes fallidos para errores persistentes y métricas básicas para generar alertas.',
         },
         {
           en: 'When I briefly forgot one specific term, I paraphrased the concept calmly instead of switching back to Spanish.',
-          es: 'Cuando olvidé brevemente un término específico, parafraseé el concepto con calma en lugar de volver al español.',
+          es: 'Cuando no me salió un término concreto, mantuve la calma y lo expliqué con otras palabras en lugar de volver al español.',
         },
         {
           en: 'In her final feedback, she praised my structured thinking, calm pacing, and clear trade-off explanations.',
-          es: 'En su retroalimentación final, elogió mi pensamiento estructurado, mi ritmo sereno y mis explicaciones claras de las ventajas y desventajas de cada opción técnica.',
+          es: 'En sus comentarios al final, elogió cómo organicé mis ideas, la calma con la que hablé y mis explicaciones claras de las ventajas y desventajas de cada opción técnica.',
         },
         {
           en: 'Walking away from that mock interview, I felt genuinely ready to compete for international engineering roles.',
-          es: 'Al salir de ese simulacro de entrevista, me sentí genuinamente listo para competir por puestos internacionales de ingeniería.',
+          es: 'Al salir de ese simulacro de entrevista, de verdad sentí que estaba listo para competir por puestos internacionales de ingeniería.',
         },
       ],
       glossary: [
@@ -1190,7 +1190,7 @@ export const week13Lessons: DayLesson[] = [
           term: 'mock technical interview',
           translation: 'simulacro de entrevista técnica',
           pronunciation: 'mok TÉK-ni-kol ÍN-ter-viu',
-          usage: 'Práctica realista de entrevista con retroalimentación para entrenar nervios, claridad técnica e inglés.',
+          usage: 'Práctica realista de entrevista con comentarios para aprender a manejar los nervios y explicar temas técnicos con claridad en inglés.',
         },
         {
           term: 'constraints',
@@ -1206,9 +1206,9 @@ export const week13Lessons: DayLesson[] = [
         },
         {
           term: 'exponential backoff',
-          translation: 'retroceso exponencial',
+          translation: 'espera exponencial entre reintentos',
           pronunciation: 'eks-po-NÉN-shol BÁK-of',
-          usage: 'Estrategia que aumenta progresivamente el tiempo de espera entre reintentos (1s, 2s, 4s, 8s) para no saturar un servicio caído.',
+          usage: 'Estrategia que multiplica el tiempo de espera entre reintentos (1s, 2s, 4s, 8s) para no saturar un servicio caído.',
         },
         {
           term: 'dead-letter queue',
@@ -1227,7 +1227,7 @@ export const week13Lessons: DayLesson[] = [
     shadowing: [
       {
         en: 'That is a great question; let me think through the failure path for a moment.',
-        es: 'Esa es una gran pregunta; déjame pensar un momento en la ruta de fallo.',
+        es: 'Buena pregunta; déjame pensar un momento en qué pasaría si algo falla.',
         pronunciationTip: 'Pronuncia "failure" como FÉIL-yer y mantén un tono tranquilo y seguro, sin apurarte.',
       },
       {
@@ -1237,17 +1237,17 @@ export const week13Lessons: DayLesson[] = [
       },
       {
         en: 'Clarifying requirements before coding is exactly what real teams look for.',
-        es: 'Aclarar los requisitos antes de programar es exactamente lo que buscan los equipos reales.',
+        es: 'Aclarar los requisitos antes de programar es exactamente lo que buscan los equipos de trabajo.',
         pronunciationTip: 'Acentúa "KLÁ-ri-fai-ing" y "ex-ÁKT-li" con claridad.',
       },
       {
         en: 'I walked her through a job queue with exponential backoff and a dead-letter queue.',
-        es: 'Le expliqué una cola de trabajos con retroceso exponencial y una cola de mensajes fallidos.',
+        es: 'Le expliqué paso a paso una cola de tareas con esperas cada vez más largas entre reintentos y una cola de mensajes fallidos.',
         pronunciationTip: 'Pronuncia "queue" exactamente como la letra "Q" en inglés (kiú).',
       },
       {
         en: 'When I briefly forgot one term, I paraphrased the concept calmly instead of switching back to Spanish.',
-        es: 'Cuando olvidé brevemente un término, parafraseé el concepto con calma en lugar de volver al español.',
+        es: 'Cuando no me salió un término, mantuve la calma y lo expliqué con otras palabras en lugar de volver al español.',
         pronunciationTip: 'Pronuncia "calmly" sin "l" (KÁM-li) y "paraphrased" terminando en sonido /zd/ (PÁ-ra-freizd).',
       },
     ],
@@ -1258,7 +1258,7 @@ export const week13Lessons: DayLesson[] = [
         questionEs: '¿Qué problema inesperado de backend planteó la desarrolladora senior a mitad del simulacro de entrevista?',
         hintEs: 'Mira la tercera oración sobre tareas en segundo plano y la API de correo.',
         sampleAnswer: 'She asked how to handle failed background jobs when an external email API goes offline.',
-        sampleAnswerEs: 'Preguntó cómo manejar tareas en segundo plano fallidas cuando una API externa de correo se cae.',
+        sampleAnswerEs: 'Preguntó cómo manejar tareas en segundo plano que fallan cuando una API externa de correo se cae.',
       },
       {
         id: 'q2',
@@ -1271,18 +1271,18 @@ export const week13Lessons: DayLesson[] = [
       {
         id: 'q3',
         question: 'What three technical pieces did the speaker include in their proposed solution?',
-        questionEs: '¿Qué tres piezas técnicas incluyó el hablante en su solución propuesta?',
+        questionEs: '¿Qué tres componentes incluyó en la solución que propuso?',
         hintEs: 'Consulta la séptima oración sobre colas y métricas.',
         sampleAnswer: 'A job queue with exponential backoff, a dead-letter queue for persistent errors, and basic alerting metrics.',
-        sampleAnswerEs: 'Una cola de trabajos con retroceso exponencial, una cola de mensajes fallidos para errores persistentes y métricas básicas de alerta.',
+        sampleAnswerEs: 'Una cola de tareas con esperas cada vez más largas entre reintentos, una cola de mensajes fallidos para errores persistentes y métricas básicas para generar alertas.',
       },
       {
         id: 'q4',
         question: 'What did the speaker do when they briefly forgot a specific English term?',
-        questionEs: '¿Qué hizo el hablante cuando olvidó brevemente un término específico en inglés?',
+        questionEs: '¿Qué hizo el hablante cuando no le salió un término concreto en inglés?',
         hintEs: 'Lee la octava oración sobre cómo mantuvo la fluidez.',
         sampleAnswer: 'They paraphrased the concept calmly in English instead of switching back to Spanish.',
-        sampleAnswerEs: 'Parafraseó el concepto con calma en inglés en lugar de volver al español.',
+        sampleAnswerEs: 'Explicó la idea en inglés con calma y con otras palabras en lugar de volver al español.',
       },
     ],
     personalization: [
@@ -1291,21 +1291,21 @@ export const week13Lessons: DayLesson[] = [
         template: 'That is a great question; let me think through ___ for a second before I answer.',
         instructionEs: 'Prepara tu propia frase natural para ganar tiempo pensando en una entrevista técnica.',
         example: 'That is a great question; let me think through the database schema and trade-offs for a second before I answer.',
-        exampleEs: 'Esa es una gran pregunta; déjame pensar un segundo en el esquema de base de datos y los compromisos técnicos antes de responder.',
+        exampleEs: 'Buena pregunta; déjame pensar un segundo en el esquema de base de datos y las ventajas y desventajas antes de responder.',
       },
       {
         id: 'p2',
         template: 'If I understand correctly, the main constraint here is ___, right?',
         instructionEs: 'Usa esta fórmula para aclarar requisitos antes de diseñar o programar una solución.',
         example: 'If I understand correctly, the main constraint here is keeping response latency under two hundred milliseconds, right?',
-        exampleEs: 'Si entiendo correctamente, la restricción principal aquí es mantener la latencia de respuesta por debajo de doscientos milisegundos, ¿cierto?',
+        exampleEs: 'Si entiendo correctamente, lo más importante aquí es mantener la latencia de respuesta por debajo de doscientos milisegundos, ¿cierto?',
       },
       {
         id: 'p3',
         template: 'To make sure we are aligned, should I focus on ___ first or ___?',
         instructionEs: 'Formula una pregunta profesional para guiar el enfoque durante una entrevista de diseño.',
         example: 'To make sure we are aligned, should I focus on the API contract first or the caching strategy?',
-        exampleEs: 'Para asegurarnos de estar alineados, ¿debería enfocarme primero en el contrato de la API o en la estrategia de caché?',
+        exampleEs: 'Para asegurarme de que entendí bien, ¿debería enfocarme primero en el contrato de la API o en la estrategia de caché?',
       },
     ],
     speaking: {
@@ -1322,20 +1322,20 @@ export const week13Lessons: DayLesson[] = [
         'Part 4 (60s): Use clarifying phrases ("If I understand correctly...") and close with two smart questions for the interviewer',
       ],
       guidingPointsEs: [
-        'Parte 1 (60 s): Presenta tu pitch tecnológico con Currently / Previously / Going forward',
-        'Parte 2 (90 s): Cuenta una historia real de depuración o proyecto usando el método STAR',
+        'Parte 1 (60 s): Presenta tu perfil técnico con Currently / Previously / Going forward',
+        'Parte 2 (90 s): Cuenta una experiencia real en un proyecto o al corregir un error usando el método STAR',
         'Parte 3 (90 s): Explica una decisión de diseño backend (caché, colas, reintentos o escalado)',
-        'Parte 4 (60 s): Usa frases aclaratorias ("If I understand correctly...") y cierra con dos preguntas inteligentes para el entrevistador',
+        'Parte 4 (60 s): Usa expresiones para pedir aclaraciones ("If I understand correctly...") y cierra con dos preguntas bien pensadas para el entrevistador',
       ],
     },
     grammar: {
       title: 'Ganar tiempo y aclarar preguntas con naturalidad',
       explanationEs:
-        'Incluso los hablantes nativos necesitan segundos para pensar en entrevistas técnicas. En lugar de quedarte en silencio o repetir "ehhh...", usa frases puente profesionales: "That\'s a great question; let me think for a moment..." te da espacio mental con seguridad, mientras que "If I understand correctly, ... right?" o "Just to clarify, do you mean...?" valida requisitos y demuestra criterio profesional.',
+        'Incluso los hablantes nativos necesitan segundos para pensar en entrevistas técnicas. En lugar de quedarte en silencio o repetir "ehhh...", usa frases puente profesionales: "That\'s a great question; let me think for a moment..." te permite hacer una pausa sin perder seguridad, mientras que "If I understand correctly, ... right?" o "Just to clarify, do you mean...?" sirven para confirmar los requisitos y demostrar criterio profesional.',
       examples: [
         {
           en: 'That is a great question; let me think through the trade-offs for a moment.',
-          es: 'Esa es una gran pregunta; déjame pensar un momento en los compromisos técnicos.',
+          es: 'Buena pregunta; déjame pensar un momento en las ventajas y desventajas.',
         },
         {
           en: 'If I understand correctly, we need automatic retries without duplicate charges, right?',
@@ -1343,7 +1343,7 @@ export const week13Lessons: DayLesson[] = [
         },
         {
           en: 'Just to clarify, are we optimizing for low latency or lower storage cost first?',
-          es: 'Solo para aclarar, ¿estamos optimizando primero para baja latencia o menor costo de almacenamiento?',
+          es: 'Solo para aclarar, ¿buscamos reducir primero la latencia o el costo de almacenamiento?',
         },
       ],
       exercise: {
@@ -1375,11 +1375,11 @@ export const week13Lessons: DayLesson[] = [
       sentences: [
         {
           en: "Ninety days ago, I sat at my desk on Day 0, hit record, and struggled to speak for sixty seconds without freezing.",
-          es: "Hace noventa días me senté en mi escritorio el Día 0, presioné grabar y me costó hablar durante sesenta segundos sin quedarme en blanco.",
+          es: "Hace noventa días, en el Día 0, me senté frente a mi escritorio, empecé a grabar y me costó hablar durante sesenta segundos sin quedarme en blanco.",
         },
         {
           en: 'At that time, I could read technical documentation silently, yet speaking my own thoughts aloud in English felt like climbing a steep wall.',
-          es: 'En ese momento podía leer documentación técnica en silencio, pero decir mis propios pensamientos en voz alta en inglés se sentía como escalar un muro empinado.',
+          es: 'En ese momento podía leer documentación técnica en silencio, pero decir en voz alta lo que pensaba en inglés me parecía tan difícil como trepar una pared.',
         },
         {
           en: 'Since January, I have completed ninety consecutive lessons of comprehensible input, shadowing, active writing, and daily speaking challenges.',
@@ -1387,31 +1387,31 @@ export const week13Lessons: DayLesson[] = [
         },
         {
           en: 'I have moved from short A1 survival sentences to explaining software architectures, giving diplomatic code reviews, and handling five-minute technical interviews.',
-          es: 'He pasado de oraciones cortas de supervivencia A1 a explicar arquitecturas de software, revisar código con tacto y sostener entrevistas técnicas de cinco minutos.',
+          es: 'He pasado de frases básicas de nivel A1 para salir del paso a explicar arquitecturas de software, revisar código con tacto y desenvolverme en entrevistas técnicas de cinco minutos.',
         },
         {
           en: 'More importantly, my relationship with mistakes has changed completely over the last three months.',
-          es: 'Más importante aún, mi relación con los errores ha cambiado por completo durante los últimos tres meses.',
+          es: 'Y lo más importante: en estos últimos tres meses cambió por completo mi forma de reaccionar cuando me equivoco.',
         },
         {
           en: 'Whenever I stumble over a word now, I smile, paraphrase the idea, and keep communicating without losing momentum.',
-          es: 'Ahora, cada vez que tropiezo con una palabra, sonrío, parafraseo la idea y sigo comunicándome sin perder el impulso.',
+          es: 'Ahora, cada vez que me trabo con una palabra, sonrío, explico la idea con otras palabras y sigo hablando sin perder el ritmo.',
         },
         {
           en: 'Of course, reaching a solid B1 milestone is not the finish line; it is the launchpad for everything that comes next.',
-          es: 'Por supuesto, alcanzar un hito B1 sólido no es la línea de meta; es la plataforma de lanzamiento para todo lo que viene después.',
+          es: 'Por supuesto, llegar a un nivel B1 sólido no es la meta final: es el punto de partida para todo lo que viene después.',
         },
         {
           en: 'Over the next six months, I am going to push from B1 to B2 by joining weekly English tech meetups and recording architecture walkthroughs for my portfolio.',
-          es: 'Durante los próximos seis meses voy a avanzar de B1 a B2 uniéndome a meetups semanales de tecnología en inglés y grabando explicaciones de arquitectura para mi portafolio.',
+          es: 'Durante los próximos seis meses voy a avanzar de B1 a B2 participando en encuentros semanales de tecnología en inglés y grabando explicaciones de arquitectura para mi portafolio.',
         },
         {
           en: 'I will also keep listening to engineering podcasts daily so that natural idioms and faster native pacing become effortless.',
-          es: 'También seguiré escuchando podcasts de ingeniería todos los días para que las expresiones naturales y el ritmo nativo más rápido se vuelvan sencillos.',
+          es: 'También seguiré escuchando podcasts de ingeniería todos los días para que me resulte fácil entender las expresiones de uso común y seguir el ritmo más rápido de los hablantes nativos.',
         },
         {
           en: 'Today I celebrate a genuine transformation: I am no longer just a silent reader—I am a confident English speaker.',
-          es: 'Hoy celebro una transformación genuina: ya no soy solo un lector silencioso; soy un hablante seguro de inglés.',
+          es: 'Hoy celebro un cambio de verdad: ya no me limito a leer en silencio; ahora hablo inglés con seguridad.',
         },
       ],
       glossary: [
@@ -1447,9 +1447,9 @@ export const week13Lessons: DayLesson[] = [
         },
         {
           term: 'launchpad',
-          translation: 'plataforma de lanzamiento',
+          translation: 'plataforma de lanzamiento / punto de partida (en sentido figurado)',
           pronunciation: 'LÓNCH-pad',
-          usage: 'Base sólida desde la cual despegas hacia una meta todavía más ambiciosa.',
+          usage: 'En sentido figurado se refiere a algo que te prepara para alcanzar una meta más ambiciosa.',
         },
       ],
     },
@@ -1461,22 +1461,22 @@ export const week13Lessons: DayLesson[] = [
       },
       {
         en: 'Since January, I have completed ninety consecutive lessons of input, shadowing, and daily speaking.',
-        es: 'Desde enero he completado noventa lecciones consecutivas de input, shadowing y práctica oral diaria.',
+        es: 'Desde enero he completado noventa lecciones consecutivas de contenido en inglés, shadowing y práctica oral diaria.',
         pronunciationTip: 'Acentúa "kon-SÉ-kiu-tiv" y da energía orgullosa a "have completed".',
       },
       {
         en: 'Whenever I stumble over a word now, I paraphrase the idea and keep communicating without losing momentum.',
-        es: 'Ahora, cada vez que tropiezo con una palabra, parafraseo la idea y sigo comunicándome sin perder el impulso.',
+        es: 'Ahora, cada vez que me trabo con una palabra, explico la idea con otras palabras y sigo hablando sin perder el ritmo.',
         pronunciationTip: 'Enlaza "stumble over" (STÁM-bo-LÓU-ver) y pronuncia "momentum" con acento en MÉN.',
       },
       {
         en: 'Reaching a solid B1 milestone is not the finish line; it is the launchpad for everything that comes next.',
-        es: 'Alcanzar un hito B1 sólido no es la línea de meta; es la plataforma de lanzamiento para todo lo que viene después.',
+        es: 'Llegar a un nivel B1 sólido no es la meta final: es el punto de partida para todo lo que viene después.',
         pronunciationTip: 'Haz una breve pausa dramática tras "finish line" antes de elevar el tono en "launchpad".',
       },
       {
         en: 'I am no longer just a silent reader—I am a confident English speaker.',
-        es: 'Ya no soy solo un lector silencioso; soy un hablante seguro de inglés.',
+        es: 'Ya no me limito a leer en silencio: ahora hablo inglés con seguridad.',
         pronunciationTip: 'Acentúa "no longer" y "confident English speaker" con voz clara, pausada y segura.',
       },
     ],
@@ -1484,26 +1484,26 @@ export const week13Lessons: DayLesson[] = [
       {
         id: 'q1',
         question: 'What contrast does the speaker draw between reading and speaking on Day 0?',
-        questionEs: '¿Qué contraste traza el hablante entre leer y hablar en el Día 0?',
+        questionEs: '¿Qué diferencia señala entre leer y hablar en el Día 0?',
         hintEs: 'Mira la segunda oración sobre documentación técnica y hablar en voz alta.',
         sampleAnswer: 'On Day 0 they could read technical documentation silently, but speaking their own thoughts aloud felt like climbing a steep wall.',
-        sampleAnswerEs: 'El Día 0 podía leer documentación técnica en silencio, pero decir sus propios pensamientos en voz alta se sentía como escalar un muro empinado.',
+        sampleAnswerEs: 'El Día 0 podía leer documentación técnica en silencio, pero decir en voz alta lo que pensaba le parecía tan difícil como trepar una pared.',
       },
       {
         id: 'q2',
         question: 'How has the speaker’s reaction to making mistakes changed over the last three months?',
         questionEs: '¿Cómo ha cambiado la reacción del hablante al cometer errores durante los últimos tres meses?',
-        hintEs: 'Revisa las oraciones cinco y seis sobre tropezar con una palabra.',
+        hintEs: 'Revisa las oraciones cinco y seis sobre trabarse con una palabra.',
         sampleAnswer: 'Now, instead of freezing, they smile, paraphrase the idea, and keep communicating without losing momentum.',
-        sampleAnswerEs: 'Ahora, en lugar de quedarse congelado, sonríe, parafrasea la idea y sigue comunicándose sin perder el impulso.',
+        sampleAnswerEs: 'Ahora, en lugar de quedarse en blanco, sonríe, explica la idea con otras palabras y sigue hablando sin perder el ritmo.',
       },
       {
         id: 'q3',
         question: 'Why does the speaker call B1 a "launchpad" rather than a "finish line"?',
-        questionEs: '¿Por qué llama el hablante al nivel B1 una "plataforma de lanzamiento" en lugar de una "línea de meta"?',
+        questionEs: '¿Por qué llama el hablante al nivel B1 un "punto de partida" en lugar de una "meta final"?',
         hintEs: 'Consulta las oraciones siete y ocho sobre los próximos seis meses.',
         sampleAnswer: 'Because it is the solid starting point for pushing from B1 to B2 through meetups, portfolio walkthroughs, and daily podcasts.',
-        sampleAnswerEs: 'Porque es el punto de partida sólido para avanzar de B1 a B2 mediante meetups, recorridos de portafolio y podcasts diarios.',
+        sampleAnswerEs: 'Porque es el punto de partida sólido para avanzar de B1 a B2 mediante encuentros, explicaciones grabadas para el portafolio y podcasts diarios.',
       },
       {
         id: 'q4',
@@ -1511,7 +1511,7 @@ export const week13Lessons: DayLesson[] = [
         questionEs: '¿Qué hábitos concretos de B1 a B2 planea seguir el hablante durante los próximos seis meses?',
         hintEs: 'Lee las oraciones ocho y nueve usando "going to" y "will".',
         sampleAnswer: 'Joining weekly English tech meetups, recording architecture walkthroughs for their portfolio, and listening to engineering podcasts daily.',
-        sampleAnswerEs: 'Unirse a meetups semanales de tecnología en inglés, grabar recorridos de arquitectura para su portafolio y escuchar podcasts de ingeniería todos los días.',
+        sampleAnswerEs: 'Participar en encuentros semanales de tecnología en inglés, grabar explicaciones de arquitectura para su portafolio y escuchar podcasts de ingeniería todos los días.',
       },
     ],
     personalization: [
@@ -1527,14 +1527,14 @@ export const week13Lessons: DayLesson[] = [
         template: 'Over the next six months, I am going to reach B2 by ___.',
         instructionEs: 'Usa "be going to" para declarar un plan concreto y realista de B1 a B2.',
         example: 'Over the next six months, I am going to reach B2 by attending weekly English developer communities and documenting my projects in English.',
-        exampleEs: 'Durante los próximos seis meses voy a alcanzar el nivel B2 asistiendo a comunidades semanales de desarrolladores en inglés y documentando mis proyectos en inglés.',
+        exampleEs: 'Durante los próximos seis meses voy a alcanzar el nivel B2 asistiendo a reuniones semanales de comunidades de desarrolladores que hablan inglés y documentando mis proyectos en inglés.',
       },
       {
         id: 'p3',
         template: 'I will never forget that learning English is about ___, not ___.',
         instructionEs: 'Resume la lección más valiosa que te llevas al graduarte de DevEnglish 90.',
         example: 'I will never forget that learning English is about daily communication and consistency, not memorizing endless grammar tables.',
-        exampleEs: 'Nunca olvidaré que aprender inglés trata sobre la comunicación diaria y la constancia, no sobre memorizar tablas interminables de gramática.',
+        exampleEs: 'Nunca olvidaré que lo importante al aprender inglés es comunicarse todos los días con constancia, no memorizar tablas interminables de gramática.',
       },
     ],
     speaking: {
@@ -1552,15 +1552,15 @@ export const week13Lessons: DayLesson[] = [
       ],
       guidingPointsEs: [
         'Pasado (Día 0): Describe con honestidad cómo te sentías y hablabas hace noventa días',
-        'Present Perfect (Días 1–90): Destaca los hábitos, temas técnicos y la confianza que has construido',
-        'Cambio de mentalidad: Explica cómo cambió tu relación con los errores y la constancia',
+        'Present Perfect (Días 1–90): Destaca los hábitos que formaste, los temas técnicos que aprendiste y la confianza que ganaste',
+        'Cambio de mentalidad: Explica cómo cambió tu forma de ver los errores y la constancia',
         'Futuro (B1→B2): Comprométete con tres hábitos semanales concretos para los próximos seis meses',
       ],
     },
     grammar: {
       title: 'Síntesis B1: combinar pasado, presente perfecto y planes futuros',
       explanationEs:
-        'Una señal clave de haber alcanzado nivel B1 sólido es cambiar entre tiempos verbales con naturalidad dentro de un mismo discurso: usamos Past Simple ("Ninety days ago, I sat...") para momentos cerrados del pasado; Present Perfect ("Since January, I have completed...") para logros acumulados con impacto hoy; y "be going to" (planes decididos) junto con "will" (promesas y compromisos) para proyectar tu futuro hacia B2.',
+        'Una señal clave de haber alcanzado nivel B1 sólido es cambiar entre tiempos verbales con naturalidad dentro de un mismo discurso: usamos Past Simple ("Ninety days ago, I sat...") para momentos del pasado que ya terminaron; Present Perfect ("Since January, I have completed...") para logros acumulados con impacto hoy; y "be going to" (planes decididos) junto con "will" (promesas y compromisos) para proyectar tu futuro hacia B2.',
       examples: [
         {
           en: "Ninety days ago, I struggled to speak for sixty seconds without freezing.",
@@ -1568,17 +1568,17 @@ export const week13Lessons: DayLesson[] = [
         },
         {
           en: 'Since January, I have built the confidence to explain my code aloud.',
-          es: 'Desde enero he construido la confianza para explicar mi código en voz alta.',
+          es: 'Desde enero he ganado la confianza para explicar mi código en voz alta.',
         },
         {
           en: 'Next month, I am going to join an international meetup and I will keep practicing daily.',
-          es: 'El próximo mes voy a unirme a un meetup internacional y seguiré practicando a diario.',
+          es: 'El próximo mes voy a participar en un encuentro internacional y seguiré practicando a diario.',
         },
       ],
       exercise: {
         type: 'choice',
         prompt: "Elige la combinación verbal correcta que une pasado cerrado, logro acumulado hasta hoy y plan futuro: \"Three months ago I ___ afraid to speak. Since then I ___ ninety lessons, and next month I ___ apply for remote internships.\"",
-        promptEs: "Elige la combinación verbal correcta que une pasado cerrado, logro acumulado hasta hoy y plan futuro: \"Hace tres meses yo ___ miedo de hablar. Desde entonces ___ noventa lecciones y el próximo mes ___ postular a pasantías remotas.\"",
+        promptEs: "Elige la combinación verbal correcta que une un momento del pasado, un logro que llega hasta hoy y un plan futuro: \"Hace tres meses yo ___ miedo de hablar. Desde entonces ___ noventa lecciones y el próximo mes ___ postular a pasantías remotas.\"",
         options: [
           'was / have completed / am going to',
           'have been / completed / going to',
