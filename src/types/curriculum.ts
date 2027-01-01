@@ -1,5 +1,6 @@
 import type {
   ExtraPracticeAiResult,
+  FlashcardTranslationAiResult,
   GrammarAiResult,
   MonologueAiResult,
   ShadowingAiResult,
@@ -9,9 +10,9 @@ import type {
 
 export type CefrLevel = 'A1' | 'A1+' | 'A2' | 'A2+' | 'B1'
 
-export type DayCategory = 'everyday' | 'software' | 'diagnostic'
+export type DayCategory = 'everyday' | 'software'
 
-export type MonthNumber = 0 | 1 | 2 | 3
+export type MonthNumber = 1 | 2 | 3
 
 export interface VocabularyItem {
   term: string
@@ -152,6 +153,12 @@ export interface FlashcardReviewRecord {
   status: FlashcardRating
   reviewCount: number
   updatedAt: number
+}
+
+export interface FlashcardAttemptRecord {
+  id: string
+  written?: { answer: string; revision: number; feedback?: FlashcardTranslationAiResult }
+  audio?: { recordingId: string; blob: Blob; feedback?: ShadowingAiResult }
 }
 
 export interface AppSettingRecord {

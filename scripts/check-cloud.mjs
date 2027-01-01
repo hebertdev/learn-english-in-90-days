@@ -240,7 +240,7 @@ await check(async (device) => {
     button(b, 'Cerrar sesión y borrar').click(),
   ])
   for (const tab of [b, otherTab]) {
-    await button(tab, 'Empezar diagnóstico').waitFor()
+    await button(tab, 'Empezar práctica').waitFor()
     assert.equal(await tab.evaluate(() => sessionStorage.getItem('devenglish.writtenDraft.4')), null)
   }
   assert.equal(await logout.count(), 0)

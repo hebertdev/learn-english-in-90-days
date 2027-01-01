@@ -1068,7 +1068,7 @@ export function Block3Output({
               <span className="rounded-md bg-selected px-2.5 py-0.5 font-mono text-xs font-semibold uppercase tabular-nums text-selected-ink">
                 Reto Oral · Meta {formatTimerSeconds(targetSecs)}
               </span>
-              {lesson.dayId === 0 && (
+              {lesson.dayId === 1 && (
                 <span className="rounded-md bg-success/15 px-2.5 py-0.5 font-mono text-xs font-semibold text-success">
                   Primera grabación
                 </span>

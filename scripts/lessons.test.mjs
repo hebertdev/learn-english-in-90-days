@@ -1,13 +1,16 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
 import { lessons, pairs, readings, render } from './lesson-data.mjs'
+import { checkFlashcardAnswer } from '../src/utils/flashcardAnswer.ts'
 import { grammarSentence, matchesGrammarAnswer } from '../src/utils/grammarExercise.ts'
 import { checkComprehensionAnswer, checkPersonalizationAnswer } from '../src/utils/writtenOutputCheck.ts'
+
+const lessonForDay = (day) => lessons[day - 1]
 
 test('Curso completo: textos bilingües, glosario, duración y resaltado', () => {
   assert.deepEqual(
     lessons.map((d) => d.dayId),
-    Array.from({ length: 91 }, (_, i) => i),
+    Array.from({ length: 90 }, (_, i) => i + 1),
   )
   for (const d of lessons) {
     const s = d.speaking
@@ -70,27 +73,28 @@ test('Gramática: cada hueco recibe su parte de la solución y el audio queda en
     if (e.type === 'fill') assert.ok(matchesGrammarAnswer(e, solved), String(d.dayId))
     if (!n) assert.equal(solved, e.answer)
   }
-  const solve = (i) => grammarSentence(lessons[i].grammar.exercise, true)
+  const solve = (day) => grammarSentence(lessonForDay(day).grammar.exercise, true)
   assert.equal(solve(9), "My classmate doesn't fear technical English anymore.")
   assert.equal(solve(23), 'Normally the API responds fast, but right now it is responding slowly.')
   assert.equal(solve(67), 'If I had a sabbatical year, I would build my own developer tool.')
   assert.equal(solve(88), 'Before joining DevEnglish 90, I had never spoken about my code aloud in English.')
-  assert.ok(matchesGrammarAnswer(lessons[9].grammar.exercise, 'doesn’t'))
-  const firstDay = lessons[1].grammar.exercise
+  assert.ok(matchesGrammarAnswer(lessonForDay(9).grammar.exercise, 'doesn’t'))
+  const firstDay = lessonForDay(1).grammar.exercise
   assert.ok(matchesGrammarAnswer(firstDay, 'Are you ready for day 1?'))
   assert.ok(matchesGrammarAnswer(firstDay, 'are you ready for day 1'))
   assert.ok(!matchesGrammarAnswer(firstDay, 'Is you ready for day 1?'))
-  assert.ok(matchesGrammarAnswer(lessons[16].grammar.exercise, 'Right now I’m writing the README file.'))
+  assert.ok(matchesGrammarAnswer(lessonForDay(16).grammar.exercise, 'Right now I’m writing the README file.'))
   assert.ok(
     matchesGrammarAnswer(
-      lessons[67].grammar.exercise,
+      lessonForDay(67).grammar.exercise,
       "If I had a sabbatical year, I'd build my own developer tool.",
     ),
   )
 })
 
 test('Día 1: nuevo comienzo, estado de ánimo y dos metas anuales', () => {
-  const d = lessons[1]
+  const d = lessonForDay(1)
+  assert.equal(d.date, '2027-01-01')
   for (const { alignment } of pairs(d).filter((p) => p.en.includes('fresh start'))) {
     assert.ok(alignment.some(([a, b]) => a === 'fresh start' && b === 'nuevo comienzo'))
   }
@@ -115,9 +119,38 @@ test('El resaltado conserva juntos los auxiliares y las expresiones sin traducci
     [36, 'read7', 'Did the bill cost a lot', 'La cuenta costó mucho'],
     [70, 'read6', 'By 2:31 PM', 'Para las 2:31 p. m'],
   ]) {
-    const row = pairs(lessons[day]).find((pair) => pair.id === id)
+    const row = pairs(lessonForDay(day)).find((pair) => pair.id === id)
     assert.ok(row, `Día ${day}, ${id}`)
     const result = render(row.en, row.es, row.alignment)
     assert.ok(result.pairMeta.some((pair) => pair.en === en && pair.es === es), `Día ${day}, ${id}`)
   }
+})
+
+test('Traducción de tarjetas: palabras, ubicación de signos y mayúsculas', () => {
+  const model = 'Right now, I’m ready.'
+  assert.deepEqual(checkFlashcardAnswer(" Right  now, I'm ready. ", model), {
+    wordsMatch: true,
+    score: 100,
+    tips: [],
+  })
+  assert.deepEqual(checkFlashcardAnswer("right now I'm, ready!", model), {
+    wordsMatch: true,
+    score: 93,
+    tips: [
+      'En el modelo va «,» después de «Right now».',
+      "En el modelo no va «,» después de «now I'm».",
+      "En el modelo va «.» en lugar de «!» después de «I'm ready».",
+      'Revisa las mayúsculas y minúsculas. El modelo escribe: «Right».',
+    ],
+  })
+  assert.deepEqual(checkFlashcardAnswer('Right now, I am prepared.', model), {
+    wordsMatch: false,
+    score: 40,
+    tips: [],
+  })
+  assert.deepEqual(checkFlashcardAnswer('Right now I’m almost ready', model), {
+    wordsMatch: false,
+    score: 76,
+    tips: ['En el modelo va «,» después de «Right now».', "En el modelo va «.» después de «I'm ready»."],
+  })
 })

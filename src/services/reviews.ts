@@ -1,6 +1,9 @@
-import { db, updateDayProgress } from '../db/database'
-import type { DayLesson, DayProgressRecord, AudioRecordingRecord } from '../types/curriculum'
+import { db, updateDayProgress, updateFlashcardAttempt } from '../db/database'
+import type { DayLesson, DayProgressRecord, AudioRecordingRecord, FlashcardAttemptRecord } from '../types/curriculum'
+import type { SrsFlashcard } from '../utils/srs'
 import {
+  evaluateFlashcardTranslation,
+  evaluateShadowingAudio,
   evaluateSingleComprehensionQuestion,
   evaluateWrittenOutput,
   type AiRuntimeConfig,
@@ -47,6 +50,52 @@ export function reviewAudio(rec: AudioRecordingRecord, run: () => Promise<void>)
   return once(`audio:${rec.id}`, async () => {
     const current = await db.audioRecordings.get(rec.id)
     if (current?.createdAt === rec.createdAt && !current.feedback) await run()
+  })
+}
+
+export function reviewFlashcardTranslation(card: SrsFlashcard, answer: string, aiConfig: AiRuntimeConfig) {
+  return once(`flashcard-writing:${card.id}`, async () => {
+    const written = (await db.flashcardAttempts.get(card.id))?.written
+    if (written?.answer.trim() !== answer) throw Error('La traducción cambió o no se guardó. Inténtalo de nuevo.')
+    if (written.feedback) return
+
+    const feedback = await evaluateFlashcardTranslation({
+      aiConfig,
+      spanish: card.es,
+      reference: card.en,
+      studentAnswer: answer,
+    })
+    await updateFlashcardAttempt(card.id, (current) =>
+      current.written?.answer.trim() === answer
+        ? { ...current, written: { ...current.written, feedback } }
+        : undefined,
+    )
+  })
+}
+
+export function reviewFlashcardAudio(
+  card: SrsFlashcard,
+  audio: NonNullable<FlashcardAttemptRecord['audio']>,
+  aiConfig: AiRuntimeConfig,
+  level: string,
+) {
+  return once(`flashcard-audio:${card.id}`, async () => {
+    const saved = (await db.flashcardAttempts.get(card.id))?.audio
+    if (saved?.recordingId !== audio.recordingId) throw Error('La grabación cambió. Vuelve a analizarla.')
+    if (saved.feedback) return
+
+    const feedback = await evaluateShadowingAudio({
+      aiConfig,
+      audioBlob: audio.blob,
+      expectedPhrase: card.en,
+      translationPrompt: card.es,
+      level,
+    })
+    await updateFlashcardAttempt(card.id, (current) =>
+      current.audio?.recordingId === audio.recordingId
+        ? { ...current, audio: { ...current.audio, feedback } }
+        : undefined,
+    )
   })
 }
 

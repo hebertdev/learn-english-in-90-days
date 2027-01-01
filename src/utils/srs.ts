@@ -23,31 +23,13 @@ const SRS_OFFSETS: Array<{
 
 /**
  * Builds the Spaced Repetition flashcard deck for day N using
- * key phrases from days N, N-1, N-3, and N-7 (when >= 1, or Day 0 for Day 0).
+ * key phrases from days N, N-1, N-3, and N-7 (when >= 1).
  */
 export function buildSrsDeck(
   dayId: number,
   lessonById: Map<number, DayLesson>,
 ): SrsFlashcard[] {
   const cards: SrsFlashcard[] = []
-
-  if (dayId === 0) {
-    const day0 = lessonById.get(0)
-    if (!day0) return cards
-    day0.shadowing.forEach((phrase, phraseIndex) => {
-      cards.push({
-        id: `0::0::${phraseIndex}`,
-        sourceDayId: 0,
-        sourceLabel: 'Día 0 · Calentamiento',
-        intervalTag: 'Hoy (N)',
-        phraseIndex,
-        en: phrase.en,
-        es: phrase.es,
-        pronunciationTip: phrase.pronunciationTip,
-      })
-    })
-    return cards
-  }
 
   for (const { offset, tag } of SRS_OFFSETS) {
     const targetDayId = dayId - offset

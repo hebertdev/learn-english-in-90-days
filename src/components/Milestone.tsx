@@ -10,6 +10,16 @@ import type { AudioRecordingRecord, DayLesson } from '../types/curriculum'
 import { LESSON_BY_ID } from '../data/curriculum'
 import { AudioBlobPlayer } from './AudioBlobPlayer'
 
+const checkpointSpeaking: DayLesson['speaking'] = {
+  ...LESSON_BY_ID.get(1)!.speaking,
+  title: 'My Goals and Progress (60s)',
+  promptEn:
+    'Speak for 60 seconds about how you feel, your English and coding or study goals, and what you have done to reach them.',
+  promptEs:
+    'Habla durante 60 segundos sobre cómo te sientes, tus metas de inglés y de programación o estudio, y qué has hecho para alcanzarlas.',
+  durationSeconds: 60,
+}
+
 export function Milestone({
   lesson,
   recordings,
@@ -40,18 +50,17 @@ export function Milestone({
       setBusy(false)
     }
   }
-  if (!dayId || (dayId % 7 && dayId % 30)) return null
-  const baseline = LESSON_BY_ID.get(0)!
+  if (dayId % 7 && dayId % 30) return null
   return (
     <section className="panel milestone space-y-4">
       {dayId % 30 === 0 && (
         <>
           <h2>Control de voz · Día {dayId}</h2>
           <p>
-            Repite tu presentación de 60 segundos. Compara claridad, pausas y desarrollo de ideas con el{' '}
-            <Link to="/voice">día 0</Link>.
+            {checkpointSpeaking.promptEs} En <Link to="/voice">Mi voz</Link>, compara la claridad y las
+            pausas con tu grabación del Día 1.
           </p>
-          <p>{baseline.speaking.promptEn}</p>
+          <p lang="en">{checkpointSpeaking.promptEn}</p>
           <button
             className="action"
             onClick={() =>
@@ -68,7 +77,7 @@ export function Milestone({
                     dayId,
                     kind: 'checkpoint',
                     phraseIndex: -1,
-                    label: 'Mi presentación de 60 segundos',
+                     label: 'Mis metas y mi progreso',
                   })
               })
             }
@@ -94,7 +103,7 @@ export function Milestone({
                       const speech = await evaluateSpeakingMonologue({
                         aiConfig,
                         audioBlob: rec.blob,
-                        lesson: { ...lesson, speaking: baseline.speaking },
+                         lesson: { ...lesson, speaking: checkpointSpeaking },
                       })
                       await saveFeedback(rec, { speech, model: aiConfig.voice })
                     }),

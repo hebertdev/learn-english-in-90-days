@@ -209,11 +209,7 @@ export function DayWorkspace({
           Día {lesson.dayId} · {lesson.level} · {isSurvival ? 'Sesión corta' : 'Sesión completa'}
         </small>
         <h1>{lesson.title}</h1>
-        <p>
-          {lesson.dayId === 0
-            ? 'Practica sin afectar tu racha. Graba tu primera presentación en el paso 3.'
-            : lesson.topicEs}
-        </p>
+        <p>{lesson.topicEs}</p>
       </div>
       <nav className="steps" aria-label="Pasos de la lección">
         {tabs.map((tab, i) => (
@@ -349,8 +345,8 @@ export function DayWorkspace({
         </p>
       )}
       <nav className="row panel end-step" aria-label="Continuar la práctica">
-        {lesson.dayId > 0 && <Link to={`/day/${lesson.dayId - 1}`}>← Día {lesson.dayId - 1}</Link>}
-        {(dayCompleted || lesson.dayId === 0) && lesson.dayId < 90 && (
+        {lesson.dayId > 1 && <Link to={`/day/${lesson.dayId - 1}`}>← Día {lesson.dayId - 1}</Link>}
+        {dayCompleted && lesson.dayId < 90 && (
           <Link to={`/day/${lesson.dayId + 1}`}>Día {lesson.dayId + 1} →</Link>
         )}
         <span>

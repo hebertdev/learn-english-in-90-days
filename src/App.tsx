@@ -63,6 +63,7 @@ function Day({
   const id = /^\d+$/.test(dayId ?? '') ? Number(dayId) : -1
   const reviews = useLiveQuery(() => db.flashcardReviews.where('dayId').equals(id).toArray(), [id], [])
   const lesson = lessons.get(id)
+  if (id === 0) return <Navigate to="/day/1" replace />
   if (
     !lesson ||
     (block && !/^[1-4]$/.test(block)) ||
@@ -127,7 +128,10 @@ export default function App({ paired }: { paired: boolean }) {
       new Map(CURRICULUM_LESSONS.map((l) => [l.dayId, { ...l, date: getDateIsoForDayId(l.dayId, start) }])),
     [start],
   )
-  const progress = useMemo(() => new Map((days ?? []).map((d) => [d.dayId, d])), [days])
+  const progress = useMemo(
+    () => new Map((days ?? []).filter((d) => lessons.has(d.dayId)).map((d) => [d.dayId, d])),
+    [days, lessons],
+  )
   const presence = useSyncExternalStore(subscribeKeys, keyPresence)
   const available = availableModels(presence)
   const config = configuration(available, prefs.textModel, prefs.voiceModel)
@@ -296,7 +300,16 @@ export default function App({ paired }: { paired: boolean }) {
               />
             }
           />
-          <Route path="/voice" element={<VoiceHistoryView recordings={recordings} lessonById={lessons} />} />
+          <Route
+            path="/voice"
+            element={
+              <VoiceHistoryView
+                recordings={recordings}
+                lessonById={lessons}
+                firstDayMode={progress.get(1)?.mode}
+              />
+            }
+          />
           <Route path="/day/:dayId" element={day} />
           <Route path="/day/:dayId/block/:block" element={day} />
           <Route path="/day/:dayId/survival/:step" element={day} />

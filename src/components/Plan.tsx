@@ -60,24 +60,27 @@ export function Plan({
   const mistakes = frequentErrors(progress.values())
   const current = getDayIdForDateIso(today, start)
   const metrics = computeChallengeMetrics(progress, today, start)
-  const course = Array.from(lessons.values()).slice(1)
+  const course = Array.from(lessons.values())
   const maxUnlockedDay = getMaxUnlockedDay(progress)
   const ongoing = Array.from(progress.values())
     .filter(
       (p) =>
-        p.dayId <= maxUnlockedDay && !isDayCompleted(p) && (p.mode === 'survival' || hasAnyDayActivity(p)),
+        lessons.has(p.dayId) &&
+        p.dayId <= maxUnlockedDay &&
+        !isDayCompleted(p) &&
+        (p.mode === 'survival' || hasAnyDayActivity(p)),
     )
     .map((d) => ({ dayId: d.dayId, updatedAt: d.updatedAt }))
     .concat(
       recordings
-        .filter((r) => r.dayId <= maxUnlockedDay && !isDayCompleted(progress.get(r.dayId)))
+        .filter(
+          (r) => lessons.has(r.dayId) && r.dayId <= maxUnlockedDay && !isDayCompleted(progress.get(r.dayId)),
+        )
         .map((r) => ({ dayId: r.dayId, updatedAt: r.createdAt })),
     )
     .sort((a, b) => b.updatedAt - a.updatedAt)[0]
   const first = course.find((d) => !isDayCompleted(progress.get(d.dayId)))
-  const fresh =
-    !metrics.completedDaysCount && !isDayCompleted(progress.get(0)) && !recordings.some((r) => r.dayId > 0)
-  const id = !first ? 90 : (ongoing?.dayId ?? (fresh ? 0 : first.dayId))
+  const id = !first ? 90 : (ongoing?.dayId ?? first.dayId)
   const state = progress.get(id)
   const lesson = lessons.get(id)!
   const short = state?.mode === 'survival'
@@ -102,24 +105,17 @@ export function Plan({
     ? 'Repasar última lección'
     : activities(id)
       ? 'Continuar práctica'
-      : id === 0
-        ? 'Empezar diagnóstico'
-        : 'Empezar práctica'
+      : 'Empezar práctica'
   return (
     <div className="plan">
       <section className="feature">
         <div className="hero">
           <div className="eyebrow">
             <AudioLines size={17} />{' '}
-            {complete ? 'Reto completado' : id === 0 ? 'Día 0 · Diagnóstico' : `Día ${id} de 90`} <i />{' '}
-            {lesson.level}
+            {complete ? 'Reto completado' : `Día ${id} de 90`} <i /> {lesson.level}
           </div>
-          <h1>{id === 0 ? 'Tu primera práctica' : lesson.title}</h1>
-          <p>
-            {id === 0
-              ? 'Escucha, repite y graba una presentación de 60 segundos para comparar tu progreso.'
-              : lesson.topicEs}
-          </p>
+          <h1>{lesson.title}</h1>
+          <p>{lesson.topicEs}</p>
           <div className="track-label">
             {complete ? '90 días completados' : `Paso ${step + 1} de ${steps.length} · ${steps[step]}`}
           </div>
@@ -181,11 +177,10 @@ export function Plan({
         </aside>
       </section>
       <details className="panel study-guide mt-5 p-5">
-        <summary>Cómo estudiar · Del diagnóstico al día 90</summary>
+        <summary>Cómo estudiar · Del día 1 al día 90</summary>
         <p>
-          El diagnóstico es opcional. Si prefieres empezar ya, abre el <Link to="/day/1">día 1</Link>.
-          Completa todos los pasos de una modalidad para desbloquear el día siguiente. Puedes volver a
-          cualquier día abierto.
+          Empieza en el <Link to="/day/1">día 1</Link>. Completa todos los pasos de una modalidad para
+          desbloquear el día siguiente. Puedes volver a cualquier día abierto.
         </p>
         <ol>
           <li>
@@ -242,17 +237,13 @@ export function Plan({
           Inicio: {formatSpanishDate(start)}
         </button>
       </div>
-      <div className="row plan-links">
-        <Link to="/day/0">
-          <AudioLines size={17} /> Día 0 · Diagnóstico{' '}
-          {isDayCompleted(progress.get(0)) && <Check size={15} />}
-        </Link>
-        {current && current <= maxUnlockedDay && (
+      {current && current <= maxUnlockedDay && (
+        <div className="row plan-links">
           <Link to={`/day/${current}`}>
             Hoy · Día {current} <ArrowRight size={16} />
           </Link>
-        )}
-      </div>
+        </div>
+      )}
       <section className="panel mobile-week">
         <div className="row">
           <button aria-label="Semana anterior" disabled={!week} onClick={() => setWeek(week - 1)}>

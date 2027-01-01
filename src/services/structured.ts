@@ -25,6 +25,7 @@ const item = object({
 const formats: Record<string, object> = {
   single: item,
   grammar: object({ correct: { type: 'boolean' }, feedbackEs: string }),
+  translation: object({ correct: { type: 'boolean' }, feedbackEs: string, suggestedEn: string }),
   written: object({
     overallFeedbackEs: string,
     comprehensionFeedback: array(item),

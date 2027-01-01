@@ -7,6 +7,7 @@ import type {
   BlockKey,
   DayMode,
   DayProgressRecord,
+  FlashcardAttemptRecord,
   FlashcardRating,
   FlashcardReviewRecord,
   RecordingKind,
@@ -17,6 +18,7 @@ class DevEnglishDatabase extends Dexie {
   dayProgress!: EntityTable<DayProgressRecord, 'dayId'>
   audioRecordings!: EntityTable<AudioRecordingRecord, 'id'>
   flashcardReviews!: EntityTable<FlashcardReviewRecord, 'id'>
+  flashcardAttempts!: EntityTable<FlashcardAttemptRecord, 'id'>
   appSettings!: EntityTable<AppSettingRecord, 'key'>
 
   constructor() {
@@ -27,6 +29,7 @@ class DevEnglishDatabase extends Dexie {
       flashcardReviews: '&id, dayId, sourceDayId, status',
       appSettings: '&key',
     })
+    this.version(2).stores({ flashcardAttempts: '&id' })
   }
 }
 
@@ -210,6 +213,18 @@ export async function saveFlashcardReview(params: {
   }
   await db.flashcardReviews.put(record)
   return record
+}
+
+export async function updateFlashcardAttempt(
+  id: string,
+  update: (current: FlashcardAttemptRecord) => FlashcardAttemptRecord | undefined,
+) {
+  return db.transaction('rw', db.flashcardAttempts, async () => {
+    const current = (await db.flashcardAttempts.get(id)) ?? { id }
+    const next = update(current)
+    if (next) await db.flashcardAttempts.put(next)
+    return next
+  })
 }
 
 export async function setAppSetting(key: string, value: string): Promise<void> {

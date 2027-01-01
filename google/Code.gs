@@ -1,4 +1,4 @@
-// Web app privada de DevEnglish. Configura las propiedades indicadas en README.md.
+// Aplicación web personal con acceso por secreto. Consulta docs/sincronizacion.md.
 function preparar() {
   const props = PropertiesService.getScriptProperties()
   if ((props.getProperty('SYNC_SECRET') || '').length < 32)

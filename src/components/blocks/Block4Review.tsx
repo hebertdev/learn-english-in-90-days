@@ -1,6 +1,7 @@
 import { modelLabel } from '../../services/models'
 import { ModelCredit } from '../ModelCredit'
 import { useMemo, useState } from 'react'
+import { useLiveQuery } from 'dexie-react-hooks'
 import {
   CheckCircle2,
   ChevronLeft,
@@ -8,13 +9,11 @@ import {
   Layers,
   Loader2,
   Mic,
-  RefreshCw,
   Sparkles,
   Square,
-  Volume2,
   XCircle,
 } from 'lucide-react'
-import { db, saveFlashcardReview, updateDayProgress } from '../../db/database'
+import { db, saveFlashcardReview, updateDayProgress, updateFlashcardAttempt } from '../../db/database'
 import { once } from '../../services/reviews'
 import { frequentErrors } from '../../services/rubric'
 import { useAudioRecorder } from '../../hooks/useAudioRecorder'
@@ -29,8 +28,8 @@ import type {
 import { buildSrsDeck, type SrsFlashcard } from '../../utils/srs'
 import { grammarSentence, matchesGrammarAnswer } from '../../utils/grammarExercise'
 import { AlignedBilingualPair } from '../AlignedBilingualText'
-import { AudioBlobPlayer } from '../AudioBlobPlayer'
 import { EnglishLineWithControls, SpeakButton } from '../AudioTranslateControls'
+import { FlashcardFeedback } from './FlashcardFeedback'
 
 interface Block4ReviewProps {
   lesson: DayLesson
@@ -62,7 +61,8 @@ export function Block4Review({
   const recorder = useAudioRecorder()
   const [recordingCard, setRecordingCard] = useState<SrsFlashcard>()
   const [recordingStatus, setRecordingStatus] = useState<string>()
-  const [cardAudio, setCardAudio] = useState<Record<string, Blob>>({})
+  const [cardWriting, setCardWriting] = useState<Record<string, { answer: string; savedRevision?: number }>>({})
+  const [attemptError, setAttemptError] = useState<{ id: string; message: string }>()
   const recordingBusy = Boolean(recordingStatus) || recorder.isRecording
 
   // Extra AI Practice State
@@ -88,7 +88,16 @@ export function Block4Review({
   const safeIndex = activeDeck.length > 0 ? Math.min(cardIndex, activeDeck.length - 1) : 0
   const currentCard = (recordingBusy && recordingCard) || activeDeck[safeIndex]
   const isFlipped = currentCard && flippedCardId === currentCard.id
-  const responseAudio = currentCard && cardAudio[currentCard.id]
+  const cardId = currentCard?.id
+  const storedAttempt = useLiveQuery(() => (cardId ? db.flashcardAttempts.get(cardId) : undefined), [cardId])
+  const attempt = storedAttempt?.id === cardId ? storedAttempt : undefined
+  const responseAudio = attempt?.audio
+  const draft = cardId ? cardWriting[cardId] : undefined
+  const savedWriting = attempt?.written
+  const writtenAnswer =
+    draft && (savedWriting?.revision ?? 0) < (draft.savedRevision ?? Infinity)
+      ? draft.answer
+      : (savedWriting?.answer ?? '')
 
   const rememberedCount = fullDeck.filter((c) => reviewById.get(c.id)?.status === 'remembered').length
   const reviewMoreCount = fullDeck.filter((c) => reviewById.get(c.id)?.status === 'review_more').length
@@ -107,19 +116,47 @@ export function Block4Review({
     setFlippedCardId(isFlipped ? undefined : currentCard.id)
   }
 
+  const saveWrittenAnswer = (id: string, answer: string) => {
+    const next = { answer }
+    setCardWriting((drafts) => ({ ...drafts, [id]: next }))
+    setAttemptError(undefined)
+    void updateFlashcardAttempt(id, (current) => ({
+      ...current,
+      written: {
+        answer,
+        revision: (current.written?.revision ?? 0) + 1,
+        feedback: current.written?.answer.trim() === answer.trim() ? current.written.feedback : undefined,
+      },
+    }))
+      .then((saved) => {
+        setCardWriting((drafts) =>
+          drafts[id] === next ? { ...drafts, [id]: { ...next, savedRevision: saved?.written?.revision } } : drafts,
+        )
+      })
+      .catch(() => {
+        setAttemptError({ id, message: 'No se pudo guardar la traducción en este navegador.' })
+      })
+  }
+
   const toggleRecording = async () => {
     if (!currentCard || isFlipped || recordingStatus) return
     const card = currentCard
+    setAttemptError(undefined)
     setRecordingStatus(recorder.isRecording ? 'Preparando el audio…' : 'Preparando el micrófono…')
     try {
       if (recorder.isRecording) {
         const result = await recorder.stopRecording()
-        if (result) setCardAudio((previous) => ({ ...previous, [card.id]: result.blob }))
+        if (result) {
+          const audio = { recordingId: crypto.randomUUID(), blob: result.blob }
+          await updateFlashcardAttempt(card.id, (current) => ({ ...current, audio }))
+        }
       } else {
         tts.stop()
         setRecordingCard(card)
         await recorder.startRecording()
       }
+    } catch {
+      setAttemptError({ id: card.id, message: 'No se pudo guardar la grabación en este navegador.' })
     } finally {
       setRecordingStatus(undefined)
     }
@@ -217,7 +254,7 @@ export function Block4Review({
           aiConfig,
           lesson,
           hardPhrases,
-          focusErrors: frequentErrors(await db.dayProgress.toArray())
+          focusErrors: frequentErrors((await db.dayProgress.toArray()).filter((day) => lessonById.has(day.dayId)))
             .slice(0, 2)
             .map(([name]) => name),
         })
@@ -243,8 +280,9 @@ export function Block4Review({
               </h3>
             </div>
             <p className="mt-0.5 text-xs text-muted">
-              Lee la tarjeta en español y graba tu respuesta en inglés. Luego voltea la tarjeta para
-              escucharte y comparar con la frase y su pronunciación.
+              Traduce la frase al inglés, por escrito o en voz alta. Al voltear la tarjeta verás la
+              respuesta modelo y podrás comparar tu texto o tu grabación. Tus respuestas y análisis se
+              guardan en este navegador.
             </p>
           </div>
 
@@ -293,25 +331,14 @@ export function Block4Review({
             >
               {!isFlipped ? (
                 <>
-                  <button
-                    type="button"
-                    onClick={flipCard}
-                    disabled={recordingBusy}
-                    className="flex min-h-[128px] w-full flex-col items-center justify-center rounded-xl p-2 text-center"
-                  >
+                  <div className="flex min-h-[128px] flex-col items-center justify-center p-2 text-center">
                     <span className="rounded-full border border-line bg-surface px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-muted">
-                      Dilo en inglés en voz alta
+                      Traduce al inglés
                     </span>
                     <span className="font-brand mt-4 text-lg font-bold tracking-[-0.02em] text-ink sm:text-xl">
                       {currentCard.es}
                     </span>
-                    {!recordingBusy && (
-                      <span className="mt-4 inline-flex items-center gap-1.5 text-xs font-medium text-accent">
-                        <RefreshCw strokeWidth={1.75} className="h-3.5 w-3.5" />
-                        Haz clic para voltear tarjeta
-                      </span>
-                    )}
-                  </button>
+                  </div>
                   <div className="flex flex-col items-center gap-2 border-t border-line pt-4 text-center">
                     {recorder.isSupported ? (
                       <button
@@ -338,7 +365,7 @@ export function Block4Review({
                       </button>
                     ) : (
                       <p className="text-xs text-muted">
-                        No se puede grabar en este navegador. Puedes decir la frase y voltear la tarjeta.
+                        No se puede grabar en este navegador. Puedes responder por escrito.
                       </p>
                     )}
                     {recorder.error && recordingCard?.id === currentCard.id && (
@@ -352,21 +379,27 @@ export function Block4Review({
                       </p>
                     )}
                   </div>
+                  <div className="space-y-2 border-t border-line pt-4">
+                    <label htmlFor="flashcard-answer" className="block text-sm font-semibold text-ink">
+                      Escribe tu traducción en inglés
+                    </label>
+                    <textarea
+                      id="flashcard-answer"
+                      lang="en"
+                      rows={2}
+                      maxLength={600}
+                      spellCheck={false}
+                      autoCorrect="off"
+                      autoCapitalize="off"
+                      disabled={recordingBusy}
+                      value={writtenAnswer}
+                      onChange={(event) => saveWrittenAnswer(currentCard.id, event.currentTarget.value)}
+                      className="w-full rounded-lg border border-line-strong bg-surface p-2 text-sm text-ink"
+                    />
+                  </div>
                 </>
               ) : (
-                <div
-                  onClick={flipCard}
-                  role="button"
-                  tabIndex={0}
-                  aria-label={`${currentCard.en}. Volver a la frase en español`}
-                  onKeyDown={(e) => {
-                    if (e.target === e.currentTarget && (e.key === 'Enter' || e.key === ' ')) {
-                      e.preventDefault()
-                      flipCard()
-                    }
-                  }}
-                  className="flex flex-col items-center justify-center rounded-xl p-2 text-center"
-                >
+                <div className="flex flex-col items-center justify-center p-2 text-center">
                   <span className="rounded-full border border-primary/40 bg-surface px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-selected-ink">
                     Respuesta en inglés
                   </span>
@@ -374,7 +407,6 @@ export function Block4Review({
                     en={currentCard.en}
                     es={currentCard.es}
                     showEs
-                    stopPropagation
                     surface="selected"
                     glossary={lessonById.get(currentCard.sourceDayId)?.reading.glossary}
                     enClassName="font-brand mt-3 text-lg font-bold leading-relaxed tracking-[-0.02em] text-ink sm:text-xl"
@@ -388,27 +420,20 @@ export function Block4Review({
                   </p>
                 </div>
               )}
-              {isFlipped && (
-                <div className="space-y-3 border-t border-primary/25 pt-4 text-center">
-                  {responseAudio && (
-                    <div
-                      role="group"
-                      aria-label="Tu respuesta grabada"
-                      className="flex flex-col items-center gap-2"
-                    >
-                      <p className="text-xs font-semibold text-selected-ink">Tu respuesta grabada</p>
-                      <AudioBlobPlayer blob={responseAudio} />
-                    </div>
-                  )}
-                  <button
-                    type="button"
-                    onClick={() => tts.speak(currentCard.en, `srs-${currentCard.id}`)}
-                    className="inline-flex min-h-10 items-center gap-2 rounded-lg bg-primary px-4 py-2 text-xs font-semibold text-on-primary transition-colors hover:bg-primary-hover active:bg-primary-pressed"
-                  >
-                    <Volume2 strokeWidth={1.75} className="h-4 w-4" />
-                    Escuchar pronunciación
-                  </button>
-                </div>
+              <FlashcardFeedback
+                card={currentCard}
+                revealed={isFlipped}
+                writtenAnswer={writtenAnswer}
+                attempt={attempt}
+                level={lessonById.get(currentCard.sourceDayId)?.level ?? lesson.level}
+                tts={tts}
+                aiConfig={aiConfig}
+                onOpenAiSettings={onOpenAiSettings}
+              />
+              {attemptError && attemptError.id === cardId && (
+                <p role="alert" className="text-sm text-danger">
+                  {attemptError.message}
+                </p>
               )}
             </div>
 
@@ -435,33 +460,38 @@ export function Block4Review({
                 </button>
               </div>
 
-              {isFlipped ? (
-                <div className="flex items-center gap-2">
-                  <button
-                    type="button"
-                    onClick={() => handleRateCard('review_more')}
-                    className="h-10 rounded-lg border border-warning/50 bg-warning/15 px-4 text-xs font-semibold text-warning transition-colors hover:bg-warning/25"
-                  >
-                    Repasar más
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => handleRateCard('remembered')}
-                    className="h-10 rounded-lg border border-success/50 bg-success/15 px-4 text-xs font-semibold text-success transition-colors hover:bg-success/25"
-                  >
-                    Lo recordé
-                  </button>
-                </div>
-              ) : (
+              <div className="flex flex-wrap items-center gap-2">
                 <button
                   type="button"
                   disabled={recordingBusy}
                   onClick={flipCard}
-                  className="h-10 rounded-lg bg-primary px-4 text-xs font-semibold text-on-primary transition-colors hover:bg-primary-hover active:bg-primary-pressed disabled:opacity-50"
+                  className={`h-10 rounded-lg px-4 text-xs font-semibold transition-colors disabled:opacity-50 ${
+                    isFlipped
+                      ? 'border border-line bg-surface text-ink hover:bg-surface-hover'
+                      : 'bg-primary text-on-primary hover:bg-primary-hover active:bg-primary-pressed'
+                  }`}
                 >
-                  Voltear tarjeta
+                  {isFlipped ? 'Volver a intentar' : 'Voltear tarjeta'}
                 </button>
-              )}
+                {isFlipped && (
+                  <>
+                    <button
+                      type="button"
+                      onClick={() => handleRateCard('review_more')}
+                      className="h-10 rounded-lg border border-warning/50 bg-warning/15 px-4 text-xs font-semibold text-warning transition-colors hover:bg-warning/25"
+                    >
+                      Repasar más tarde
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => handleRateCard('remembered')}
+                      className="h-10 rounded-lg border border-success/50 bg-success/15 px-4 text-xs font-semibold text-success transition-colors hover:bg-success/25"
+                    >
+                      Lo recordé
+                    </button>
+                  </>
+                )}
+              </div>
             </div>
           </div>
         ) : (
@@ -650,7 +680,7 @@ export function Block4Review({
                 <p className="mt-0.5 text-xs text-muted">
                   Genera un mini-diálogo nuevo y un quiz usando el tema de hoy
                   {reviewMoreCount > 0
-                    ? ` y tus ${reviewMoreCount} flashcards marcadas como "Repasar más".`
+                    ? ` y tus ${reviewMoreCount} flashcards marcadas como "Repasar más tarde".`
                     : ' para reforzar tu retención.'}
                 </p>
               </div>

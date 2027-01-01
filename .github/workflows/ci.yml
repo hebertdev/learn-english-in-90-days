@@ -1,0 +1,36 @@
+name: Verificación
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 26
+      - run: npm install --global pnpm@12.30.1
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm lint
+      - run: pnpm test
+      - run: pnpm build
+      - name: Probar la interfaz y la sincronización simulada en Chrome
+        run: |
+          export CHROME_BIN="$(command -v google-chrome)"
+          pnpm preview --host 127.0.0.1 --port 5478 --strictPort &
+          preview=$!
+          trap 'kill "$preview" 2>/dev/null || true' EXIT
+          curl --retry 10 --retry-delay 1 --retry-connrefused --fail --silent --show-error --output /dev/null http://127.0.0.1:5478/
+          pnpm check:ui
+          pnpm check:cloud

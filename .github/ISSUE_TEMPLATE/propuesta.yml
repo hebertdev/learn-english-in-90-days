@@ -1,0 +1,24 @@
+name: Proponer una mejora
+description: Una idea para estudiar, desarrollar o documentar la aplicación.
+title: "[Propuesta] "
+body:
+  - type: textarea
+    id: necesidad
+    attributes:
+      label: ¿Quién encuentra la dificultad y en qué situación?
+      description: Describe un ejemplo sin datos de estudiantes.
+    validations:
+      required: true
+  - type: textarea
+    id: cambio
+    attributes:
+      label: Cambio propuesto y alternativas
+      description: Considera el uso sin cuenta, accesibilidad, privacidad y compatibilidad de copias.
+    validations:
+      required: true
+  - type: textarea
+    id: criterios
+    attributes:
+      label: ¿Cómo podríamos comprobar que funciona?
+    validations:
+      required: true

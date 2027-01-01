@@ -24,6 +24,7 @@ const single = z
 export const schemas: Record<string, z.ZodType> = {
   single,
   grammar: z.object({ correct: z.boolean(), feedbackEs: z.string().trim().min(1) }),
+  translation: z.object({ correct: z.boolean(), feedbackEs: s.trim().min(1), suggestedEn: s.trim() }),
   written: z.object({
     overallFeedbackEs: s.nullish().transform((v) => v ?? ''),
     comprehensionFeedback: z

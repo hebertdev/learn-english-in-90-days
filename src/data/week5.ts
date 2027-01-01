@@ -445,7 +445,7 @@ export const week5Lessons: DayLesson[] = [
     level: 'A1+',
     category: 'everyday',
     title: 'Celebrating Thirty-One Days of English',
-    topicEs: 'Balance del primer mes y comparación con el Día 0',
+    topicEs: 'Balance del primer mes y comparación con el Día 1',
     reading: {
       sentences: [
         {
@@ -453,8 +453,8 @@ export const week5Lessons: DayLesson[] = [
           es: 'Hoy es el Día 31 y estoy celebrando que llevo un mes entero practicando inglés todos los días.',
         },
         {
-          en: 'Compared to Day 0, my confidence is much higher and my voice sounds calmer.',
-          es: 'En comparación con el Día 0, tengo mucha más confianza y mi voz suena más tranquila.',
+          en: 'Compared to Day 1, my confidence is much higher and my voice sounds calmer.',
+          es: 'En comparación con el Día 1, tengo mucha más confianza y mi voz suena más tranquila.',
         },
         {
           en: 'Every morning, I read a short story, repeat key phrases, and write my own answers.',
@@ -465,8 +465,8 @@ export const week5Lessons: DayLesson[] = [
           es: 'Mi hábito diario es sencillo, así que casi nunca me salto una sesión de estudio.',
         },
         {
-          en: 'Right now, I am listening to my Day 0 audio recording and smiling at the difference.',
-          es: 'Ahora mismo estoy escuchando mi grabación del Día 0 y sonrío al notar la diferencia.',
+          en: 'Right now, I am listening to my Day 1 audio recording and smiling at the difference.',
+          es: 'Ahora mismo estoy escuchando mi grabación del Día 1 y sonrío al notar la diferencia.',
         },
         {
           en: 'I understand technical words faster, and I speak with fewer pauses during my one-minute challenge.',
@@ -504,7 +504,7 @@ export const week5Lessons: DayLesson[] = [
           term: 'audio recording',
           translation: 'grabación de audio',
           pronunciation: 'Ó-di-ou ri-KÓR-ding',
-          usage: 'Grabación de tu voz, útil para comparar tu pronunciación del Día 0 con la de hoy.',
+          usage: 'Grabación de tu voz, útil para comparar tu pronunciación del Día 1 con la de hoy.',
         },
         {
           term: 'pauses',
@@ -527,8 +527,8 @@ export const week5Lessons: DayLesson[] = [
         pronunciationTip: 'Acentúa la primera sílaba de "celebrating" (SÉ-le-brei-ting) y pronuncia "month" con "th" suave.',
       },
       {
-        en: 'Compared to Day 0, my confidence is much higher and my voice sounds calmer.',
-        es: 'En comparación con el Día 0, tengo mucha más confianza y mi voz suena más tranquila.',
+        en: 'Compared to Day 1, my confidence is much higher and my voice sounds calmer.',
+        es: 'En comparación con el Día 1, tengo mucha más confianza y mi voz suena más tranquila.',
         pronunciationTip: 'En "higher" la "gh" es muda (JÁI-er); en "voice" haz vibrar la "v" con labio inferior y dientes.',
       },
       {
@@ -550,11 +550,11 @@ export const week5Lessons: DayLesson[] = [
     comprehension: [
       {
         id: 'q1',
-        question: 'How does the speaker’s voice sound compared to Day 0?',
-        questionEs: '¿Cómo suena la voz del hablante en comparación con el Día 0?',
+        question: 'How does the speaker’s voice sound compared to Day 1?',
+        questionEs: '¿Cómo suena la voz del hablante en comparación con el Día 1?',
         hintEs: 'Busca el adjetivo comparativo en la segunda oración.',
-        sampleAnswer: 'Compared to Day 0, their confidence is much higher and their voice sounds calmer.',
-        sampleAnswerEs: 'En comparación con el Día 0, tiene mucha más confianza y su voz suena más tranquila.',
+        sampleAnswer: 'Compared to Day 1, their confidence is much higher and their voice sounds calmer.',
+        sampleAnswerEs: 'En comparación con el Día 1, tiene mucha más confianza y su voz suena más tranquila.',
       },
       {
         id: 'q2',
@@ -569,8 +569,8 @@ export const week5Lessons: DayLesson[] = [
         question: 'What is the speaker doing right now in the reading?',
         questionEs: '¿Qué está haciendo el hablante ahora mismo en la lectura?',
         hintEs: 'Busca la frase "Right now" en la quinta oración.',
-        sampleAnswer: 'Right now, the speaker is listening to their Day 0 audio recording and smiling at the difference.',
-        sampleAnswerEs: 'Ahora mismo, el hablante está escuchando su grabación del Día 0 y sonríe al notar la diferencia.',
+        sampleAnswer: 'Right now, the speaker is listening to their Day 1 audio recording and smiling at the difference.',
+        sampleAnswerEs: 'Ahora mismo, el hablante está escuchando su grabación del Día 1 y sonríe al notar la diferencia.',
       },
       {
         id: 'q4',
@@ -584,10 +584,10 @@ export const week5Lessons: DayLesson[] = [
     personalization: [
       {
         id: 'p1',
-        template: 'Compared to Day 0, my English is ___ and I feel ___.',
-        instructionEs: 'Usa el verbo "be" y Present Simple para resumir cómo cambió tu nivel desde el Día 0.',
-        example: 'Compared to Day 0, my English is more natural and I feel ready to talk about my code.',
-        exampleEs: 'En comparación con el Día 0, mi inglés es más natural y me siento listo para hablar sobre mi código.',
+        template: 'Compared to Day 1, my English is ___ and I feel ___.',
+        instructionEs: 'Usa el verbo "be" y Present Simple para resumir cómo cambió tu nivel desde el Día 1.',
+        example: 'Compared to Day 1, my English is more natural and I feel ready to talk about my code.',
+        exampleEs: 'En comparación con el Día 1, mi inglés es más natural y me siento listo para hablar sobre mi código.',
       },
       {
         id: 'p2',
@@ -607,18 +607,18 @@ export const week5Lessons: DayLesson[] = [
     speaking: {
       title: 'My Month 1 Reflection',
       promptEs:
-        "Graba una reflexión de 60 segundos para cerrar el primer mes. Compara el día de hoy con el día 0 usando el verbo be, el presente simple para tu rutina diaria de estudio y el presente continuo para lo que estás haciendo hoy para celebrarlo.",
+        "Graba una reflexión de 60 segundos para cerrar el primer mes. Compara el día de hoy con el día 1 usando el verbo be, el presente simple para tu rutina diaria de estudio y el presente continuo para lo que estás haciendo hoy para celebrarlo.",
       promptEn:
-        'Record a 60-second reflection for the end of Month 1. Compare today with Day 0 using the verb Be, Present Simple for your daily study routine, and Present Continuous for what you are doing today to celebrate.',
+        'Record a 60-second reflection for the end of Month 1. Compare today with Day 1 using the verb Be, Present Simple for your daily study routine, and Present Continuous for what you are doing today to celebrate.',
       durationSeconds: 60,
       guidingPoints: [
-        'How your confidence is today compared to Day 0 (Be)',
+        'How your confidence is today compared to Day 1 (Be)',
         'Your daily English routine (Present Simple)',
         'One real improvement in reading, coding vocabulary, or speaking',
         'How you are celebrating tonight and preparing for Month 2 (Present Continuous)',
       ],
       guidingPointsEs: [
-        'Cuánta confianza tienes hoy en comparación con el Día 0 (Be)',
+        'Cuánta confianza tienes hoy en comparación con el Día 1 (Be)',
         'Tu rutina diaria de inglés (Present Simple)',
         'Una mejora real en lectura, vocabulario de programación o expresión oral',
         'Cómo vas a celebrar esta noche y prepararte para el Mes 2 (Present Continuous)',
@@ -638,8 +638,8 @@ export const week5Lessons: DayLesson[] = [
           es: 'Cada mañana leo una historia corta y repito frases clave.',
         },
         {
-          en: 'Right now, I am listening to my Day 0 audio recording.',
-          es: 'Ahora mismo estoy escuchando mi grabación del Día 0.',
+          en: 'Right now, I am listening to my Day 1 audio recording.',
+          es: 'Ahora mismo estoy escuchando mi grabación del Día 1.',
         },
       ],
       exercise: {

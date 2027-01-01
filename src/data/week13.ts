@@ -921,8 +921,8 @@ export const week13Lessons: DayLesson[] = [
     reading: {
       sentences: [
         {
-          en: 'With only two days left in this ninety-day challenge, I opened my very first audio recording from Day 0 to hear how far I had come.',
-          es: 'Cuando solo quedaban dos días para terminar este reto de noventa días, abrí mi primera grabación, la del Día 0, para escuchar cuánto había avanzado.',
+          en: 'With only two days left in this ninety-day challenge, I opened my very first audio recording from Day 1 to hear how far I had come.',
+          es: 'Cuando solo quedaban dos días para terminar este reto de noventa días, abrí mi primera grabación, la del Día 1, para escuchar cuánto había avanzado.',
         },
         {
           en: 'Before I started this routine, I had studied English grammar passively for years without ever speaking aloud for five minutes straight.',
@@ -933,8 +933,8 @@ export const week13Lessons: DayLesson[] = [
           es: 'En aquel entonces, me había convencido de que solo se podía hablar con fluidez si vivías en el extranjero o tenías un talento natural.',
         },
         {
-          en: 'Hearing my Day 0 voice made me smile because I paused after every third word and translated every sentence from Spanish in my head.',
-          es: 'Escuchar cómo hablaba en el Día 0 me hizo sonreír porque me detenía cada tres palabras y traducía cada oración mentalmente desde el español.',
+          en: 'Hearing my Day 1 voice made me smile because I paused after every third word and translated every sentence from Spanish in my head.',
+          es: 'Escuchar cómo hablaba en el Día 1 me hizo sonreír porque me detenía cada tres palabras y traducía cada oración mentalmente desde el español.',
         },
         {
           en: 'By the end of Month 1, however, I had built the habit of reading and shadowing out loud even on tiring university days.',
@@ -1370,12 +1370,12 @@ export const week13Lessons: DayLesson[] = [
     level: 'B1',
     category: 'everyday',
     title: 'Graduation Day: From Silent Reader to Speaker',
-    topicEs: 'Cierre de 90 días, comparación con Día 0 y plan B1→B2',
+    topicEs: 'Cierre de 90 días, comparación con el Día 1 y plan B1→B2',
     reading: {
       sentences: [
         {
-          en: "Ninety days ago, I sat at my desk on Day 0, hit record, and struggled to speak for sixty seconds without freezing.",
-          es: "Hace noventa días, en el Día 0, me senté frente a mi escritorio, empecé a grabar y me costó hablar durante sesenta segundos sin quedarme en blanco.",
+          en: 'On Day 1, I sat at my desk, hit record, and struggled to speak for forty-five seconds without freezing.',
+          es: 'El Día 1 me senté frente a mi escritorio, empecé a grabar y me costó hablar durante cuarenta y cinco segundos sin quedarme en blanco.',
         },
         {
           en: 'At that time, I could read technical documentation silently, yet speaking my own thoughts aloud in English felt like climbing a steep wall.',
@@ -1455,9 +1455,9 @@ export const week13Lessons: DayLesson[] = [
     },
     shadowing: [
       {
-        en: "Ninety days ago, I sat at my desk on Day 0 and struggled to speak for sixty seconds.",
-        es: "Hace noventa días me senté en mi escritorio el Día 0 y me costó hablar durante sesenta segundos.",
-        pronunciationTip: "Distingue “ninety days” (noventa días) de “sixty seconds” (sesenta segundos).",
+        en: 'On Day 1, I sat at my desk and struggled to speak for forty-five seconds.',
+        es: 'El Día 1 me senté en mi escritorio y me costó hablar durante cuarenta y cinco segundos.',
+        pronunciationTip: 'En “forty-five seconds”, marca “five” y la primera sílaba de “seconds”.',
       },
       {
         en: 'Since January, I have completed ninety consecutive lessons of input, shadowing, and daily speaking.',
@@ -1483,11 +1483,11 @@ export const week13Lessons: DayLesson[] = [
     comprehension: [
       {
         id: 'q1',
-        question: 'What contrast does the speaker draw between reading and speaking on Day 0?',
-        questionEs: '¿Qué diferencia señala entre leer y hablar en el Día 0?',
+        question: 'What contrast does the speaker draw between reading and speaking on Day 1?',
+        questionEs: '¿Qué diferencia señala entre leer y hablar en el Día 1?',
         hintEs: 'Mira la segunda oración sobre documentación técnica y hablar en voz alta.',
-        sampleAnswer: 'On Day 0 they could read technical documentation silently, but speaking their own thoughts aloud felt like climbing a steep wall.',
-        sampleAnswerEs: 'El Día 0 podía leer documentación técnica en silencio, pero decir en voz alta lo que pensaba le parecía tan difícil como trepar una pared.',
+        sampleAnswer: 'On Day 1 they could read technical documentation silently, but speaking their own thoughts aloud felt like climbing a steep wall.',
+        sampleAnswerEs: 'El Día 1 podía leer documentación técnica en silencio, pero decir en voz alta lo que pensaba le parecía tan difícil como trepar una pared.',
       },
       {
         id: 'q2',
@@ -1517,10 +1517,10 @@ export const week13Lessons: DayLesson[] = [
     personalization: [
       {
         id: 'p1',
-        template: 'Ninety days ago, I struggled to ___, whereas today I have already ___.',
-        instructionEs: 'Combina Past Simple (Día 0) con Present Perfect (tu progreso acumulado hasta hoy).',
-        example: 'Ninety days ago, I struggled to introduce myself for one minute, whereas today I have already completed a five-minute mock technical interview.',
-        exampleEs: 'Hace noventa días me costaba presentarme durante un minuto, mientras que hoy ya he completado un simulacro de entrevista técnica de cinco minutos.',
+        template: 'On Day 1, I struggled to ___, whereas today I have already ___.',
+        instructionEs: 'Combina Past Simple (Día 1) con Present Perfect (tu progreso acumulado hasta hoy).',
+        example: 'On Day 1, I struggled to speak for forty-five seconds, whereas today I have already completed a five-minute mock technical interview.',
+        exampleEs: 'El Día 1 me costaba hablar durante cuarenta y cinco segundos, mientras que hoy ya he completado un simulacro de entrevista técnica de cinco minutos.',
       },
       {
         id: 'p2',
@@ -1538,20 +1538,20 @@ export const week13Lessons: DayLesson[] = [
       },
     ],
     speaking: {
-      title: 'Graduation Speech: Day 0 vs. Day 90 & My B1→B2 Plan',
+      title: 'Graduation Speech: Day 1 vs. Day 90 & My B1→B2 Plan',
       promptEs:
-        "¡Tu discurso final de graduación de 300 segundos (5 minutos)! Vuelve a escuchar primero tu grabación del día 0 si es posible. Combina con claridad el pasado simple (tu punto de partida), el presente perfecto (lo que has logrado en 90 días) y las formas de futuro (tu plan concreto de 6 meses para pasar de B1 a B2). ¡Celebra tu progreso!",
+        "¡Tu discurso final de graduación de 300 segundos (5 minutos)! Vuelve a escuchar primero tu grabación del día 1 si es posible. Combina con claridad el pasado simple (tu punto de partida), el presente perfecto (lo que has logrado en 90 días) y las formas de futuro (tu plan concreto de 6 meses para pasar de B1 a B2). ¡Celebra tu progreso!",
       promptEn:
-        'Your final 300-second (5-minute) graduation speech! Re-listen to your Day 0 recording first if possible. Clearly combine Past Simple (where you started), Present Perfect (what you have achieved over 90 days), and future forms (your concrete 6-month plan from B1 to B2). Celebrate your growth!',
+        'Your final 300-second (5-minute) graduation speech! Re-listen to your Day 1 recording first if possible. Clearly combine Past Simple (where you started), Present Perfect (what you have achieved over 90 days), and future forms (your concrete 6-month plan from B1 to B2). Celebrate your growth!',
       durationSeconds: 300,
       guidingPoints: [
-        'Past (Day 0): Describe honestly how you felt and spoke ninety days ago',
+        'Past (Day 1): Describe honestly how you felt and spoke at the start',
         'Present Perfect (Days 1–90): Highlight the habits, technical topics, and confidence you have built',
         'Mindset shift: Explain how your relationship with mistakes and consistency changed',
         'Future (B1→B2): Commit to three concrete weekly habits for the next six months',
       ],
       guidingPointsEs: [
-        'Pasado (Día 0): Describe con honestidad cómo te sentías y hablabas hace noventa días',
+        'Pasado (Día 1): Describe con honestidad cómo te sentías y hablabas al empezar',
         'Present Perfect (Días 1–90): Destaca los hábitos que formaste, los temas técnicos que aprendiste y la confianza que ganaste',
         'Cambio de mentalidad: Explica cómo cambió tu forma de ver los errores y la constancia',
         'Futuro (B1→B2): Comprométete con tres hábitos semanales concretos para los próximos seis meses',
@@ -1560,11 +1560,11 @@ export const week13Lessons: DayLesson[] = [
     grammar: {
       title: 'Síntesis B1: combinar pasado, presente perfecto y planes futuros',
       explanationEs:
-        'Una señal clave de haber alcanzado nivel B1 sólido es cambiar entre tiempos verbales con naturalidad dentro de un mismo discurso: usamos Past Simple ("Ninety days ago, I sat...") para momentos del pasado que ya terminaron; Present Perfect ("Since January, I have completed...") para logros acumulados con impacto hoy; y "be going to" (planes decididos) junto con "will" (promesas y compromisos) para proyectar tu futuro hacia B2.',
+        'Una señal clave de haber alcanzado nivel B1 sólido es cambiar entre tiempos verbales con naturalidad dentro de un mismo discurso: usamos Past Simple ("On Day 1, I sat...") para momentos del pasado que ya terminaron; Present Perfect ("Since January, I have completed...") para logros acumulados con impacto hoy; y "be going to" (planes decididos) junto con "will" (promesas y compromisos) para proyectar tu futuro hacia B2.',
       examples: [
         {
-          en: "Ninety days ago, I struggled to speak for sixty seconds without freezing.",
-          es: "Hace noventa días me costaba hablar durante sesenta segundos sin quedarme en blanco.",
+          en: 'On Day 1, I struggled to speak for forty-five seconds without freezing.',
+          es: 'El Día 1 me costaba hablar durante cuarenta y cinco segundos sin quedarme en blanco.',
         },
         {
           en: 'Since January, I have built the confidence to explain my code aloud.',

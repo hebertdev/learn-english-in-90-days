@@ -1,0 +1,28 @@
+name: Informar de un error
+description: Un fallo de uso, accesibilidad, instalación o sincronización.
+title: "[Error] "
+body:
+  - type: markdown
+    attributes:
+      value: "El informe será público. Omite claves, URL privadas, QR, copias y grabaciones. Para riesgos de seguridad consulta SECURITY.md."
+  - type: input
+    id: entorno
+    attributes:
+      label: Entorno
+      description: Sistema, navegador y versión, sitio publicado o instalación local. Si conoces el commit, inclúyelo.
+    validations:
+      required: true
+  - type: textarea
+    id: pasos
+    attributes:
+      label: Pasos para reproducirlo
+      description: Usa datos ficticios. Indica día, modalidad, conexión y tecnología de asistencia si corresponde.
+    validations:
+      required: true
+  - type: textarea
+    id: resultado
+    attributes:
+      label: ¿Qué esperabas y qué sucedió?
+      description: Incluye solo mensajes de error depurados. Describe las capturas si las adjuntas.
+    validations:
+      required: true

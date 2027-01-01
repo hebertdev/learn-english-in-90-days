@@ -47,8 +47,8 @@ test('Grabaciones: nombre, tamaño y duplicados', () => {
   ])
     assert(!recordingsSchema.safeParse(items).success)
 })
-test('Metas bilingües disponibles y desbloqueo independiente del diagnóstico', () => {
-  assert.equal(lessons.length, 91)
+test('Metas bilingües disponibles y desbloqueo desde el día 1', () => {
+  assert.equal(lessons.length, 90)
   for (const lesson of lessons) {
     assert(lesson.personalization[0].exampleEs.trim())
     assert(lesson.speaking.promptEs.trim())

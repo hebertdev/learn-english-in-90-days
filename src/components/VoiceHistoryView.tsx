@@ -4,7 +4,7 @@ import { ModelCredit } from './ModelCredit'
 import { Link } from 'react-router-dom'
 import { ArrowUpRight, Mic, Sparkles, Trash2 } from 'lucide-react'
 import { deleteAudioRecording } from '../db/database'
-import type { AudioRecordingRecord, DayLesson, RecordingKind } from '../types/curriculum'
+import type { AudioRecordingRecord, DayLesson, DayMode, MonthNumber, RecordingKind } from '../types/curriculum'
 import { formatSpanishDate } from '../utils/calendar2027'
 import { AudioBlobPlayer } from './AudioBlobPlayer'
 
@@ -71,14 +71,15 @@ function SavedAnalysis({
 interface VoiceHistoryViewProps {
   recordings: AudioRecordingRecord[]
   lessonById: Map<number, DayLesson>
+  firstDayMode?: DayMode
 }
 
-export function VoiceHistoryView({ recordings, lessonById }: VoiceHistoryViewProps) {
+export function VoiceHistoryView({ recordings, lessonById, firstDayMode }: VoiceHistoryViewProps) {
   const tts = useSpeechSynthesis()
   const [kindFilter, setKindFilter] = useState<'all' | RecordingKind>('speaking')
-  const [monthFilter, setMonthFilter] = useState<'all' | 0 | 1 | 2 | 3>('all')
+  const [monthFilter, setMonthFilter] = useState<'all' | MonthNumber>('all')
 
-  const baseline = recordings.find((r) => r.dayId === 0 && r.kind === 'speaking')
+  const baseline = recordings.find((r) => r.dayId === 1 && r.kind === 'speaking')
 
   const filtered = recordings
     .filter(
@@ -104,8 +105,7 @@ export function VoiceHistoryView({ recordings, lessonById }: VoiceHistoryViewPro
         <div>
           <h1 className="font-brand text-2xl font-bold tracking-[-0.03em] text-ink">Historial de mi voz</h1>
           <p className="mt-1 text-sm text-muted">
-            Escucha tu evolución oral semana a semana comparando tu línea base (Día 0) con tus monólogos y
-            ejercicios de pronunciación.
+            Escucha cómo cambia tu inglés comparando el monólogo del Día 1 con tus prácticas de voz posteriores.
           </p>
         </div>
 
@@ -151,12 +151,11 @@ export function VoiceHistoryView({ recordings, lessonById }: VoiceHistoryViewPro
             value={String(monthFilter)}
             onChange={(e) => {
               const v = e.target.value
-              setMonthFilter(v === 'all' ? 'all' : (Number(v) as 0 | 1 | 2 | 3))
+              setMonthFilter(v === 'all' ? 'all' : (Number(v) as MonthNumber))
             }}
             className="h-10 rounded-xl border border-line bg-surface px-3 text-xs text-ink outline-none focus:border-focus"
           >
             <option value="all">Todos los meses</option>
-            <option value="0">Día 0 (Baseline)</option>
             <option value="1">Mes 1 · Enero</option>
             <option value="2">Mes 2 · Febrero</option>
             <option value="3">Mes 3 · Marzo</option>
@@ -173,7 +172,7 @@ export function VoiceHistoryView({ recordings, lessonById }: VoiceHistoryViewPro
             </div>
             <div>
               <h2 className="font-brand text-base font-bold tracking-[-0.02em] text-ink">
-                Tu primera grabación · Día 0
+                Tu grabación inicial · Día 1
               </h2>
               <p className="mt-0.5 text-xs text-muted">
                 Compárala con los días 30, 60 y 90. Escucha la claridad, las pausas y cómo conectas tus ideas.
@@ -182,10 +181,10 @@ export function VoiceHistoryView({ recordings, lessonById }: VoiceHistoryViewPro
           </div>
 
           <Link
-            to="/day/0/block/3"
+            to={firstDayMode === 'survival' ? '/day/1/survival/speaking' : '/day/1/block/3'}
             className="inline-flex h-10 items-center gap-1.5 rounded-lg bg-primary px-4 text-xs font-semibold text-on-primary transition-colors hover:bg-primary-hover active:bg-primary-pressed"
           >
-            Ir al Día 0
+            {baseline ? 'Ver reto del Día 1' : 'Grabar en el Día 1'}
             <ArrowUpRight strokeWidth={1.75} className="h-4 w-4" />
           </Link>
         </div>
@@ -200,8 +199,7 @@ export function VoiceHistoryView({ recordings, lessonById }: VoiceHistoryViewPro
             </div>
           ) : (
             <p className="rounded-xl border border-dashed border-line-strong bg-raised px-4 py-3 text-xs text-muted">
-              Aún no has grabado tu monólogo Baseline del Día 0. Abre el Día 0 → Bloque 3 y graba 60 segundos
-              hablando en inglés.
+              Graba el monólogo de 45 segundos del Día 1 sobre cómo te sientes y qué metas tienes.
             </p>
           )}
         </div>
@@ -230,7 +228,7 @@ export function VoiceHistoryView({ recordings, lessonById }: VoiceHistoryViewPro
                   <div>
                     <div className="flex flex-wrap items-center gap-1.5">
                       <span className="rounded-md bg-raised px-2 py-0.5 font-mono text-[11px] font-semibold tabular-nums text-ink">
-                        Día {rec.dayId}
+                        {lesson ? `Día ${rec.dayId}` : 'Grabación previa al reto'}
                       </span>
                       {lesson && (
                         <span className="rounded-md bg-selected px-2 py-0.5 font-mono text-[11px] font-semibold text-selected-ink">
@@ -251,20 +249,23 @@ export function VoiceHistoryView({ recordings, lessonById }: VoiceHistoryViewPro
                     </div>
                     <p className="mt-2 text-sm font-medium text-ink">{rec.label}</p>
                     <p className="mt-0.5 font-mono text-xs tabular-nums text-muted">
-                      {lesson ? formatSpanishDate(lesson.date) : ''} · {rec.durationSeconds}s · grabado{' '}
+                      {lesson && `${formatSpanishDate(lesson.date)} · `}
+                      {rec.durationSeconds}s · grabado{' '}
                       {new Date(rec.createdAt).toLocaleDateString('es-ES')}
                     </p>
                   </div>
 
                   <div className="flex items-center gap-1">
-                    <Link
-                      to={`/day/${rec.dayId}/block/${rec.kind === 'shadowing' ? 2 : 3}`}
-                      title="Abrir sesión de este día"
-                      aria-label={`Abrir Día ${rec.dayId}`}
-                      className="inline-flex h-9 w-9 items-center justify-center rounded-lg text-icon transition-colors hover:bg-surface-hover hover:text-ink"
-                    >
-                      <ArrowUpRight strokeWidth={1.75} className="h-4 w-4" />
-                    </Link>
+                    {lesson && (
+                      <Link
+                        to={`/day/${rec.dayId}/block/${rec.kind === 'shadowing' ? 2 : 3}`}
+                        title="Abrir sesión de este día"
+                        aria-label={`Abrir Día ${rec.dayId}`}
+                        className="inline-flex h-9 w-9 items-center justify-center rounded-lg text-icon transition-colors hover:bg-surface-hover hover:text-ink"
+                      >
+                        <ArrowUpRight strokeWidth={1.75} className="h-4 w-4" />
+                      </Link>
+                    )}
                     <button
                       type="button"
                       onClick={() => handleDelete(rec.id)}

@@ -1,0 +1,23 @@
+name: Corregir una lección
+description: Traducción, ejemplo, pronunciación, gramática o equivalencia bilingüe.
+title: "[Lección] "
+body:
+  - type: input
+    id: ubicacion
+    attributes:
+      label: Día, paso y ejercicio
+      placeholder: Día 1, Escucha y repite, frase 2
+    validations:
+      required: true
+  - type: textarea
+    id: original
+    attributes:
+      label: Fragmento de la lección y problema observado
+      description: Incluye el par inglés y español si corresponde. Omite respuestas personales y audios.
+    validations:
+      required: true
+  - type: textarea
+    id: alternativa
+    attributes:
+      label: Corrección sugerida y motivo
+      description: Si conoces una variante regional o una referencia lingüística, añádela.

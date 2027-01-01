@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Comunicar un problema de seguridad en privado
+    url: https://github.com/hebertdev/learn-english-in-90-days/blob/master/SECURITY.md
+    about: Consulta cómo avisar sin exponer información sensible.
+  - name: Resolver un problema de instalación o uso
+    url: https://github.com/hebertdev/learn-english-in-90-days/blob/master/docs/problemas.md
+    about: Consulta las comprobaciones de almacenamiento, audio, Google y desarrollo local.

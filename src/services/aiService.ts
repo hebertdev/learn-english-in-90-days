@@ -47,6 +47,29 @@ export function evaluateGrammarAnswer(params: {
   })
 }
 
+export interface FlashcardTranslationAiResult {
+  verifiedBy?: string
+  correct: boolean
+  feedbackEs: string
+  suggestedEn: string
+}
+
+export function evaluateFlashcardTranslation(params: {
+  aiConfig: AiRuntimeConfig
+  spanish: string
+  reference: string
+  studentAnswer: string
+}) {
+  const { aiConfig, ...phrases } = params
+  return ask<FlashcardTranslationAiResult>('translation', {
+    aiConfig,
+    prompt: `Evalúa la traducción del español al inglés en studentAnswer. Usa spanish como enunciado y reference como un ejemplo, no como respuesta única.
+    Acepta vocabulario distinto, contracciones y cambios de orden si el inglés es válido y conserva el significado. No invalides la traducción solo por una mayúscula o un signo de puntuación menor. Indica brevemente en español qué está bien o qué cambiarías. Si el significado o la gramática fallan, suggestedEn debe corregir la respuesta sin añadir información; si ya es válida, déjalo vacío.
+    ${JSON.stringify(phrases)}
+    Devuelve solo un objeto JSON con "correct" (booleano), "feedbackEs" (explicación breve en español) y "suggestedEn" (texto en inglés o cadena vacía).`,
+  })
+}
+
 export interface ShadowingAiResult {
   verifiedBy?: string
   score: number
@@ -185,6 +208,7 @@ export async function evaluateShadowingAudio(params: {
   audioBlob: Blob
   expectedPhrase: string
   level: string
+  translationPrompt?: string
 }): Promise<ShadowingAiResult> {
   const jsonShape = `{
   "score": 82,
@@ -200,11 +224,15 @@ export async function evaluateShadowingAudio(params: {
   "encouragementEs": "1 frase corta motivadora"
 }`
 
-  const nativeAudioPrompt = `Eres un profesor experto de pronunciación de inglés para hispanohablantes (nivel del estudiante: ${params.level}).
-Escucha atentamente el audio del estudiante intentando repetir esta frase objetivo en inglés:
+  const exercise = params.translationPrompt
+    ? `El estudiante está traduciendo al inglés la frase en español ${JSON.stringify(params.translationPrompt)}. Una posible traducción es ${JSON.stringify(params.expectedPhrase)}.
+Transcribe solo lo que se entiende. Acepta traducciones equivalentes. Basa score en la claridad de lo que dijo, no en la coincidencia literal ni en mayúsculas o signos. No penalices un acento si se entiende. Señala como máximo dos mejoras que puedas oír y un consejo práctico. Si el ruido impide entender el audio, deja heardText vacío y no inventes fallos.`
+    : `Escucha atentamente el audio del estudiante intentando repetir esta frase objetivo en inglés:
 "${params.expectedPhrase}"
 
-Prioriza que se entienda la frase; evita juzgar el acento. Señala como máximo dos mejoras audibles y un ejercicio para repetir. No inventes fallos si hay ruido. Evalúa pronunciación real, claridad de vocales/consonantes, ritmo, entonación y palabras omitidas o mal pronunciadas.
+Prioriza que se entienda la frase; evita juzgar el acento. Señala como máximo dos mejoras audibles y un ejercicio para repetir. No inventes fallos si hay ruido. Evalúa pronunciación real, claridad de vocales/consonantes, ritmo, entonación y palabras omitidas o mal pronunciadas.`
+  const nativeAudioPrompt = `Eres un profesor experto de pronunciación de inglés para hispanohablantes (nivel del estudiante: ${params.level}).
+${exercise}
 Responde ÚNICAMENTE con un JSON válido con esta estructura exacta (explicaciones en español, claras, amables y prácticas):
 ${jsonShape}
 Si el audio está vacío o no se entiende nada, pon score 0 y explícalo en strengthsEs.`

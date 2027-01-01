@@ -68,7 +68,7 @@ export function Settings({
     )
   const [status, setStatus] = useState('')
   const [testing, setTesting] = useState(false)
-  const [inputs, setInputs] = useState({ gemini: '', openrouter: '', openai: '' })
+  const [inputs, setInputs] = useState<Partial<Record<Provider, string>>>({})
   const [cloudUrl, setCloudUrl] = useState(() => readCloudConfig().url)
   const [cloudSecret, setCloudSecret] = useState(() => readCloudConfig().secret)
   const [checkingCloud, setCheckingCloud] = useState(false)
@@ -86,17 +86,16 @@ export function Settings({
   const available = availableModels()
   const message = (p: Provider, text: string, kind: Notice['kind'] = 'info') =>
     setNotice((prev) => ({ ...prev, [p]: { text, kind } }))
-  const changeKey = (p: Provider, remove = false) => {
+  const changeKey = (p: Provider, key: string) => {
+    const remove = !key
     if (remove && !confirm(`¿Borrar la clave de ${names[p]} de este navegador?`)) return false
-    const key = remove ? '' : inputs[p].trim()
-    if (!remove && !key) return false
     try {
       saveKey(p, key)
       if (remove && p === 'openai') {
         setBackup(false)
         localStorage.removeItem('devenglish.openaiBackup')
       }
-      setInputs((prev) => ({ ...prev, [p]: '' }))
+      setInputs((prev) => ({ ...prev, [p]: undefined }))
       if (remove) message(p, 'Clave local eliminada.')
       const next = availableModels()
       setDraft((prev) => reconcile(prev, next))
@@ -106,25 +105,28 @@ export function Settings({
       return false
     }
   }
-  const testKey = async (p: Provider) => {
-    const candidate = inputs[p].trim()
-    if (testing || !(candidate || browserKey(p))) return
+  const testKey = async (p: Provider, candidate = '') => {
+    const saved = browserKey(p)
+    if (testing || !(candidate || saved)) return
     setTesting(true)
     message(p, `Validando con ${names[p]}…`, 'busy')
     try {
       const model = models.find((m) => m.provider === p)!
       const result = await api<{ ok: boolean }>('verifyKey', {
         model: model.id,
-        candidate,
+        candidate: candidate || saved,
       })
       if (!dialog.current?.open) return
       if (result.ok !== true) throw Error('No se pudo validar la clave.')
-      if (candidate && !changeKey(p)) return
+      if (browserKey(p) !== saved) throw Error('La clave guardada cambió en otra pestaña.')
+      if (candidate && !changeKey(p, candidate)) return
       message(
         p,
         candidate
-          ? 'Clave válida y guardada en este navegador.'
-          : `Clave válida. ${names[p]} confirmó el acceso.`,
+          ? saved
+            ? 'Clave reemplazada y conexión verificada.'
+            : 'Clave guardada y conexión verificada.'
+          : `Conexión verificada con ${names[p]}.`,
         'success',
       )
     } catch (e) {
@@ -228,10 +230,10 @@ export function Settings({
     return () => el.close()
   }, [])
   const save = async () => {
-    const pending = providers.filter((p) => inputs[p].trim())
+    const pending = providers.filter((p) => inputs[p]?.trim())
     if (tab === 'ai' && pending.length) {
       dialog.current?.querySelector<HTMLInputElement>(`#key-${pending[0]}`)?.focus()
-      message(pending[0], 'Pulsa «Validar y guardar» o vacía el campo antes de continuar.', 'error')
+      message(pending[0], 'Valida la nueva clave o cancela el cambio antes de continuar.', 'error')
       return
     }
     if (tab === 'cloud') {
@@ -330,71 +332,110 @@ export function Settings({
           <>
             <h2>Claves de API</h2>
             <p>
-              Pega tu clave y pulsa <strong>Validar y guardar</strong>. Solo se guardará en este navegador si
-              el proveedor confirma el acceso.
+              Conecta los proveedores que quieras usar. Si ya tienes una clave guardada, puedes probar la
+              conexión o reemplazarla. La nueva clave solo se guarda si el proveedor la valida.
             </p>
             {providers.map((p) => {
               const stored = !!browserKey(p)
+              const candidate = inputs[p]
               const feedback = notice[p]
               const busy = feedback?.kind === 'busy'
               return (
-                <div className="key-entry" key={p}>
-                  <div className="flex flex-wrap items-center justify-between gap-2 mb-1.5">
-                    <label htmlFor={`key-${p}`}>
+                <div
+                  className="key-entry space-y-2 rounded-xl border border-line p-3"
+                  key={p}
+                  role="group"
+                  aria-labelledby={`provider-${p}`}
+                >
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <span id={`provider-${p}`} className="text-sm font-semibold">
                       {names[p]}
                       {p === 'openai' ? ' · de pago' : ''}
-                    </label>
-                    {p === 'gemini' && (
-                      <a
-                        className="inline-flex min-h-9 items-center gap-2 rounded-lg bg-selected px-3 py-2 text-xs font-semibold text-selected-ink hover:bg-raised"
-                        href="https://aistudio.google.com/apikey"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        title="Abrir Google AI Studio en una pestaña nueva"
-                      >
-                        <KeyRound size={15} aria-hidden="true" />
-                        Consigue tu API key gratuita
-                        <ExternalLink size={14} aria-hidden="true" />
-                      </a>
-                    )}
-                  </div>
-                  <input
-                    type="password"
-                    id={`key-${p}`}
-                    aria-describedby={`result-${p}`}
-                    onKeyDown={(e) => {
-                      if (e.key === 'Enter') void testKey(p)
-                    }}
-                    autoComplete="off"
-                    spellCheck={false}
-                    aria-label={`Clave de ${names[p]}`}
-                    placeholder={stored ? 'Guardada · pega otra aquí' : 'Pega tu clave aquí'}
-                    value={inputs[p]}
-                    disabled={testing}
-                    onChange={(e) => {
-                      setInputs({ ...inputs, [p]: e.target.value })
-                      message(p, '')
-                    }}
-                  />
-                  <div className="row">
-                    <button
-                      className="validate-key"
-                      disabled={testing || !(stored || inputs[p].trim())}
-                      onClick={() => testKey(p)}
+                    </span>
+                    <span
+                      className={`inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-semibold ${
+                        stored ? 'bg-success/10 text-success' : 'bg-raised text-muted'
+                      }`}
                     >
-                      {busy ? <LoaderCircle className="animate-spin" size={18} /> : <ShieldCheck size={18} />}
-                      {busy
-                        ? 'Validando…'
-                        : inputs[p].trim() || !stored
-                          ? 'Validar y guardar'
-                          : 'Probar clave'}
-                    </button>
-                    {stored && (
-                      <button disabled={testing} onClick={() => changeKey(p, true)}>
-                        Borrar
-                      </button>
-                    )}
+                      {stored && <CircleCheck size={14} aria-hidden="true" />}
+                      {stored ? 'Clave guardada' : 'Sin conectar'}
+                    </span>
                   </div>
+                  {candidate !== undefined ? (
+                    <>
+                      <input
+                        type="password"
+                        id={`key-${p}`}
+                        aria-describedby={`result-${p}`}
+                        onKeyDown={(e) => {
+                          if (e.key === 'Enter' && candidate.trim()) void testKey(p, candidate.trim())
+                        }}
+                        autoFocus
+                        autoComplete="off"
+                        spellCheck={false}
+                        aria-label={`Nueva clave de ${names[p]}`}
+                        placeholder={stored ? 'Pega la nueva clave' : 'Pega tu clave aquí'}
+                        value={candidate}
+                        disabled={testing}
+                        onChange={(e) => {
+                          const value = e.currentTarget.value
+                          setInputs((prev) => ({ ...prev, [p]: value }))
+                          message(p, '')
+                        }}
+                      />
+                      <div className="row flex-wrap">
+                        <button
+                          type="button"
+                          className="validate-key"
+                          disabled={testing || !candidate.trim()}
+                          onClick={() => testKey(p, candidate.trim())}
+                        >
+                          {busy ? <LoaderCircle className="animate-spin" size={18} /> : <ShieldCheck size={18} />}
+                          {busy ? 'Validando…' : stored ? 'Validar y reemplazar' : 'Validar y guardar'}
+                        </button>
+                        <button
+                          type="button"
+                          disabled={testing}
+                          onClick={() => {
+                            setInputs((prev) => ({ ...prev, [p]: undefined }))
+                            message(p, '')
+                          }}
+                        >
+                          Cancelar
+                        </button>
+                      </div>
+                    </>
+                  ) : (
+                    <div className="row flex-wrap">
+                      {stored && (
+                        <button
+                          type="button"
+                          className="validate-key"
+                          disabled={testing}
+                          onClick={() => testKey(p)}
+                        >
+                          {busy ? <LoaderCircle className="animate-spin" size={18} /> : <ShieldCheck size={18} />}
+                          {busy ? 'Validando…' : 'Probar conexión'}
+                        </button>
+                      )}
+                      <button
+                        type="button"
+                        className={stored ? undefined : 'validate-key'}
+                        disabled={testing}
+                        onClick={() => {
+                          setInputs((prev) => ({ ...prev, [p]: '' }))
+                          message(p, '')
+                        }}
+                      >
+                        {stored ? 'Reemplazar clave' : `Conectar ${names[p]}`}
+                      </button>
+                      {stored && (
+                        <button type="button" disabled={testing} onClick={() => changeKey(p, '')}>
+                          Borrar clave
+                        </button>
+                      )}
+                    </div>
+                  )}
                   <div id={`result-${p}`} role="status" aria-live="polite">
                     {feedback?.text && (
                       <p className={`key-result ${feedback.kind}`}>
@@ -407,11 +448,18 @@ export function Settings({
                       </p>
                     )}
                   </div>
-                  {p === 'gemini' && (
-                    <p className="mt-2 text-xs text-muted">
-                      En Google AI Studio, elige un proyecto del nivel gratuito. Los límites dependen del
-                      modelo y la región.
-                    </p>
+                  {p === 'gemini' && (!stored || candidate !== undefined) && (
+                    <a
+                      className="inline-flex min-h-9 items-center gap-2 rounded-lg bg-selected px-3 py-2 text-xs font-semibold text-selected-ink hover:bg-raised"
+                      href="https://aistudio.google.com/apikey"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      title="Abrir Google AI Studio en una pestaña nueva"
+                    >
+                      <KeyRound size={15} aria-hidden="true" />
+                      Consigue tu clave en Google AI Studio
+                      <ExternalLink size={14} aria-hidden="true" />
+                    </a>
                   )}
                 </div>
               )
@@ -617,8 +665,12 @@ export function Settings({
                 <details>
                   <summary>¿Qué se sincroniza?</summary>
                   <p>
-                    Progreso, preferencias, correcciones y audios. Las claves se quedan en tu navegador. La
-                    app consulta Google al abrirse incluso si desactivas la subida automática. Si hay una
+                    Progreso, preferencias, correcciones y grabaciones de repetición, monólogos y controles.
+                    De las tarjetas se sincronizan las marcas de repaso. Tus intentos (texto, audio y
+                    análisis) y las claves de IA se quedan en este navegador.
+                  </p>
+                  <p>
+                    La app consulta Google al abrirse incluso si desactivas la subida automática. Si hay una
                     copia nueva durante una lección, podrás aplicarla al terminar. Los archivos antiguos
                     permanecen en Drive.
                   </p>
@@ -794,6 +846,7 @@ export function Settings({
               {cloudConfigured ? 'Gestionar Google Drive y QR' : 'Configurar Google Sheets y Drive'}
             </button>
             <h3>Respaldo JSON sin audios</h3>
+            <p>Incluye las marcas de repaso. Los intentos de las tarjetas y sus análisis quedan fuera.</p>
             <div className="row">
               <button className="quiet" onClick={download}>
                 <Download size={16} />

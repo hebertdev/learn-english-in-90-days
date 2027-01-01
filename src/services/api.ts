@@ -134,7 +134,7 @@ async function callAi(fields: Record<string, unknown>, key: string) {
     if (status === 404) throw new ApiError('Modelo sin rutas disponibles. Selecciona otro en Tutor IA.', 503)
     if (status === 401)
       throw new ApiError(
-        'El proveedor rechazó la autenticación (401). Comprueba la clave en Tutor IA → Probar clave.',
+        'El proveedor rechazó la autenticación (401). Comprueba la clave en Tutor IA → Probar conexión.',
         422,
       )
     if (status === 403)
@@ -150,7 +150,7 @@ async function callAi(fields: Record<string, unknown>, key: string) {
       : raw.trimStart().startsWith('<')
         ? 'Se recibió HTML en lugar de la respuesta de IA'
         : 'Respuesta incompleta o ilegible'
-    let auth = 'No se pudo comprobar la clave. Usa «Probar clave» en Tutor IA.'
+    let auth = 'No se pudo comprobar la clave. Usa «Probar conexión» en Tutor IA.'
     try {
       await verifyProviderKey('openrouter', key, 4000)
       auth = 'OpenRouter confirmó que la clave es válida.'
