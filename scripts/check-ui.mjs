@@ -107,10 +107,24 @@ await check(async (device) => {
   await page.getByText('I feel happy today.').waitFor()
   await page.goto('/day/1/block/5')
   await page.getByText('Ruta no encontrada').waitFor()
-  await page.evaluate(() => navigator.serviceWorker.ready.then(() => true))
+  await page.evaluate(async () => {
+    await navigator.serviceWorker.ready
+    const name = (await caches.keys()).find((key) => key.startsWith('devenglish-90-'))
+    if (!name) throw Error('No se creó la caché de la aplicación.')
+    const cache = await caches.open(name)
+    const saved = await cache.match('/index.html')
+    if (!saved) throw Error('Falta la página para abrir sin conexión.')
+    const html = (await saved.text()).replace('</head>', '<meta name="cached-document"></head>')
+    await cache.put('/index.html', new Response(html, { headers: { 'Content-Type': 'text/html; charset=utf-8' } }))
+  })
+  const cachedDocument = page.locator('meta[name="cached-document"]')
+  await page.reload()
+  await page.getByText('Ruta no encontrada').waitFor()
+  assert.equal(await cachedDocument.count(), 0, 'La recarga con conexión debe abrir el HTML publicado.')
   await page.context().setOffline(true)
   await page.goto('/day/1/block/2')
   await button(page, 'Regrabar').first().waitFor()
+  assert.equal(await cachedDocument.count(), 1, 'Sin conexión debe abrir el HTML guardado.')
   await page.context().setOffline(false)
   await click('Ajustes')
   const [download] = await Promise.all([page.waitForEvent('download'), click('Exportar')])
@@ -136,6 +150,6 @@ await check(async (device) => {
   await blocked.goto('/')
   await blocked.getByText('No se pudo abrir tu plan').waitFor()
   console.log(
-    'Plan, navegación, dos modalidades, voz, persistencia, 404, cinco anchos y PWA sin conexión: OK',
+    'Plan, navegación, dos modalidades, voz, persistencia, 404, cinco anchos y actualización de la PWA con respaldo sin conexión: OK',
   )
 })

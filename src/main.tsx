@@ -80,7 +80,17 @@ window.addEventListener('unhandledrejection', () =>
 if ('serviceWorker' in navigator && import.meta.env.PROD) {
   window.addEventListener('load', () => {
     void navigator.serviceWorker
-      .register('/sw.js')
+      .register('/sw.js', { updateViaCache: 'none' })
+      .then((reg) => {
+        const checkForUpdate = () => {
+          if (document.visibilityState === 'visible' && navigator.onLine) {
+            // Si falla la comprobación, el navegador puede intentarlo de nuevo más adelante.
+            void reg.update().catch(() => undefined)
+          }
+        }
+        document.addEventListener('visibilitychange', checkForUpdate)
+        window.addEventListener('online', checkForUpdate)
+      })
       .catch(() => notify('No se pudo preparar el modo sin conexión. Vuelve a abrir la app con internet.'))
   })
 }
